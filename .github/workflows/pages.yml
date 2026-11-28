@@ -131,6 +131,14 @@ jobs:
           }
           pre code { background: none; padding: 0; }
           a { color: var(--accent); }
+          @media print {
+            header nav, footer { display: none; }
+            html { font-size: 11pt; }
+            body { background: #fff; color: #000; }
+            header, main { max-width: 100%; padding: 0; }
+            h2 { page-break-after: avoid; }
+            pre, table, img { page-break-inside: avoid; }
+          }
           footer {
             padding-top: 1.25rem;
             padding-bottom: 2.5rem;
@@ -335,8 +343,17 @@ jobs:
           <head>
             <meta charset="utf-8">
             <meta name="viewport" content="width=device-width, initial-scale=1">
+            <meta name="description" content="Extreme Programming reworked for one human directing a fleet of AI coding agents.">
+            <meta property="og:site_name" content="Impatient Programming">
+            <meta property="og:type" content="article">
             <meta property="og:title" content="{html.escape(nav_label)} | Impatient Programming">
-            <meta property="og:image" content="media/social-card.png">
+            <meta property="og:description" content="Extreme Programming reworked for one human directing a fleet of AI coding agents.">
+            <meta property="og:image" content="https://david-engelmann.github.io/impatient-programming/media/social-card.png">
+            <meta property="og:image:width" content="1280">
+            <meta property="og:image:height" content="640">
+            <meta name="twitter:card" content="summary_large_image">
+            <meta name="twitter:title" content="{html.escape(nav_label)} | Impatient Programming">
+            <meta name="twitter:image" content="https://david-engelmann.github.io/impatient-programming/media/social-card.png">
             <title>{html.escape(nav_label)} | Impatient Programming</title>
             <link rel="stylesheet" href="style.css">
           </head>
