@@ -34,4 +34,4 @@ Teams adopting Impatient Programming typically apply four mechanisms immediately
 
 ## 4. Refreshing Sibling Round Pins
 
-Sibling tool counts under `## The tools` in `README.md` are refreshed in batched rounds: read each sibling repository's `README.md` closed-round count, update the corresponding bullet in `README.md` together with `test_the_tool_states_are_pinned_to_the_repos_reports` in `tests/test_documents.rs`, and run `cargo test`.
+Sibling tool counts under `## The tools` in `README.md` are refreshed in batched rounds: read each sibling repository's `README.md` closed-round count, update the corresponding bullet in `README.md` together with both pinning tests in `tests/test_documents.rs` (`test_the_tool_states_are_pinned_to_the_repos_reports` and `test_the_tools_lines_carry_each_repos_own_job`), and run `cargo test`.
