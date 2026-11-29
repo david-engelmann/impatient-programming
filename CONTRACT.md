@@ -15702,3 +15702,53 @@ The family's own course stands
   family stands counted here, and the
   dead launch stands counted nowhere
   in its figures.
+
+- IP-279. The guard's bite stands
+  proven by mutation on the Round 43
+  base. The documents suite carries
+  the two assertions in the one test,
+  the README bullet's state word value
+  against the status line's printed
+  digits at line 576 of
+  tests/test_documents.rs, and the
+  README's printed range bound against
+  the contract's latest closure record
+  at line 598, each standing read from
+  the test source at this lane's hand
+  before any planting, so the refusal
+  figures below stand as readings the
+  executions then met exactly.
+
+The pristine documents guard stands at
+  exit 0 on the base tree. The digits
+  mutation, the status line's printed
+  42 advanced to 43 with the bullet
+  standing at 42, stands refused at
+  exit 101, the documents test
+  panicking at line 576 with left 42
+  and right 43. The README stands
+  restored after the planting with its
+  blob verified. The range mutation,
+  the README's printed range bound
+  moved from IP-274 to IP-273 with the
+  contract's latest closure record
+  standing at IP-274, stands refused
+  at exit 101, the same test panicking
+  at line 598 with left 273 and right
+  274. The README stands restored
+  after that planting with its blob
+  verified. The restored suite stands
+  whole at exit 0, paired as thirteen
+  documents tests, seven practice
+  tests, and zero doc tests.
+
+The proof stands executed whole inside
+  one hold of this lane's own lock on
+  the proof's first launch, the hold
+  taken at 21 58 04 UTC on 2026-11-29
+  with no wait standing, the phase
+  standing chained behind the fold's
+  completion inside the same evening,
+  no launch of this proof standing
+  refused or killed and none standing
+  counted nowhere.
