@@ -15026,3 +15026,99 @@ The family stands executed whole
   stands open within that range on
   David's word, carried open by name
   and untouched.
+
+- IP-274. Round 42 closes here, with
+  the README's range line moving in
+  this commit. This record stands as a
+  repair record for IP-273 under the
+  convention IP-69 settles, appended
+  in this same round and rewriting
+  nothing, and it restates the closure
+  in the form the documents guard
+  reads. IP-273 opened with the words
+  Round 42 stands closed. The guard
+  reads a closure record by its
+  opening, taking a record whose
+  opening closes its round in one of
+  the two standing forms, the round
+  closing in words or the round named
+  with its number as it closes, and
+  IP-273's opening stands in neither
+  form. The guard's latest closure
+  record on IP-273's tree therefore
+  stands at IP-266, the Round 41
+  closure, while the README's range
+  line stands at IP-273, and the two
+  statements the guard holds to one
+  another stand apart on that tree.
+
+The refusal stands executed, not
+  inferred. The hosted run on the
+  closure head
+  36989301af4c728f1ad414c2c90fc9234fc31ea6,
+  run 46274321745, completed at
+  failure, its Tests step failing on
+  the state agreement test at line 598
+  of tests/test_documents.rs with left
+  standing at 273 and right standing
+  at 266, the documents suite standing
+  at twelve passed and one failed in
+  that run. Every earlier head of this
+  round stands at success in its
+  hosted run. The digits half of the
+  same test stands sound on the
+  closure tree, the README's own
+  bullet and its status line agreeing
+  at 42, the refusal standing on the
+  range half alone. The closure gate's
+  local course on that tree stands as
+  follows. Its first launch at 14 42
+  50 UTC on 2026-11-29 exited on its
+  bounded sixty minute wait without
+  the slot, counted nowhere, no leg
+  standing run. Its second launch at
+  15 46 36 UTC took the slot at 16 37
+  48 UTC and ran the extraction at
+  exit 0 on its first try at fourteen
+  blobs verified with no blob already
+  standing, the counting pass at colon
+  316 and semicolon 350 raw and folded
+  with the three documents at zero,
+  the scan leg at exit 0 on its first
+  try, and the format leg at exit 0 on
+  its first try, and then the runtime
+  restart at about 16 40 UTC killed it
+  before the clippy and test legs, the
+  gate standing incomplete under that
+  launch. Its third launch at 16 41 05
+  UTC stood queued behind sibling
+  lanes' verified-live holds and stood
+  down at this lane's hand at 17 08 34
+  UTC on the switch recorded at the
+  post-closure record, counted
+  nowhere, no leg standing run.
+
+The cure stands in this record and in
+  no other place. The closure stands
+  restated here in the recognized
+  form, the README's range line moves
+  to Contract, IP-1 to IP-274 in this
+  commit alone, and the Status range
+  stands through IP-274. The rounds
+  digits stand unmoved at 42 of 100,
+  the move IP-273's commit made on
+  that half standing sound. IP-273
+  stands unrewritten, its account of
+  the closure standing qualified by
+  this record on the opening form
+  alone, and its statement that the
+  Status range moved to IP-1 to IP-273
+  stands corrected here to the range
+  this record sets. The closure gate
+  on this record's own tree stands
+  charged to the post-closure record
+  that follows, executed whole there.
+  The Install question, IP-63, stands
+  open within that range on David's
+  word, carried open by name and
+  untouched.
