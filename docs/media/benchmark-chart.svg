@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 232" width="980" height="232" role="img" aria-label="impatient-programming hosted benchmark chart">
+  <rect width="980" height="232" rx="14" fill="#0B0F17" stroke="#1E293B" stroke-width="2"/>
+  <text x="28" y="36" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15" font-weight="700" fill="#F8FAFC">impatient-programming  //  HOSTED BENCHMARK PROFILE</text>
+  <text x="28" y="56" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12.5" fill="#94A3B8">Measured on hosted CI (ubuntu-latest, AMD EPYC 9V45, rustc 1.100.1)  |  20 Rust contract pins + repo-wide codepoint scanner</text>
+  <line x1="28" y1="72" x2="952" y2="72" stroke="#1E293B" stroke-width="1.2"/>
+  <text x="28" y="122" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="600" fill="#E2E8F0">cargo test guards (20 pins)</text>
+  <rect x="268" y="104" width="370" height="26" rx="6" fill="#131C2E" stroke="#1E293B" stroke-width="1"/>
+  <rect x="268" y="104" width="360" height="26" rx="6" fill="#FB7185" opacity="0.88"/>
+  <text x="654" y="122" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" fill="#FB7185">908.3 ms  |  warm build, median of 3 runs</text>
+  <text x="28" y="178" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="600" fill="#E2E8F0">codepoint_scan.py</text>
+  <rect x="268" y="160" width="370" height="26" rx="6" fill="#131C2E" stroke="#1E293B" stroke-width="1"/>
+  <rect x="268" y="160" width="11" height="26" rx="6" fill="#FB7185" opacity="0.88"/>
+  <text x="654" y="178" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="600" fill="#FB7185">27.04 ms  |  median of 5 runs, zero U+2014 / U+2013 across tree</text>
+</svg>
