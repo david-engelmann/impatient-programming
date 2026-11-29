@@ -14702,3 +14702,99 @@ This round's own brief stands verified
   lane's hand against their trees at
   fourteen of fourteen, fifty of
   fifty, and ten of ten.
+
+- IP-269. The base gate stands
+  executed whole on the Round 42 base,
+  main standing at the Round 41 merge
+  with its merge tree at
+  34897128cffd6615abee1701671888eb9c23a28c,
+  extracted blob by blob through the
+  API into a plain worktree at
+  fourteen blobs, each blob's bytes
+  verified against its tree entry
+  before any leg ran on them, and the
+  extraction standing re-verified
+  whole at this lane's hand against
+  the same tree at fourteen of
+  fourteen, with the pin extraction
+  standing verified at fifty of fifty
+  against its tree and the oracle
+  extraction at ten of ten against its
+  tree in the same course.
+
+The base gate stands whole on the base
+  tree. Cargo test stands at exit 0
+  with its twenty tests paired as
+  thirteen documents tests, seven
+  practice tests, and zero doc tests,
+  clippy stands clean at exit 0 with
+  warnings denied, and cargo fmt
+  stands clean at exit 0. The repo's
+  own codepoint scan stands at exit 0
+  printing U+2014=0 and U+2013=0 over
+  the three documents.
+
+The counting pass stands executed over
+  the whole base tree on two channels
+  in exact agreement, once in memory
+  against the API's own blobs and once
+  on disk against the verified
+  worktree, the planted control
+  standing counted first on the
+  in-memory channel, standing at one
+  of each barred character raw and at
+  4, 4, 2, 1, 1, 0, 0, 0, 0 folded in
+  the barred order. The whole tree
+  stands at colon 316 and semicolon
+  350 raw, and at colon 316 and
+  semicolon 350 folded, the three
+  documents standing at zero on all
+  nine barred characters raw and
+  folded on both channels, and
+  CONTRACT.md itself standing at colon
+  38 and semicolon 22 raw. No barred
+  character beyond the colon and the
+  semicolon stands anywhere in the
+  tree on either channel, and the two
+  standing figures reproduce the Round
+  41 head's figures exactly, the base
+  tree standing identical to that
+  head's tree. The fold set stands
+  re-derived over the whole codepoint
+  space at exactly the pinned sixteen
+  with the neighbor band at 34, every
+  band member folding clean of the
+  barred set.
+
+The legs' own history stands disclosed
+  whole. The first seating launched
+  the gate once, and that launch stood
+  queued for the build slot behind
+  sibling lanes' holds and exited on
+  its bounded sixty minute wait
+  without the slot, counted nowhere,
+  no leg standing run. The second
+  seating took that gate over rather
+  than duplicating it and stood by on
+  it, and the gate stood unexecuted at
+  its ending, the in-memory counting
+  channel and the fold set derivation
+  standing banked by that seating as
+  light legs ahead of the gate. This
+  seating's counted launch stands as
+  the gate's second launch. It stood
+  queued behind the bluepencil Round
+  54 build's verified-live hold, took
+  the slot at 11 22 14 UTC on
+  2026-11-29 after a wait of about
+  twenty-three minutes, and ran the
+  scan, the format check, clippy, and
+  the test leg each at exit 0 on its
+  first try inside the one hold, with
+  the counting pass on disk and the
+  fold set derivation standing in the
+  same hold after them, each at the
+  same figures the second seating
+  banked ahead of the gate. No cargo
+  leg of this gate ran outside the
+  slot at any point.
