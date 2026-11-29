@@ -14798,3 +14798,93 @@ The legs' own history stands disclosed
   banked ahead of the gate. No cargo
   leg of this gate ran outside the
   slot at any point.
+
+- IP-270. The fold stands whole on
+  both arms on the Round 42 base.
+
+The mechanism stands as IP-79 states
+  it. Five of the nine barred
+  characters fold to themselves under
+  NFKC, U+003A, U+003B, U+2013,
+  U+2014, and U+2015. Four fold to a
+  different barred character, U+FF1A
+  folding to U+003A, U+FF1B to U+003B,
+  U+FE58 to U+2014, and U+FE54 to
+  U+003B. U+2A74 folds to three
+  characters, U+003A and U+003A and
+  U+003D, the last of them not barred,
+  so a plant of U+2A74 stands
+  invisible to the raw scan and stands
+  caught only by the folded scan. The
+  battery plants each of the sixteen
+  fold set members in each of the
+  three documents for forty-eight fold
+  cells, and each of the thirty-four
+  neighbor band members in the README
+  and the PRACTICE for sixty-eight
+  neighbor cells, and empties each
+  document once.
+
+The Rust arm stands convicted on 48 of
+  48 fold cells with 68 of 68 neighbor
+  cells clean and the emptied cells
+  passing at 3 of 3, its wrong list
+  standing empty and the three
+  documents standing pristine at the
+  close. The Python arm stands at the
+  same figures outright, 48 of 48
+  convicted, 68 of 68 neighbors clean,
+  emptied passing at 3 of 3, its wrong
+  list standing empty and the
+  documents standing pristine at its
+  close. Both arms ran on the one fold
+  copy, built from the verified base
+  worktree with the oracle's own two
+  Python test files standing beside
+  the port's suites, so each arm
+  judged the same planted documents
+  through its own suite.
+
+The family's own course stands
+  disclosed whole. The phase's first
+  launch stood queued behind sibling
+  lanes' verified-live holds and took
+  the slot at 12 12 58 UTC on
+  2026-11-29 after a wait of about
+  forty-seven minutes, the fold copy
+  standing built on its first try and
+  its test binaries standing built at
+  exit 0 on the first try inside that
+  hold. The Rust arm ran whole on the
+  arm's first launch inside the hold
+  at the figures above. The Python arm
+  then ran with the interpreter path
+  repair exported from the start, the
+  user site packages standing on
+  PYTHONPATH with pytest 9.1.1 visible
+  there, the repair the second seating
+  charged to this item after its
+  reconnaissance found plain python3
+  carrying no pytest on its default
+  path. The arm ran its fold section
+  whole at 48 of 48 convicted with its
+  wrong list standing empty and stood
+  in its neighbor section at 6 clean
+  when a runtime restart killed the
+  phase at about 12 51 UTC, the
+  restart clearing every lane's
+  processes from the box, and that
+  launch's Python figures stand
+  counted nowhere. The Python arm's
+  relaunch restored the fold copy's
+  three documents from the pristine
+  base worktree with their blobs
+  verified before it ran, took the
+  slot at 13 02 44 UTC on the same day
+  after a wait of about nine minutes,
+  and ran the arm whole on its first
+  launch at the same figures outright.
+  Every launch of this family stands
+  counted here, and the dead launch
+  stands counted nowhere in its
+  figures.
