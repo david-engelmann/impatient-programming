@@ -15122,3 +15122,47 @@ The cure stands in this record and in
   open within that range on David's
   word, carried open by name and
   untouched.
+
+- IP-275. The closure gate stands
+  discharged on the final closure tree
+  fdbbcf708db0635ed26af596991181216f37ad78,
+  extracted blob for blob from the
+  pushed repair tree at fourteen blobs
+  with no bad blob among them, the
+  scan, format, clippy, and test legs
+  each executed locally at exit 0, the
+  test leg passing whole at 13
+  documents and 7 practice with 0 doc
+  tests and the guard passing on the
+  moved range line, and the counting
+  pass re-run at colon 316 and
+  semicolon 350 raw and folded with no
+  growth. The gate's course stands as
+  follows. The gate ran inside one
+  hold of this lane's own lock for its
+  whole lifetime on the IP-130
+  precedent, the shared build slot
+  standing jammed behind a sibling
+  lane's verified-live progressing
+  hold with two further waiters
+  standing ahead of this round's
+  queued launch, the switch and its
+  reason standing disclosed here and
+  at IP-274. The lock stood taken at
+  once at 17 12 27 UTC on 2026-11-29,
+  the extraction stood confirmed whole
+  on its first try with no blob
+  already standing, and every leg
+  landed on its first try inside the
+  hold, the gate standing done at 17
+  17 14 UTC on the same day. The gate
+  on IP-273's tree stands accounted
+  whole at IP-274, its hosted refusal
+  standing executed and its local
+  course standing incomplete under the
+  restart and the stood-down launch,
+  and this gate on the repaired tree
+  stands as the closure gate of record
+  for Round 42. It stands outside the
+  Status range in the post-closure
+  record posture, as IP-267 does.
