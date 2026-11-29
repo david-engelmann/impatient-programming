@@ -15007,3 +15007,22 @@ The family stands executed whole
   exit 0 on its first try, and the
   clone refusal at exit 4 on its first
   attempt inside the one hold.
+
+- IP-273. Round 42 stands closed. The
+  README bullet stands moved to 42 of
+  one hundred rounds closed, its
+  status bullet standing at Closed
+  perfection rounds, 42 of 100, its
+  range line standing at Contract,
+  IP-1 to IP-273, and the Status range
+  standing moved to IP-1 to IP-273 in
+  this item's own commit alone. The
+  rounds-closed bullet stands in the
+  form IP-248's guard requires, the
+  bullet's state word and the status
+  line's digits standing as the two
+  halves the documents test asserts
+  equal. The Install question, IP-63,
+  stands open within that range on
+  David's word, carried open by name
+  and untouched.
