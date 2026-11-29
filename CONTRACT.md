@@ -14936,3 +14936,74 @@ The proof stands executed whole inside
   launch of this proof standing
   refused or killed and none standing
   counted nowhere.
+
+- IP-272. The verification family
+  stands whole on the Round 42 base.
+  The extraction families stand
+  settled by IP-268 and IP-269 ahead
+  of it, the pin tree's fifty blobs
+  verified against tree
+  afd4d7d13520411e003762548fc79082a1b9cf6e
+  standing verified again at this
+  lane's hand at fifty of fifty and
+  the oracle tree's ten blobs against
+  tree
+  81cac2bb225f0a4edd847e794ca0740635604365
+  at ten of ten before any leg ran on
+  them.
+
+The pin suite stands at 241 counted
+  two ways in agreement. The run's
+  result lines stand at nineteen,
+  their passed counts standing summed
+  at 241 with nineteen zero-failed
+  lines and no nonzero-failed line
+  standing, and the test list stands
+  counted at 241. The first result
+  line stands at 3 passed, the pin
+  tree's own library unittests
+  standing at three.
+
+The golden stands converted fresh by
+  the pin's own binary from the
+  synthetic fixture to 1,663 bytes
+  with digest
+  cc9c4e01fca418dcc33114caf75fae1f6bf0d401f297b5d61f6776903fa955a3,
+  the digest standing at exit 0 and
+  the verify at exit 0.
+
+The oracle suite stands at 15 passed
+  under pytest, the run standing at
+  exit 0, its interpreter carrying the
+  path repair with the user site
+  packages standing on PYTHONPATH and
+  its TMPDIR standing inside the
+  round's scratch.
+
+The clone refusal stands at exit 4 on
+  its first attempt, the printed clone
+  command standing run under a fresh
+  empty HOME and the run printing the
+  auth text with no fallback standing
+  anywhere in it.
+
+The family stands executed whole
+  inside one build slot hold on the
+  phase's second launch. The first
+  launch stood queued for the slot
+  from 14 22 55 UTC on 2026-11-29 and
+  stood killed while queued by the
+  runtime restart at about 14 33 UTC,
+  the restart clearing every lane's
+  processes from the box, no leg
+  standing run under it and the launch
+  standing counted nowhere. The second
+  launch took the slot at 14 34 03 UTC
+  with no wait standing, the restart
+  having cleared the queue ahead of
+  it, and ran the pin suite at exit 0
+  on its first try, the golden on its
+  first attempt, the oracle suite at
+  exit 0 on its first try, and the
+  clone refusal at exit 4 on its first
+  attempt inside the one hold.
