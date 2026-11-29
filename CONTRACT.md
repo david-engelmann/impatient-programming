@@ -15892,3 +15892,70 @@ The family stands executed whole
   Install question, IP-63, stands open
   within that range on David's word,
   carried open by name and untouched.
+
+- IP-283. The closure gate stands
+  whole on the repaired closure tree,
+  and this record stands outside the
+  range the closure names under the
+  Status range convention IP-69
+  settles, a post-closure record
+  standing outside the range the
+  round's closure sets, its change
+  standing carried only in
+  CONTRACT.md. The repaired closure
+  tree stands at tree
+  6d99bb38b7c99cb91d188d5f26a7625ecd763880,
+  extracted whole from the branch head
+  at forty-three of forty-three with
+  no blob standing bad, and the gate's
+  legs stand at exit 0 across the
+  board on the repaired tree at this
+  lane's hand, the codepoint scan at
+  exit 0, the format check at exit 0,
+  clippy at exit 0, and the test suite
+  at exit 0, its pairing standing at
+  thirteen documents tests, seven
+  practice tests, and zero doc tests,
+  the documents guard standing green
+  on the repaired tree on the moved
+  range line, the status assertion
+  holding at forty-three status digits
+  against the Closed word, the range
+  assertion holding at 282 against the
+  repaired closure record. The
+  counting pass stands re-run over the
+  repaired tree at its close at colon
+  1,601 and semicolon 1,118 standing
+  in the raw channel with the folded
+  channel standing identical, the
+  other seven barred characters
+  standing at zero across the tree's
+  forty-three files, and the three
+  documents standing at zero on all
+  nine in the raw channel and the
+  folded alike, CONTRACT.md itself
+  standing at colon 38 and semicolon
+  22 in the raw channel, the standing
+  figures standing unmoved.
+
+This gate's own course stands
+  disclosed whole. Its first launch
+  ran on the unrepaired closure tree
+  as IP-282 records it, the scan and
+  the format check and clippy standing
+  at exit 0 and the test leg standing
+  refused at the range assertion at
+  line 598 with left 281 and right 274
+  and its counting pass standing
+  unreached. Its second launch ran
+  whole on the repaired tree inside
+  one hold of this lane's own lock,
+  the hold standing taken at once at
+  22 31 34 UTC on 2026-11-29, and
+  every leg landed on its first try
+  inside the one hold, the gate
+  standing done at 22 33 32 UTC on the
+  same day. No launch of this gate
+  stands counted nowhere beyond the
+  refused first launch, which stands
+  counted here and in IP-282.
