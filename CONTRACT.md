@@ -15614,3 +15614,91 @@ This round's own brief stands verified
   standing at 34 members and every
   band member folding clean of the
   barred set.
+
+- IP-278. The fold stands whole on
+  both arms on the Round 43 base.
+
+The mechanism stands as IP-79 states
+  it. Five of the nine barred
+  characters fold to themselves under
+  NFKC, U+003A, U+003B, U+2013,
+  U+2014, and U+2015. Four fold to a
+  different barred character, U+FF1A
+  folding to U+003A, U+FF1B to U+003B,
+  U+FE58 to U+2014, and U+FE54 to
+  U+003B. U+2A74 folds to three
+  characters, U+003A and U+003A and
+  U+003D, the last of them not barred,
+  so a plant of U+2A74 stands
+  invisible to the raw scan and stands
+  caught only by the folded scan. The
+  battery plants each of the sixteen
+  fold set members in each of the
+  three documents for forty-eight fold
+  cells, and each of the thirty-four
+  neighbor band members in the README
+  and the PRACTICE for sixty-eight
+  neighbor cells, and empties each
+  document once.
+
+The Rust arm stands convicted on 48 of
+  48 fold cells with 68 of 68 neighbor
+  cells clean and the emptied cells
+  passing at 3 of 3, its wrong list
+  standing empty and the three
+  documents standing pristine at the
+  close. The Python arm stands at the
+  same figures outright, 48 of 48
+  convicted, 68 of 68 neighbors clean,
+  emptied passing at 3 of 3, its wrong
+  list standing empty and the
+  documents standing pristine at its
+  close. Both arms ran on the one fold
+  copy, built from the verified base
+  worktree with the oracle's own two
+  Python test files standing beside
+  the port's suites, so each arm
+  judged the same planted documents
+  through its own suite.
+
+The family's own course stands
+  disclosed whole. The phase's first
+  launch, the round's first seating's,
+  took this lane's own lock at 20 31
+  38 UTC on 2026-11-29, built the fold
+  copy on its first try, and built its
+  test binaries at exit 0 on the first
+  try inside that hold, and ran the
+  Rust arm's fold section whole at 48
+  of 48 convicted with its wrong list
+  standing empty, and stood in its
+  neighbor section at 33 clean on the
+  README at its last log line, the
+  seating then ending on a transport
+  failure and the phase dying with it,
+  and that launch's figures stand
+  counted nowhere in this item. The
+  completion seating verified the
+  pristine base worktree at
+  forty-three of forty-three against
+  the base tree at its own hand before
+  it relaunched the phase whole on a
+  fresh fold copy under the same lock,
+  the lock standing taken at once at
+  20 58 00 UTC on the same day, the
+  copy standing built on its first try
+  and its test binaries at exit 0 on
+  the first try, and ran the Rust arm
+  whole on its first launch inside
+  that hold and the Python arm whole
+  on its first launch inside the same
+  hold, the Python arm running with
+  the interpreter path repair set from
+  the start, the user site packages
+  standing on PYTHONPATH with pytest
+  9.1.1 visible there. The phase
+  stands done at 21 57 42 UTC on the
+  same day. Every launch of this
+  family stands counted here, and the
+  dead launch stands counted nowhere
+  in its figures.
