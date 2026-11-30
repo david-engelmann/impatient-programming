@@ -17224,3 +17224,44 @@ This round's own brief stands verified
   stands carried open into Round 46 on
   David's word, untouched by this
   round as by the last.
+
+- IP-297. Post-closure record,
+  standing outside the Status range by
+  the standing form. The closure gate
+  stands run whole on the closure tree
+  itself, the tree standing extracted
+  fresh from the pushed closure commit
+  878dffde and verified blob for blob
+  at forty-three of forty-three before
+  the gate ran on it. The scan stands
+  at exit 0, and fmt, clippy, and the
+  full test suite each stand at exit 0
+  on the first attempt inside the
+  counted hold, the documents suite
+  standing at 13 passed, the practice
+  suite at 7 passed, and the doc tests
+  at 0, the guard's state and range
+  assertions standing passed against
+  the moved README in the closure tree
+  itself, so the closure stands
+  recognized by the guard on its own
+  terms. The counting pass on the
+  closure tree stands at colon 1,601
+  and semicolon 1,118 raw, the folded
+  channel standing identical, with the
+  other seven barred characters at
+  zero on both channels, CONTRACT.md
+  itself standing at colon 38 and
+  semicolon 22 raw, its standing
+  figures unmoved, and the three
+  documents at zero on all nine. The
+  gate's own course stands disclosed
+  whole. Its first launch died at its
+  worktree step on a doubled suffix in
+  the lane's own adapted path, running
+  no leg, and its second launch ran
+  the gate whole inside one hold of
+  this lane's own lock, every leg
+  landing on its first try, the gate
+  standing done at 08 39 37 UTC on
+  2026-11-30.
