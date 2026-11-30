@@ -16514,3 +16514,46 @@ This round's own brief stands verified
   read at this lane's hand in the
   settlement item before the proof
   ran.
+
+- IP-288. The verification family
+  stands whole on the Round 44 base,
+  its legs standing run inside one
+  lane-lock hold on the phase's first
+  launch. The pin suite stands at 241
+  passed and none failed across its
+  nineteen targets, the library's
+  three standing inside the 241 as the
+  pin tree's own count, its cargo
+  standing at exit 0 on the first try
+  and its list count standing at 241.
+  The golden stands verified by digest
+  alone on the first attempt, the
+  converted tape standing at 1,663
+  bytes with its sha256 at
+  18e57d550f04c1345ed88ec418163d526b445bcf3deda3ce01b91c6230f5af4f,
+  the digest command standing at exit
+  0 with the golden digest
+  cc9c4e01fca418dcc33114caf75fae1f6bf0d401f297b5d61f6776903fa955a3
+  standing matched whole, and the
+  verify command standing at exit 0.
+  The oracle suite stands at fifteen
+  passed under pytest at exit 0 on the
+  first try. The clone refusal stands
+  probed at its standing exit, the
+  printed command under a fresh empty
+  HOME standing refused at exit 4 on
+  the first attempt, its text standing
+  as the instruction to run the login
+  command or to populate the token
+  variable. The pin and the oracle
+  each stood assembled fresh through
+  the API at this round's own paths
+  and verified blob for blob against
+  their trees before any leg ran, the
+  pin at fifty of fifty against its
+  tree
+  afd4d7d13520411e003762548fc79082a1b9cf6e
+  and the oracle at ten of ten against
+  its tree
+  81cac2bb225f0a4edd847e794ca0740635604365,
+  as the settlement item recorded.
