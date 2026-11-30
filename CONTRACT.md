@@ -18587,3 +18587,53 @@ The clone refusal stands re-proven.
   stands carried open into Round 48 on
   David's word, untouched by this
   round as by the last.
+
+- IP-311. Post-closure record,
+  standing outside the Status range by
+  the standing form. The closure gate
+  stands run whole on the closure tree
+  itself, the tree standing extracted
+  fresh from the pushed closure commit
+  170638d1 and verified blob for blob
+  at forty-three of forty-three before
+  the gate ran on it, the gate
+  standing executed in the per-repo
+  Codespace
+  impatient-programming-build under
+  the standing heavy-build order, the
+  machine standing restarted for the
+  closure gate and its checkout
+  standing fetched to the closure
+  commit itself, its head and its tree
+  standing at the closure commit and
+  the closure tree at the gate's own
+  read, the machine standing stopped
+  again the moment the gate finished
+  under the rotation rule. The scan
+  stands at exit 0, and fmt, clippy,
+  and the full test suite each stand
+  at exit 0, the documents suite
+  standing at 13 passed, the practice
+  suite at 7 passed, and the doc tests
+  at 0, the guard's state and range
+  assertions standing passed against
+  the moved README in the closure tree
+  itself, so the closure stands
+  recognized by the guard on its own
+  terms. The counting pass on the
+  closure tree stands at colon 1,601
+  and semicolon 1,118 raw, the folded
+  channel standing identical, with the
+  other seven barred characters at
+  zero on both channels, CONTRACT.md
+  itself standing at colon 38 and
+  semicolon 22 raw, its standing
+  figures unmoved, and the three
+  documents at zero on all nine. The
+  gate's own course stands disclosed
+  whole. It ran whole on its single
+  launch on the Codespace course,
+  every leg landing on its first try
+  once the gate stood launched on the
+  closure checkout, the gate standing
+  done at 19 57 38 UTC on 2026-11-30.
