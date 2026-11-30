@@ -17167,3 +17167,36 @@ This round's own brief stands verified
   standing done whole inside it, the
   wrapper standing at exit 0 at 08 02
   06 UTC on the same day.
+
+- IP-295. The verification family
+  stands clean whole. The pin suite
+  stands at 241 passed and 0 failed
+  over its nineteen targets, the count
+  standing taken two ways, by the
+  suite's own result lines summed and
+  by its Running lines counted. The
+  golden stands whole by its digest
+  alone, the converted tape standing
+  at 1,663 bytes and digesting to
+  cc9c4e01fca418dcc33114caf75fae1f6bf0d401f297b5d61f6776903fa955a3,
+  the golden identity standing
+  contracted as the digest alone under
+  IP-151's ruling on the sister
+  record. The oracle suite stands at
+  15 passed under pytest. The clone
+  refusal stands at exit 4 under a
+  fresh empty HOME, the credential
+  helper standing unable to load its
+  store with no keyring standing
+  behind it. The family's own course
+  stands disclosed whole. Its single
+  launch ran every leg whole inside
+  one hold of this lane's own lock,
+  the pin suite standing at exit 0 on
+  its first try, the golden standing
+  done on its first attempt, the
+  oracle standing at exit 0 on its
+  first try, and the refusal standing
+  at exit 4 on its first attempt, the
+  phase standing done at 08 12 47 UTC
+  on 2026-11-30.
