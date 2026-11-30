@@ -17671,3 +17671,53 @@ This round's own brief stands verified
   with the neighbor band standing at
   34 members and every band member
   folding clean of the barred set.
+
+- IP-300. The fold stands proven on
+  both arms over the fold set derived
+  at exactly the pinned sixteen in
+  IP-299. The Rust arm convicts all 48
+  planted cells, the sixteen folding
+  codepoints planted in turn in each
+  of the three documents, holds all 68
+  neighbor cells clean, and passes the
+  emptied document cells at 3 of 3,
+  with the wrong verdict list empty
+  and the documents standing pristine
+  at the arm's close. The Python arm
+  stands at the same figures whole, 48
+  of 48 convicted, 68 of 68 neighbors
+  clean, the emptied cells at 3 of 3,
+  the wrong list empty, and the
+  documents pristine at its close. The
+  phase's course stands disclosed
+  whole. Its first launch took the
+  lane lock at once, built the fold
+  copy on its first try, and built the
+  copy's test binaries at exit 0 on
+  the first try, and the Rust arm
+  completed whole on its first launch
+  inside that hold. The Python arm's
+  first launch then died on the box's
+  disk quota fault in the emptied
+  stage, after the fold cells and the
+  neighbor cells had completed whole
+  and the first emptied cell had
+  passed. Its second launch died on
+  the same fault in the final restore,
+  after the fold and neighbor cells
+  had completed whole a second time.
+  Its third launch died to a box
+  restart at the fifty-ninth neighbor
+  cell, the fold cells complete a
+  third time. The standing house
+  remedy ran inside the course, the
+  download caches cleared and the
+  spent build outputs of landed rounds
+  pruned, and the phase's second
+  launch carried the Python arm alone
+  on a copy rebuilt from the same
+  verified sources, the Rust arm
+  standing on the first launch's
+  completed run, and the Python arm
+  completed whole on that launch's
+  first attempt.
