@@ -17085,3 +17085,42 @@ This round's own brief stands verified
   with the neighbor band standing at
   34 members and every band member
   folding clean of the barred set.
+
+- IP-293. The fold stands whole on
+  both arms. The fold census by
+  IP-278's method stands complete on
+  the Rust arm and on the Python arm
+  alike, each arm standing convicted
+  on all forty-eight fold cells, the
+  sixteen pinned members standing
+  planted in each of the three
+  documents in turn, with no cell
+  standing unclear and none standing
+  wrong. The neighbor census stands
+  clean on both arms, the band
+  standing at thirty-four members with
+  every one of its sixty-eight cells,
+  each member standing planted in the
+  README and in PRACTICE, standing
+  passed on both arms. The emptied
+  documents stand passed at three of
+  three on both arms. The phase's own
+  course stands disclosed whole. Its
+  single launch built the fold copy
+  and its test binaries whole on their
+  first tries and ran both arms whole
+  inside one hold of this lane's own
+  lock, the Rust arm standing done
+  inside it and the Python arm
+  standing run whole on the same
+  launch with the interpreter path
+  repair standing in place from the
+  start, PYTHONPATH standing set to
+  the user site packages where pytest
+  stands installed, so the arm stood
+  able to convict from its first cell.
+  No cell on either arm stood unclear
+  or wrong, and the three documents
+  stand pristine at each arm's close,
+  their blobs standing verified
+  against the base worktree.
