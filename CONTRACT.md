@@ -16461,3 +16461,56 @@ This round's own brief stands verified
   on 2026-11-30. No cell on either arm
   at any completed run stood unclear
   or wrong.
+
+- IP-287. The guard's bite stands
+  proven by mutation on the Round 44
+  base, the proof standing run whole
+  on a fresh copy of the base worktree
+  inside one lane-lock hold on the
+  first launch. The pristine guard
+  stands at exit 0 against the
+  unmutated README, its blob standing
+  at
+  e43e7526806092ebb8ab1d7e416dd0dad3710db3,
+  the named guard test standing passed
+  with the documents suite's other
+  twelve standing filtered out of that
+  run. The first mutation advanced the
+  status line's printed rounds from 43
+  to 44 with the bullet's statement
+  standing at 43, and the guard
+  refused it at exit 101, its panic
+  standing at line 576 of
+  tests/test_documents.rs with left 43
+  and right 44, the bullet's value
+  standing against the status digits
+  as the assert reads them. The README
+  stood restored after it, its blob
+  verified whole before the second
+  mutation ran. The second mutation
+  moved the README's printed range
+  bound from IP-282 to IP-281 with the
+  contract's latest closure record
+  standing at IP-282, and the guard
+  refused it at exit 101, its panic
+  standing at line 598 with left 281
+  and right 282, the printed bound
+  standing against the latest closure
+  record as the assert reads them. The
+  README stood restored after that
+  mutation as well, its blob verified
+  whole, and the restored suite stands
+  at exit 0 whole, thirteen documents
+  tests and seven practice tests
+  standing passed and none standing
+  failed. The guard's extension at
+  IP-141, charged again for this
+  round, stands proven from both sides
+  on this base, the two mutations
+  standing as the two sides of its
+  agreement, each refusal standing
+  measured at the assert the test
+  source carries, the lines standing
+  read at this lane's hand in the
+  settlement item before the proof
+  ran.
