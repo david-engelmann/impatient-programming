@@ -17627,3 +17627,47 @@ This round's own brief stands verified
   lane's hand against their trees at
   forty-three of forty-three, fifty of
   fifty, and ten of ten.
+
+- IP-299. The base gate stands clean
+  whole on the Round 46 base, main at
+  db5f75e321aadaee84a3388904e8b82bc936eeac
+  with its tree at
+  80ad29002eddf5bbab69cae5d68d982b14d5b416.
+  The scan exits 0, and fmt, clippy,
+  and the full test suite each stand
+  at exit 0 on the first attempt
+  inside the counted hold, the
+  documents suite standing at 13
+  passed, the practice suite at 7
+  passed, and the doc tests at 0. The
+  gate's own course stands disclosed
+  whole. Its single launch took the
+  shared build slot at once at 11 32
+  52 UTC on 2026-11-30 with no wait
+  standing, every leg landing on its
+  first try inside the one hold, the
+  gate standing done at 11 33 57 UTC
+  on the same day. The counting pass
+  over the whole base tree stands at
+  colon 1,601 and semicolon 1,118 raw,
+  the folded channel standing
+  identical, with the other seven
+  barred characters at zero on both
+  channels across the tree's
+  forty-three files, and the three
+  documents at zero on all nine raw
+  and folded. The pass ran in two
+  channels, the in-memory channel over
+  the tree as fetched through the API
+  and the disk channel over the
+  extracted worktree, and the two
+  agree figure for figure, CONTRACT.md
+  itself standing at colon 38 and
+  semicolon 22 raw, its standing
+  figures unmoved. The fold set
+  derivation stands in the same hold,
+  deriving exactly the pinned sixteen
+  from the document test's fold table,
+  with the neighbor band standing at
+  34 members and every band member
+  folding clean of the barred set.
