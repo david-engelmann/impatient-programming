@@ -17200,3 +17200,27 @@ This round's own brief stands verified
   at exit 4 on its first attempt, the
   phase standing done at 08 12 47 UTC
   on 2026-11-30.
+
+- IP-296. Round 45 closes with its
+  family standing counted whole in the
+  items ahead of this one. The
+  settlement read PR 74 back whole and
+  settled the shell's true final form,
+  and the base gate, the fold on both
+  arms, the guard's bite on this
+  round's own figures, and the
+  verification family each stand
+  executed at this lane's hand on the
+  base the round opened on. The README
+  rounds line stands moved to 45 in
+  this commit alone, its range line
+  standing moved with it to close at
+  this item, and the closure gate
+  stands charged to run whole on this
+  closure tree itself, its figures
+  standing in the post-closure record
+  that follows this one outside the
+  range. The Install question, IP-63,
+  stands carried open into Round 46 on
+  David's word, untouched by this
+  round as by the last.
