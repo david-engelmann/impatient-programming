@@ -17721,3 +17721,35 @@ This round's own brief stands verified
   completed run, and the Python arm
   completed whole on that launch's
   first attempt.
+
+- IP-301. The guard's bite stands
+  proven by mutation on this round's
+  own figures from both sides. On a
+  fresh copy of the verified base
+  worktree, the guard test passes
+  whole against the pristine README,
+  its blob standing at
+  d5cc3b6b2d7d772ba9a5b2fd537eddfc76ca2c74.
+  The digits mutation, the README's
+  rounds line advanced from 45 to 46
+  with the contract unmoved, stands
+  refused at exit 101, the guard's
+  state assertion failing at line 576
+  of the document tests with left 45
+  and right 46. The range mutation,
+  the README's contract line restated
+  from IP-1 to IP-296 down to IP-1 to
+  IP-295 with the contract unmoved,
+  stands refused at exit 101, the
+  guard's range assertion failing at
+  line 598 with left 295 and right
+  296. The README stands restored and
+  blob verified after each mutation,
+  and the restored suite passes whole
+  at exit 0. The proof's course stands
+  disclosed whole. It ran inside one
+  lane lock hold taken at once, the
+  mutation proof completing whole on
+  its first launch with no wrapper
+  death and no retry standing anywhere
+  in its course.
