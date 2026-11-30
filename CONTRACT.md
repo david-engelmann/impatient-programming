@@ -18328,3 +18328,92 @@ Every figure in this item was produced
   it agrees because the same tree
   state was measured again and yielded
   it.
+
+- IP-307. The fold stands proven whole
+  again in this round, on the fresh
+  derivation and on both arms. The
+  derivation stands in IP-306 beside
+  the base counts, the fold set
+  standing derived fresh from the
+  interpreter's own tables at exactly
+  the pinned sixteen codepoints, the
+  neighbor band of thirty-four
+  standing with none of its members
+  folding onto the barred set, so the
+  set the cells below exercise stands
+  proven to be the whole fold set and
+  nothing else, on this round's own
+  derivation and not on any earlier
+  round's word.
+
+The cells ran under the hardened
+  discipline on a fold copy built
+  fresh from the verified base
+  worktree with the oracle's two
+  Python test files overlaid from the
+  verified oracle extraction, the copy
+  standing outside the worktree the
+  gate measured, under this lane's own
+  lock on the IP-130 precedent for the
+  phase's whole lifetime on this box,
+  every cell's planted bytes standing
+  verified immediately before its run
+  and still standing immediately after
+  it, a run overtaken by the fault's
+  delayed flush standing void and
+  retried rather than counted. The
+  phase ran whole on its first launch,
+  no cell standing voided in either
+  arm.
+
+On the Rust arm the fold cells
+  convicted 48 of 48, sixteen folded
+  codepoints standing planted in turn
+  in each of the three documents, the
+  README, the manifesto, and the
+  practice guide, every planted cell
+  standing refused by the copy bar
+  test that guards it, the wrong list
+  standing empty. The neighbor cells
+  passed clean 68 of 68, thirty-four
+  codepoints standing adjacent to the
+  fold set in the codepoint space,
+  standing planted in turn in the
+  README and the practice guide, no
+  neighbor standing convicted, the
+  wrong list standing empty. The
+  emptied documents passed 3 of 3,
+  each document standing emptied in
+  turn and its guard standing
+  satisfied, the wrong list standing
+  empty. At the arm's end the three
+  documents stood pristine, byte for
+  byte the verified base bytes.
+
+On the Python arm, the oracle's own
+  suites standing overlaid on the same
+  fold copy, the fold cells convicted
+  48 of 48, the neighbor cells passed
+  clean 68 of 68, and the emptied
+  documents passed 3 of 3, the wrong
+  list standing empty at every count,
+  and at the arm's end the three
+  documents stood pristine again. The
+  two implementations of the copy bar,
+  the Rust port and the Python oracle
+  it was ported from, stand in exact
+  agreement on every cell of the fold,
+  on every neighbor, and on every
+  emptied document, in this round as
+  in the last.
+
+Nothing in the fold's exercise touched
+  the verified worktree, the fold copy
+  standing apart from it and the
+  documents standing pristine at both
+  arms' ends, and nothing in this item
+  rests on an earlier round's fold
+  record. The derivation, the cells,
+  and the pristine checks were all
+  executed at this lane's hand in this
+  round.
