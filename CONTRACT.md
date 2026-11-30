@@ -17124,3 +17124,46 @@ This round's own brief stands verified
   stand pristine at each arm's close,
   their blobs standing verified
   against the base worktree.
+
+- IP-294. The guard's bite stands
+  proven by mutation on this round's
+  own figures. The pristine guard test
+  stands at exit 0 against the README
+  at its base blob 13d2ae60. The
+  digits mutation, the rounds line
+  standing moved from 44 to 45 with
+  the contract standing unmoved,
+  stands refused at exit 101, the
+  panic standing at the state
+  assertion at line 576 with left 44
+  and right 45. The range mutation,
+  the range line standing moved from
+  IP-289 to IP-288 with the contract
+  standing unmoved, stands refused at
+  exit 101, the panic standing at the
+  range assertion at line 598 with
+  left 288 and right 289. The README
+  stands restored after each mutation
+  with its blob standing verified, and
+  the restored suite stands at exit 0.
+  The proof's own course stands
+  disclosed whole. The phase wrapper's
+  first two launches died at their log
+  redirects on the box write fault's
+  signature, running nothing, and its
+  lock open then stood refused at the
+  wrapper's own line across its
+  foreground tries while the identical
+  open in the parent shell stood good,
+  so the proof ran inside a lane lock
+  the parent shell held. Its first
+  course under that hold stood killed
+  at about sixteen minutes with its
+  output standing lost to its pipe,
+  counting nowhere. The counted course
+  ran detached under the same hold,
+  the lock standing taken at 08 00 51
+  UTC on 2026-11-30, and the proof
+  standing done whole inside it, the
+  wrapper standing at exit 0 at 08 02
+  06 UTC on the same day.
