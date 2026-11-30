@@ -16390,3 +16390,74 @@ This round's own brief stands verified
   with the neighbor band standing at
   34 members and every band member
   folding clean of the barred set.
+
+- IP-286. The fold stands whole on
+  both arms. The fold census by
+  IP-278's method stands complete on
+  the Rust arm and on the Python arm
+  alike, each arm standing convicted
+  on all forty-eight fold cells, the
+  sixteen pinned members standing
+  planted in each of the three
+  documents in turn, with no cell
+  standing unclear and none standing
+  wrong. The neighbor census stands
+  clean on both arms, the band
+  standing at thirty-four members with
+  every one of its sixty-eight cells,
+  each member standing planted in the
+  README and in PRACTICE, standing
+  passed on both arms. The emptied
+  documents stand passed at three of
+  three on both arms. The phase's own
+  course stands disclosed whole. Its
+  first launch built the fold copy and
+  its test binaries whole on their
+  first tries and ran the Rust arm's
+  fold cells whole and its neighbor
+  cells to sixty-two of sixty-eight,
+  and the box restart killed that
+  launch during the neighbor cells
+  with no figure standing counted from
+  it. Its second launch rebuilt the
+  copy and the binaries whole and ran
+  the Rust arm whole inside it, the
+  fold standing convicted at
+  forty-eight of forty-eight, the
+  neighbors standing clean at
+  sixty-eight of sixty-eight, and the
+  emptied documents standing passed at
+  three of three, and its Python arm
+  then stood unable to convict, the
+  interpreter carrying no pytest on
+  its default path in that shell's
+  environment, every cell standing
+  unclear on that ground alone, and
+  this lane stopped that arm with its
+  Rust arm's results standing banked
+  in its log. The Python arm then ran
+  under its own relaunch with the
+  interpreter path repair standing in
+  place from the start, PYTHONPATH
+  standing set to the user site
+  packages where pytest 9.1.1 stands
+  installed, the fold copy's three
+  documents standing restored from the
+  pristine base worktree with their
+  blobs verified before the arm ran.
+  Its first relaunch ran the fold
+  cells to twenty-eight of forty-eight
+  and the box restart killed it there,
+  no figure standing counted from it.
+  Its second relaunch ran the arm
+  whole at the first attempt inside
+  its hold, the fold standing
+  convicted at forty-eight of
+  forty-eight, the neighbors standing
+  clean at sixty-eight of sixty-eight,
+  and the emptied documents standing
+  passed at three of three, the arm
+  standing at exit 0 at 04 12 12 UTC
+  on 2026-11-30. No cell on either arm
+  at any completed run stood unclear
+  or wrong.
