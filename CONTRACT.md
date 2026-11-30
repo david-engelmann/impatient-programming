@@ -18495,3 +18495,69 @@ The closure-form attack stands proven
   as in the law the closure at IP-310
   is charged to obey from its first
   byte.
+
+- IP-309. The verification family
+  stands whole. The pin extraction
+  stands assembled fresh in this round
+  from the pinned flighttape tree
+  74a83298aeb31c82e62b9fb0c613f5bc8600799e,
+  fifty blobs standing verified blob
+  for blob against the tree the API
+  returned for that commit, its tree
+  standing at
+  afd4d7d13520411e003762548fc79082a1b9cf6e,
+  no reliance standing on any earlier
+  round's copy. The pin's own suite
+  runs clean on the fresh extraction,
+  cargo test standing at exit 0 with
+  241 tests passing summed over
+  nineteen zero-failed result lines
+  and no nonzero-failed line standing
+  anywhere in its output, and the
+  pin's test list standing counted
+  independently at 241, the two counts
+  agreeing. The phase ran under this
+  lane's own lock on this box and
+  every leg below stands from its
+  first try.
+
+The golden stands whole by its digest
+  alone. The golden fixture converts
+  at exit 0 to a tape of 1,663 bytes,
+  the fixture itself standing at 1,661
+  bytes in the fresh extraction, and
+  the tape's digest stands computed
+  and matched against the one value
+  this contract carries for it,
+  cc9c4e01fca418dcc33114caf75fae1f6bf0d401f297b5d61f6776903fa955a3,
+  the digest command standing at exit
+  0 on the match, and the pin's verify
+  command standing run against the
+  tape and the same digest at exit 0.
+  No stored converted tape was
+  consulted and no second digest value
+  was admitted anywhere in the leg.
+
+The oracle extraction stands assembled
+  fresh in this round from its tree
+  81cac2bb225f0a4edd847e794ca0740635604365,
+  ten blobs standing verified blob for
+  blob, and its suite stands run under
+  pytest at exit 0 with fifteen tests
+  passing and none failing, the Python
+  original of this repository's own
+  suites standing green beside its
+  Rust port in this round as in the
+  last.
+
+The clone refusal stands re-proven.
+  The clone command the manifesto
+  prints for this repository, run
+  under a fresh empty home with no
+  credential standing anywhere in it,
+  stands refused at exit 4 on its
+  first attempt, the refusal standing
+  in the tool's own words on the log,
+  the repository's privacy standing as
+  a behavior and not only as a claim
+  in its documents.
