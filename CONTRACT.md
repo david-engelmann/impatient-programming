@@ -16609,3 +16609,80 @@ This round's own brief stands verified
   range on David's word, IP-63
   standing carried open untouched into
   Round 45.
+
+- IP-290. The closure gate stands run
+  whole on the closure tree itself,
+  the tree standing extracted fresh
+  through the API from the pushed
+  closure commit and verified blob for
+  blob at forty-three of forty-three
+  before the gate ran. The gate stood
+  run under this lane's own lock on
+  its first launch, its hold standing
+  taken at once at 04 28 26 UTC on
+  2026-11-30 and the gate standing
+  done at 04 30 08 UTC on the same
+  day. The scan stands at exit 0 on
+  its first try, and fmt, clippy, and
+  the test suite each stand at exit 0
+  on their first tries inside the same
+  hold, the documents suite standing
+  at thirteen passed, the practice
+  suite at seven passed, and the doc
+  tests at zero. The counting pass
+  over the closure tree stands at
+  colon 1,601 and semicolon 1,118 raw,
+  the folded channel standing
+  identical, with the three documents
+  at zero on all nine barred
+  characters raw and folded. The
+  guard's state agreement stands read
+  from the gate's own pass, the
+  closure at IP-289 standing
+  recognized in its form from the
+  start, the README's digits and its
+  range standing agreed with the
+  contract's latest closure record on
+  the closure tree itself, no repair
+  to the closure standing owed and
+  none standing made. One repair
+  stands disclosed whole against the
+  closure commit itself. The closure
+  push first landed contract alone as
+  commit
+  2ad2fe7ef9ca9a1894ca3a6ad10faf1cb2fd17d4
+  at tree
+  0d95ea721e524fa6ab6ad87f594303639fa77599,
+  this lane having invoked the push
+  instrument without its fourth
+  argument, the README bound standing
+  carried as an argument and not by
+  the environment variable this lane
+  set, so the README move the closure
+  commit alone must carry did not
+  land, and the error stands as this
+  lane's own. The repair stood made
+  before the closure gate ran and
+  before any pull request stood open.
+  The closure commit stood rebuilt on
+  the same parent with its contract
+  blob standing byte-identical at
+  e637fb2fb2f72a8343d2c656a6396eeb44e22fd4
+  and the README move inside it, the
+  branch head standing asserted
+  immediately before the update and
+  this lane's own branch standing
+  force updated once, the closure
+  commit now standing at
+  a4ce6a999eaa24c5be2f67a090ee18e6f40e26b0
+  with its tree at
+  e080834c456cfd0412ec9ba9bf026c35b4567686
+  and its README at blob
+  13d2ae60c97422ffd76743144f24f014cad46e92,
+  the gate of record above standing
+  run on that repaired closure tree.
+  The first closure commit stands
+  superseded on the branch and stands
+  referenced by no pull request, and
+  no other commit in the round stands
+  affected by the repair.
