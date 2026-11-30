@@ -17753,3 +17753,35 @@ This round's own brief stands verified
   its first launch with no wrapper
   death and no retry standing anywhere
   in its course.
+
+- IP-302. The verification family
+  stands whole. The pin suite in the
+  fresh verified pin extraction stands
+  at 241 passed and 0 failed over its
+  nineteen targets, counted two ways,
+  the per-suite result lines summed
+  and the test list counted, both
+  standing at 241. The golden stands
+  whole by digest alone, the pin's own
+  binary converting the pinned fixture
+  fresh to a tape of 1,663 bytes
+  digesting to the golden digest
+  cc9c4e01fca418dcc33114caf75fae1f6bf0d401f297b5d61f6776903fa955a3,
+  the digest and verify commands each
+  standing at exit 0. The oracle suite
+  in the fresh verified oracle
+  extraction stands at 15 passed under
+  pytest at exit 0. The clone refusal
+  stands reproduced, the printed
+  GitHub CLI clone command refused at
+  exit 4 under a fresh empty HOME. The
+  family's course stands disclosed
+  whole. It ran inside one lane lock
+  hold taken at once, and every leg
+  landed on its first try, the pin
+  suite on its first try, the golden
+  on its first attempt, the oracle
+  suite on its first try, and the
+  clone refusal on its first attempt,
+  with no retry standing anywhere in
+  the family's course.
