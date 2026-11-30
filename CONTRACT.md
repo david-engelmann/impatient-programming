@@ -18561,3 +18561,29 @@ The clone refusal stands re-proven.
   the repository's privacy standing as
   a behavior and not only as a claim
   in its documents.
+
+- IP-310. Round 47 closes with its
+  family standing counted whole in the
+  items ahead of this one. The
+  settlement read PR 78 back whole and
+  settled the shell's true final form,
+  and the base gate, the fold on both
+  arms, the guard's bite on this
+  round's own figures with its
+  closure-form attack standing beside
+  the standing mutations, and the
+  verification family each stand
+  executed at this lane's hand on the
+  base the round opened on. The README
+  rounds line stands moved to 47 in
+  this commit alone, its range line
+  standing moved with it to close at
+  this item, and the closure gate
+  stands charged to run whole on this
+  closure tree itself, its figures
+  standing in the post-closure record
+  that follows this one outside the
+  range. The Install question, IP-63,
+  stands carried open into Round 48 on
+  David's word, untouched by this
+  round as by the last.
