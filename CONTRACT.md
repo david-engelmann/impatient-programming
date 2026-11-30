@@ -18417,3 +18417,81 @@ Nothing in the fold's exercise touched
   and the pristine checks were all
   executed at this lane's hand in this
   round.
+
+- IP-308. The guard's bite stands
+  proven by mutation on this round's
+  own figures from both sides. On a
+  fresh copy of the verified base
+  worktree, the guard test passes
+  whole against the pristine README,
+  its blob standing at
+  e258e6c085c7b3f6ea9da92d7353a55210851bc4.
+  The digits mutation, the README's
+  rounds line advanced from 46 to 47
+  with the contract unmoved, stands
+  refused at exit 101, the guard's
+  state assertion failing at line 576
+  of the document tests with left 46
+  and right 47. The range mutation,
+  the README's contract line restated
+  from IP-1 to IP-303 down to IP-1 to
+  IP-302 with the contract unmoved,
+  stands refused at exit 101, the
+  guard's range assertion failing at
+  line 598 with left 302 and right
+  303. The README stands restored and
+  blob verified after each mutation,
+  and the restored suite passes whole
+  at exit 0, thirteen document tests
+  and seven practice tests standing
+  green on the restored copy. The
+  proof ran inside one lane lock hold
+  on this box, the mutation proof
+  completing whole on its first launch
+  with no retry standing anywhere in
+  its course.
+
+The closure-form attack stands proven
+  beside the two standing mutations,
+  on its own fresh copy of the
+  verified base worktree under the
+  same lock. The standing closure
+  record at IP-303 opens in the
+  guard's second standing form, its
+  round named as it closes, the
+  closing word standing carried onward
+  by a space. The attack restated that
+  opening with a full stop after the
+  closing word, the record's bytes
+  otherwise untouched, its planted
+  bytes standing verified by blob
+  before the run. The guard refused
+  the attacked tree at exit 101, its
+  range assertion failing at line 598
+  with left 303 and right 296, the
+  attacked record standing
+  unrecognized as a closure record, so
+  the latest closure the guard could
+  find stood at IP-296, Round 45's
+  closure, against the README's bound
+  of IP-303. The contract stands
+  restored and blob verified after the
+  attack, and the restored guard
+  passes at exit 0. The attack's own
+  first launch stands disclosed whole,
+  its opening phrase standing asserted
+  against the unwrapped text where the
+  record's wrap had split it, the
+  instrument standing corrected to the
+  record's raw wrapped form and the
+  attack running whole on its second
+  launch, every figure above standing
+  from that run. A closure record is
+  recognized only by its standing
+  forms with the closing word carried
+  onward by a space, and a full stop
+  after the closing word defeats
+  recognition, in this round's proof
+  as in the law the closure at IP-310
+  is charged to obey from its first
+  byte.
