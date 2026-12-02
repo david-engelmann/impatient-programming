@@ -20518,3 +20518,42 @@ Cargo test stands at 20 tests passing,
   the pinned sixteen, and its neighbor
   band stands at 34 with no member
   folding onto the barred set.
+
+- IP-329. The fold ran whole against
+  the base tree at main 9a40ce9d on a
+  fold copy assembled fresh from the
+  extracted base with the oracle's two
+  Python suites laid over it, the lane
+  lock held for the whole phase. The
+  phase's first launch died in a
+  runtime restart with the Rust arm
+  standing at 28 of 48 convictions in
+  its log and no stage completed, and
+  the second launch ran the phase
+  whole on its first cycle, done at 22
+  24 21 UTC.
+
+The Rust fold test convicted all 48
+  planted folds, sixteen codepoints
+  across the three documents, each
+  planted character folding onto its
+  barred target under the suite's
+  normalization, and the emptied
+  control passed all three documents,
+  so an emptied document still
+  satisfies the copy bar. The neighbor
+  sweep planted all 68 near neighbors
+  of the fold set across the three
+  documents and every one stayed
+  clean, none folding onto a barred
+  character. The Python oracle's fold
+  test, the repository's own
+  implementation, convicted the same
+  48 folds with the same emptied
+  control and the same 68 clean
+  neighbors. Wrong convictions stand
+  at zero on both arms, and the fold
+  copy's planted documents stand
+  restored to their base bytes and
+  verified against the base blobs one
+  for one.
