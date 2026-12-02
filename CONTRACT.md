@@ -20008,3 +20008,57 @@ This round runs IP-320 through IP-326.
   the closure, and the post-closure
   closure gate record stand as this
   round's items in that order.
+
+- IP-321. The base gate for Round 49
+  ran whole on the base tree at main
+  761f7a9a, extracted fresh through
+  the API at this lane's own target
+  path with its 43 blobs verified one
+  for one as they landed, the pin
+  beside it at 50 of 50 against
+  afd4d7d1 and the oracle at 10 of 10.
+  The Codespace course for this
+  segment stands exhausted at its
+  bound of three in the attempts
+  ledger, every attempt refused on
+  billing at HTTP 402 account-wide,
+  and the gate ran on the disclosed
+  local course under the shared build
+  slot. Launch 1 started at 13 56 47
+  UTC and stood queued on the slot
+  until the runtime restart killed its
+  waiter with no stage run. Launch 2
+  started at 14 46 34 UTC, held the
+  slot at once, and ran the gate whole
+  on its first cycle, every stage at
+  exit 0 on its first try, done at 14
+  47 33 UTC.
+
+Cargo test stands at 20 tests passing,
+  13 in the documents suite and 7 in
+  the practice suite with no
+  doc-tests, the codepoint scan
+  standing clean with no em dash and
+  no en dash anywhere in the tree,
+  rustfmt at exit 0, and clippy at
+  exit 0 under denied warnings. The
+  counting pass counted its planted
+  control first, the raw vector
+  standing at one in each of the nine
+  places and the folded vector at 4,
+  4, 2, 1, 1, 0, 0, 0, 0 exactly as
+  charged. The whole tree stands at
+  colon 1,601 and semicolon 1,118, the
+  raw and folded vectors identical,
+  and the three documents stand at
+  zero on all nine barred characters
+  raw and folded. The base contract's
+  own standing figures stand at colon
+  38 and semicolon 22, carried text
+  with none standing in any span this
+  round appends. The fold set
+  derivation enumerated the whole
+  codepoint space and derived exactly
+  the pinned sixteen, and its neighbor
+  band stands at 34 with no member
+  folding onto the barred set.
