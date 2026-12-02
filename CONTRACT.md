@@ -20557,3 +20557,53 @@ The Rust fold test convicted all 48
   restored to their base bytes and
   verified against the base blobs one
   for one.
+
+- IP-330. The guard stood proven again
+  on the base tree at main 9a40ce9d,
+  its asserts read from the test
+  source at this lane's hand before
+  any planting, the state assert
+  standing at line 576 of
+  tests/test_documents.rs and the
+  range assert at line 598, unmoved
+  from the Round 49 figures. The
+  phase's first launch exhausted its
+  three mutation launches on a missing
+  guard copy, the phase script
+  expecting the copy of the verified
+  base extraction to stand assembled
+  beside it and this lane's adaptation
+  having missed that assembly step, a
+  lane setup miss with no conviction
+  attempted, and the second launch ran
+  the phase whole on its first cycle
+  with the copy assembled, done at 22
+  38 22 UTC.
+
+The digits mutation moved the README's
+  rounds statement from 49 to 50 while
+  the spelled count stood at
+  forty-nine, and the documents suite
+  failed at exit 101 on the state
+  assert at line 576 with left 49 and
+  right 50. The range mutation moved
+  the README's range line from IP-325
+  to IP-324, and the suite failed at
+  exit 101 on the range assert at line
+  598 with left 324 and right 325. The
+  full-stop attack replaced the space
+  after the latest closure record's
+  closing word with a full stop, the
+  opening of IP-325 reading Round 49
+  closes. With its settlement
+  following, and the suite failed at
+  exit 101 on the range assert at line
+  598 with left 325 and right 317, the
+  recognized latest closure falling
+  back to the Round 48 closure record
+  at IP-317 when IP-325's opening no
+  longer matches the closure form.
+  Every mutated file stands restored
+  and verified against its base blob,
+  the README at 8dcda499 and the
+  contract at 6160950d.
