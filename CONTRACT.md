@@ -19578,3 +19578,92 @@ This closure carries the README move
   this record the count of closed
   rounds stands at forty-eight of one
   hundred.
+
+- IP-318. The closure gate of record
+  for Round 48 stands executed whole
+  on the closure tree itself, as the
+  closure-form law charges, and this
+  record stands outside the Status
+  range carrying its figures. The
+  closure tree stands at
+  80afc6a1ae63a3ea1f00df631cf8bb6cc829d5da
+  under the closure commit
+  8db9da671625ca584efbfbe43620b0bda3e180d3,
+  and it stands extracted fresh from
+  that pushed commit at this lane's
+  hand and verified blob for blob at
+  forty-three of forty-three against
+  the tree the API returned before the
+  gate ran on it, the contract
+  standing at 703,711 bytes in it and
+  the README standing at 8,148 bytes
+  with its triple standing moved, its
+  own bullet at forty-eight of one
+  hundred rounds closed, its status
+  bullet at Closed perfection rounds,
+  48 of 100, and its range line at
+  Contract, IP-1 to IP-317.
+
+The gate's course stands disclosed
+  whole. The per-repo Codespace course
+  stood charged first for this segment
+  under the standing heavy-build order
+  and stands exhausted at its own
+  bound of three attempts, each
+  refused on billing at HTTP 402
+  account-wide, the standing machine
+  refusing at its start endpoint on
+  the first and third attempts and a
+  fresh create under the standing
+  recipe refusing on the second, so
+  the gate ran on the local course
+  under this lane's own lock on the
+  closure extraction itself, its
+  compiler standing at rustc 1.91.1 as
+  this box's gate compiler. The gate
+  ran whole on its first local launch
+  with no retry standing anywhere in
+  its course, the scan leg and the
+  format leg and the clippy leg and
+  the test leg each standing executed
+  at exit 0 on its first try inside
+  the one hold. The test leg stands
+  paired per its result lines at
+  thirteen documents and seven
+  practice with no doc tests, the
+  guard standing passed within it on
+  the moved values, the status
+  assertion holding at 48 against the
+  Closed word and the range assertion
+  holding at 317 against the closure
+  record at IP-317 standing in its
+  recognized form. The counting pass
+  stands re-run on the closure tree at
+  colon 1,601 and semicolon 1,118 raw
+  and folded with no growth over the
+  base figures, the three documents
+  standing at zero on all nine barred
+  characters raw and folded, and the
+  contract itself standing at colon 38
+  and semicolon 22 in carried text,
+  the round's six items standing
+  written under the
+  nine-barred-character law and
+  carrying none of either into the
+  tree. The gate stands done at 11 20
+  57 UTC on 2026-12-02.
+
+No closure repair stood owed and none
+  was made, the closure standing
+  carried in its single assembly with
+  the README triple standing bound
+  into its push by the instrument's
+  fourth argument, and no force update
+  stands anywhere on this branch. This
+  record stands as the round's last,
+  its figures standing produced at
+  this lane's hand on the closure tree
+  itself, and the round's settlement
+  of this gate stands charged to no
+  later item, the record standing
+  complete here.
