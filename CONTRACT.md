@@ -20175,3 +20175,37 @@ Cargo test stands at 20 tests passing,
   follows the pull request, and the
   contract at this closure head stands
   at 724,179 bytes.
+
+- IP-326. The closure gate for Round
+  49 ran whole on the closure tree
+  itself, the tree at 2a6339bf
+  extracted fresh through the API with
+  its 43 blobs verified one for one as
+  they landed, on the disclosed local
+  course, the Codespace course for
+  this segment standing exhausted at
+  its bound of three on billing
+  refusals in the attempts ledger. The
+  gate's lock stood held for its whole
+  lifetime and every stage passed at
+  exit 0 on its first try. Cargo test
+  stands at 20 passing on the closure
+  tree, 13 in the documents suite and
+  7 in the practice suite, the
+  state-agreement test among them
+  passing with the README bound at 325
+  against the closure record the guard
+  recognizes at IP-325. The codepoint
+  scan stands clean, rustfmt at exit
+  0, and clippy at exit 0 under denied
+  warnings. The counting pass counted
+  its planted control first at the
+  standing vectors and stands at colon
+  1,601 and semicolon 1,118 raw and
+  folded over the whole tree, the
+  three documents at zero on all nine,
+  and the closure contract's own
+  standing figures unmoved at colon 38
+  and semicolon 22. This record stands
+  outside the Status range, and the
+  range stands closed at IP-325.
