@@ -20464,3 +20464,57 @@ This round runs IP-327 through IP-333.
   post-closure closure gate record
   stand as this round's items in that
   order.
+
+- IP-328. The base gate for Round 50
+  ran whole on the base tree at main
+  9a40ce9d, extracted fresh through
+  the API at this lane's own target
+  path with its 43 blobs verified one
+  for one as they landed, the pin
+  beside it at 50 of 50 against
+  afd4d7d1 and the oracle at 10 of 10.
+  The Codespace course for this
+  segment stands exhausted at its
+  bound of three in the attempts
+  ledger, every attempt refused on
+  billing at HTTP 402 account-wide.
+  Launch 1 started at 20 15 02 UTC and
+  stood queued on the shared build
+  slot until its bounded sixty minute
+  wait expired unacquired at 21 15 02
+  UTC with no stage run. Launch 2
+  started at 21 17 35 UTC under the
+  lane's own lock on the standing
+  precedent form and ran the gate
+  whole on its first cycle, every
+  stage at exit 0 on its first try,
+  done at 21 18 57 UTC.
+
+Cargo test stands at 20 tests passing,
+  13 in the documents suite and 7 in
+  the practice suite with no
+  doc-tests, the codepoint scan
+  standing clean with no em dash and
+  no en dash anywhere in the tree,
+  rustfmt at exit 0, and clippy at
+  exit 0 under denied warnings. The
+  counting pass counted its planted
+  control first, the raw vector
+  standing at one in each of the nine
+  places and the folded vector at 4,
+  4, 2, 1, 1, 0, 0, 0, 0 exactly as
+  charged. The whole tree stands at
+  colon 1,601 and semicolon 1,118, the
+  raw and folded vectors identical,
+  and the three documents stand at
+  zero on all nine barred characters
+  raw and folded. The base contract's
+  own standing figures stand at colon
+  38 and semicolon 22, carried text
+  with none standing in any span this
+  round appends. The fold set
+  derivation enumerated the whole
+  codepoint space and derived exactly
+  the pinned sixteen, and its neighbor
+  band stands at 34 with no member
+  folding onto the barred set.
