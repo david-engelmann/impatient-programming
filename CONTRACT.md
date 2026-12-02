@@ -19723,3 +19723,288 @@ IP-315 stands unrewritten, and every
   record stands outside the Status
   range in the repair record posture,
   and the range stands through IP-317.
+
+- IP-320. Round 48 stands read back
+  whole for this round's settlement,
+  from the live record at this lane's
+  own hand. Pull request 83 carried
+  Round 48 on the title "Round 48, the
+  Round 47 record read back whole, the
+  gate whole, the fold whole, and the
+  Install question carried open again"
+  at exactly 122 characters in the
+  standing shape. It merged at 13 18
+  37 UTC on 2026-12-02 as merge commit
+  761f7a9a2ae97f9af3584bbffe065776a984d8db,
+  a single-parent child of
+  c6a84bbc2d16cf0c878f90506f7243af3896ac2f,
+  and its merge tree
+  c0bcbb835b822e571054bb0b1168c83796c92b28
+  stands identical to the reviewed
+  repair tree. The contract at that
+  merge stands at 708,628 bytes under
+  blob
+  c7023d0c7e7a9f6a6e95ddc33e753a21e4dd5d41,
+  and the README stands at 8,148 bytes
+  under blob
+  ec8042a9b58067ab4f95e97c872f4f91a12e9da2.
+
+The body of pull request 83 stands at
+  30,626 characters, verified byte for
+  byte at this lane's hand under
+  sha256
+  41413074d9b497ce010639e79fc6d18782e3a563028a53f83a9d1e07c11f11f0.
+  Its appendix stands preserved byte
+  for byte at 559 characters from its
+  opening marker at offset 30,067, the
+  pair summing exactly to the body's
+  stated length. The appendix carries
+  exactly three colons, standing in
+  its marker lines alone, and no other
+  barred character raw or folded at
+  this lane's count, so the closing
+  account the Round 48 body carries
+  for its appendix stands complete,
+  and the Round 47 omission shape does
+  not arise on this body. One repair
+  commit stands in the round after its
+  gate, the appended record IP-319,
+  and no owner body patch stands
+  anywhere in it.
+
+The comment census of pull request 83
+  in merged form stands at four issue
+  comments, one formal review, and two
+  review comments. The Trunk note
+  7343892473 stands at 113 characters
+  in merged form. The owner's gate
+  record 7346457399 stands at 2,469
+  characters, created 13 10 16 UTC on
+  2026-12-02, and the enqueue
+  7346460966 stands at 12 characters,
+  created 13 10 24 UTC. Trunk's own
+  queue pull request 84 stands closed
+  with its merged flag false, read
+  live at this lane's hand.
+
+Shell 7343897019 stands in two forms.
+  Its first form, the review of the
+  pre-repair head, stood at 8,496
+  characters at the body's writing,
+  created 11 25 19 UTC on 2026-12-02
+  and last edited 11 27 19 UTC on that
+  day, carrying no Run ID in the shell
+  itself, the review's Run ID standing
+  in its formal review. After the
+  repair push the bot re-rendered the
+  shell into its true final form at
+  11,200 characters, last edited 11 53
+  41 UTC on the same day and standing
+  before the merge, unmoved through it
+  and since, read whole to its end at
+  this lane's hand. The final form
+  carries the rate limit notice in
+  place of a fresh review, naming the
+  included allowance exhausted with
+  the next included review available
+  in 31 minutes at its writing. Its
+  run configuration carries Run ID
+  e6ea83d9-0a4c-4b86-a99e-f3b747777682,
+  its files selected standing at one,
+  CONTRACT.md alone, and its span
+  standing between the pre-repair head
+  d002beac and the repair head
+  486f33b6. Its walkthrough stands
+  accurate at its summary and its
+  three rows, standing for the Round
+  48 read-back and gate evidence, the
+  Round 48 closure with its README
+  status move, and the post-closure
+  gate record. Its change assessment
+  stands at Other with effort 2,
+  Simple, at about 12 minutes and
+  priority p3, and its assessment
+  commit stands at the pre-repair
+  head. Its Merge Risk stands at Low
+  with its coverage source and its
+  covered commit both at the
+  pre-repair head under a reviewed
+  kind, and its text records that the
+  change updates the contract record
+  and the README status text alone,
+  pressing the one point that two
+  statements in the record claim more
+  than the tests show and their
+  wording should be corrected, with no
+  production impact stated. Its
+  pre-merge checks stand at 4 passed
+  with the Title check at Passed on
+  its full explanation. Its finishing
+  touches and its Autofix offer stand
+  unticked.
+
+The formal review 6149846959 stands
+  read whole at 5,113 characters in
+  COMMENTED state, submitted 11 27 14
+  UTC on 2026-12-02. Its review info
+  carries Run ID
+  a22feea3-282c-491a-9750-bd5eacf2a041,
+  its allowance line recording the
+  included allowance used with none
+  remaining, its files selected
+  standing at CONTRACT.md and
+  README.md, its commits span running
+  from the base c6a84bbc to the
+  pre-repair head d002beac, and its
+  Autofix offer unticked. Its two
+  actionable comments stand read
+  whole, each graded Minor under
+  Functional Correctness. The first,
+  4768813124 at 1,941 characters, asks
+  that the fold proof stand limited to
+  the tested inputs. The gate
+  dismissed it on the whole-space
+  derivation, the counting pass having
+  enumerated the whole codepoint space
+  and found the fold preimage of the
+  barred set at exactly the pinned
+  sixteen, with the fold set test
+  carrying the same whole-space
+  computation, and no wording changed.
+  The second, 4768813141 at 1,860
+  characters, asks that IP-310 stand
+  identified as the latest recognized
+  closure rather than as the latest
+  numbered item. The gate graded it
+  valid at the spec axis's hand and
+  the appended repair record IP-319
+  stands as its discharge, with IP-315
+  unrewritten. Each disposition stands
+  here as the gate left it.
+
+Round 48's gate stands graded CLEAN
+  from its three reports on disk. The
+  spec axis returned REPAIR at 15,762
+  bytes on one Minor, the naming
+  phrase in IP-315 standing broader
+  than the range assertion it
+  describes, and its delta returned
+  PASS at 5,557 bytes on the repair
+  head. The standards axis returned
+  APPROVE at 13,397 bytes on one
+  record-placement Minor owing no
+  repair, the runner-cancelled macOS
+  leg on the IP-313 head's run
+  standing on the body alone of the
+  three homes. The red team returned
+  APPROVE at 10,453 characters with no
+  findings at any grade, seated on the
+  pre-repair head. The repair record
+  IP-319 stands at commit
+  486f33b69133b40e6862d2b09553c203a2c877b8,
+  its tree
+  c0bcbb835b822e571054bb0b1168c83796c92b28,
+  the contract moved from 706,765 to
+  708,628 bytes, the record itself at
+  1,862 bytes standing outside the
+  Status range after IP-318 with
+  IP-315 unrewritten. The one red
+  hosted leg on the repair head stood
+  as a platform-cancelled macOS gate
+  leg and its aggregator on run
+  46875673946, cured by re-running the
+  failed jobs on the exact head,
+  stated here factually with no code
+  change owed.
+
+Hosted integration stands read at this
+  lane's hand with the appending note
+  standing, runs being able to append
+  after any count. On the repair head
+  the runs stand at seventeen at this
+  read, fifteen at success, the deploy
+  run skipped, and the CodeRabbit
+  check neutral, the Trunk Merge Queue
+  check standing added at the merge at
+  success over the sixteen standing at
+  the owner's gate read. The literal
+  gate stands at success on both
+  events, the two runs 46875673946 and
+  46875667661 each completed at
+  success with every leg at success,
+  the bench run 46875667707 at
+  success, the pages run 46875673950
+  standing with its build at success
+  and its deploy skipped, and the
+  CodeQL and Analyze runs at success.
+  On the merge commit the runs stand
+  at ten at this read, eight at
+  success, the deploy run skipped, and
+  one failure, the pages workflow's
+  build job standing failed at its
+  Configure GitHub Pages step alone
+  with its render step at success and
+  its deploy job skipped, the gate
+  aggregator and all three legs at
+  success on run 46890110864 and the
+  bench and Analyze runs at success.
+  No cause stands asserted for that
+  step's failure, and it stands
+  flagged here in the same family as
+  the standing Pages items on the
+  owner's other repos.
+
+The fold's standing observations stand
+  re-read on the base tree at this
+  lane's hand. O-1 stands open with
+  scripts/bench.py at blob 7cf7049c
+  standing untouched in the head tree.
+  O-2 stands open with
+  scripts/codepoint_scan.py at blob
+  c9784999 standing untouched. O-3
+  stands open with
+  .github/workflows/release.yml at
+  blob 052f0fcb standing untouched.
+  O-4 stands re-probed at this lane's
+  own hand, private vulnerability
+  reporting returning enabled false, a
+  settings act flagged in the standing
+  form for Main and David and not
+  discharged here. O-5 stands
+  discharged by the fold's own
+  landing. Grokbot pull request 81
+  stands open and unmoved at head
+  1a3959fb5c6af1faa42ebb1a150e73026bacd965
+  on base 628a5aa1, three files
+  carrying 76 added lines and 4
+  removed lines, standing on Main's
+  route with nothing acted on here,
+  and the notices naming this repo
+  stand enumerated through the pulled
+  fleet-records clone at 2,946 notices
+  in the directory, the Grokbot
+  notices naming this repo standing at
+  exactly the three read whole in
+  Round 48 with no claim standing on
+  this round's surface. Item 3 stands
+  verified live at all three homes,
+  the repository description, the
+  README lede, and the Cargo.toml
+  description standing as one
+  byte-identical canonical line at 141
+  characters. IP-63 stands carried
+  open by name into this round.
+
+This round runs IP-320 through IP-326.
+  The Status range closes at IP-325,
+  the closure record standing charged
+  to the second closure form, its
+  opening carrying the closing word
+  onward by a space, as the guard's
+  recognition stands read from its
+  source at this lane's hand. The
+  settlement, the base gate, the fold,
+  the guard, the verification family,
+  the closure, and the post-closure
+  closure gate record stand as this
+  round's items in that order.
