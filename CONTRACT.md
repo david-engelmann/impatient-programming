@@ -20093,3 +20093,35 @@ Cargo test stands at 20 tests passing,
   gate's derivation, and no plant,
   neighbor, or emptied case stood
   against the proof on either arm.
+
+- IP-323. The guard stands re-proved
+  for Round 49 on a fresh copy of the
+  verified base tree, each proof on
+  the state-agreement test alone and
+  each file restored and blob-verified
+  after its proof. The pristine guard
+  passed at exit 0 on the pristine
+  README at blob ec8042a9. The digits
+  mutation, the rounds statement moved
+  from 48 to 49 of 100, stood
+  convicted at exit 101 at line 576
+  with left 48 and right 49. The range
+  mutation, the contract range moved
+  from IP-317 down to IP-316, stood
+  convicted at exit 101 at line 598
+  with left 316 and right 317. The
+  restored suite passed whole at 13
+  documents tests and 7 practice
+  tests. The closure-form full-stop
+  attack then replaced the closing
+  word's onward space in IP-317's
+  opening with a full stop, and the
+  guard no longer recognized the
+  record, the range assertion standing
+  convicted at exit 101 at line 598
+  with left 317 and right 310, the
+  latest recognized closure falling
+  back to IP-310 exactly as the form
+  predicts. The contract stood
+  restored and blob-verified, and the
+  restored guard passed at exit 0.
