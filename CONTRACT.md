@@ -19269,3 +19269,93 @@ The fold therefore stands whole in
   with the standing one it agrees
   because the same proof was run again
   on the new base and yielded it.
+
+- IP-315. The guard stands re-proved
+  whole on the Round 48 base tree at
+  this lane's hand in this round, on a
+  copy of the verified extraction, the
+  pristine guard standing green before
+  any mutation was laid on it. The
+  digits mutation stands first. The
+  README's closed-rounds line standing
+  moved from forty-seven of one
+  hundred to forty-eight of one
+  hundred on the copy, the suite
+  standing run against the mutated
+  tree, and the guard refused it at
+  exit 101, the state-agreement test
+  standing panicked at line 576 of
+  tests/test_documents.rs with left
+  standing at 47 and right standing at
+  48, the contract's own count against
+  the README's moved claim. The README
+  standing restored from the verified
+  extraction afterward and its blob
+  standing verified against the
+  pristine blob
+  e2b449b4d87ae52c4dd7baf0a0e7596d2d2c8235.
+
+The range mutation stands second. The
+  README's contract range standing
+  moved from IP-1 to IP-310 down to
+  IP-1 to IP-309 on the copy, the
+  suite standing run against the
+  mutated tree, and the guard refused
+  it at exit 101, the state-agreement
+  test standing panicked at line 598
+  with left standing at 309 and right
+  standing at 310, the contract's own
+  latest numbered item against the
+  README's lowered bound. The README
+  standing restored and its blob
+  standing verified again, and the
+  restored suite standing green whole
+  at exit 0, so both refusals stand
+  charged to the mutations alone and
+  to nothing the mutations left
+  behind.
+
+The closure-form full-stop attack
+  stands third, on its own copy of the
+  same extraction, its pristine guard
+  standing green first. The attack
+  stands on the contract's latest
+  closure record, the IP-310 record,
+  whose opening stands in the second
+  of the guard's two standing closure
+  forms, the round named with its
+  number as it closes, its closing
+  word standing carried onward by a
+  space. The attack stands the same
+  record's closing word followed by a
+  full stop in place of the carrying
+  space, the record's own text
+  standing otherwise untouched, and
+  the guard refused the attacked tree
+  at exit 101, the state-agreement
+  test standing panicked at line 598
+  with left standing at 310 and right
+  standing at 303, the guard no longer
+  recognizing the IP-310 record as a
+  closure record at all and the latest
+  closure it recognizes standing at
+  IP-303. The contract standing
+  restored from the verified
+  extraction afterward, its blob
+  standing verified against the base
+  blob, and the restored guard
+  standing green at exit 0.
+
+The three refusals together stand as
+  the guard's proof in this round. A
+  README that runs ahead of the
+  contract on the count is refused, a
+  README that falls behind the
+  contract on the range is refused,
+  and a closure record whose form is
+  broken by a full stop is refused by
+  standing unrecognized, each refusal
+  standing at the guard's own assert
+  with its own figures, each one
+  produced at this lane's hand in this
+  round on the new base.
