@@ -20657,3 +20657,57 @@ The digits mutation moved the README's
   follows the pull request, and the
   contract at this closure head stands
   at 740,761 bytes.
+
+- IP-333. The closure gate for Round
+  50 ran whole on the closure tree
+  itself, the tree at 5f1afe31
+  extracted fresh through the API with
+  its 43 blobs verified one for one as
+  they landed, on the disclosed local
+  course, the Codespace course for
+  this segment standing exhausted at
+  its bound of three on billing
+  refusals in the attempts ledger. The
+  gate's first launch died in a
+  runtime restart after its scan, fmt,
+  and clippy legs passed at exit 0 on
+  their first tries, its test leg
+  never printing, and its second
+  launch ran whole with the lock held
+  for its whole lifetime and every
+  stage at exit 0 on its first try.
+  Cargo test stands at 20 passing on
+  the closure tree, 13 in the
+  documents suite and 7 in the
+  practice suite, the state-agreement
+  test among them passing with the
+  README bound at 332 against the
+  closure record the guard recognizes
+  at IP-332. The codepoint scan stands
+  clean, rustfmt at exit 0, and clippy
+  at exit 0 under denied warnings. The
+  counting pass counted its planted
+  control first at the standing
+  vectors and stands at colon 1,601
+  and semicolon 1,118 raw and folded
+  over the whole tree, the three
+  documents at zero on all nine, and
+  the closure contract's own standing
+  figures unmoved at colon 38 and
+  semicolon 22. This record stands
+  outside the Status range, and the
+  range stands closed at IP-332.
+
+One repair stands recorded here. The
+  closure record IP-332 states the
+  contract at its closure head at
+  740,761 bytes, and the true size
+  stands at 740,763 bytes, a two byte
+  miss arising at the build lane's
+  hand, its fixed point solver
+  wrapping the closure item at width
+  40 where the standing wrap stands at
+  width 38. IP-332 stands unrewritten,
+  and this record carries the
+  corrected figure in the standing
+  repair form.
