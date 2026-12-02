@@ -17847,3 +17847,793 @@ This round's own brief stands verified
   leg landing on its first try, the
   gate standing done at 14 03 25 UTC
   on 2026-11-30.
+
+- IP-305. The Round 46 record stands
+  read back whole on PR 78. The census
+  stands closed at four issue
+  comments, no formal review, and no
+  review comment, the shell standing
+  read whole in its true final form,
+  and the landing standing verified at
+  this lane's hand, the merge tree
+  standing identical to the reviewed
+  head's tree. Nothing stands on the
+  record after the merge but the Trunk
+  note's own merged form edit,
+  standing as the landing's mark.
+
+The body stands at 24,827 characters
+  in its final form. No owner patch
+  stands on it and no repair commit
+  stands anywhere in the round, the
+  gate standing clean whole, the
+  appendix standing preserved byte for
+  byte at 473 characters from its
+  marker at offset 24,354 in the final
+  body, the pair summing to the body's
+  length exactly. The appendix carries
+  the body's only barred characters,
+  three colons inside its own marker
+  lines, counted at this lane's hand,
+  and the authored text around it, the
+  lane's body and the owner's gate
+  record together, stands at zero on
+  all nine barred characters raw and
+  folded at this lane's scan. Its
+  Verified block names the final head
+  afb1cac455a309a98cc23d0b31a9b9e5b392be6c
+  and its tree
+  388552278bcb046482d5303d81ac18acd62618fa,
+  each matching the pull request's
+  commits list at this lane's hand,
+  the contract standing at 643,920
+  bytes at the final head. Hosted
+  integration stands verified at this
+  lane's hand on the final head,
+  sixteen check runs standing at the
+  body's own read at fifteen completed
+  at success and the deploy run
+  standing skipped as designed on a
+  pull request head, and seventeen
+  standing at this lane's read with
+  the Trunk Merge Queue check standing
+  added at the merge itself at success
+  and sixteen completed at success,
+  the literal gate standing at success
+  on both events, and the workflow
+  runs the body names, pull request
+  run 46435318216 and the pages run
+  46435318361, each standing completed
+  at success, with the head's push run
+  46435074651 and its bench run
+  46435074618 standing completed at
+  success beside them.
+
+The shell 7280855492 stands read whole
+  in its true final form at 11,026
+  characters, created at 14 06 51 UTC
+  on 2026-11-30 and last edited at 14
+  16 08 UTC on 2026-11-30. The body
+  dispositioned it moment-bounded at
+  11,022 characters at its writing and
+  the lane read it at 11,026 on its
+  post-patch re-render, and its last
+  edit stands before the merge, its
+  length standing unmoved at 11,026
+  from that edit to this lane's
+  post-merge read, so the form read
+  here stands final, and no
+  acknowledgment reply stands anywhere
+  on it. No actionable comments were
+  generated. Its walkthrough stands
+  accurate in its summary and in each
+  of its three rows, the Round 45
+  review and merge record row, the
+  Round 46 scope and verification row,
+  and the Round 46 closure and status
+  row, and its change assessment
+  stands at Other with effort 2,
+  Simple, at the final head. A Merge
+  Risk block stands at Minimal, its
+  coverage source and its covered
+  commit both standing at the final
+  head afb1cac4 under a reviewed kind,
+  recording that the change adds round
+  records and updates the README
+  status counts with no runtime
+  behavior change and that the README
+  range guard is consistent with the
+  contract's closure record, so no
+  merge-blocking risk remains, and it
+  presses no point. The pre-merge
+  checks stand at 4 passed in this
+  final form, the Linked Issues check
+  and the Out of Scope Changes check
+  and the Description Check each
+  standing Passed as skipped on their
+  stated grounds, and the Title check
+  standing at Passed with its full
+  explanation standing in the shell.
+  The explanation records that the
+  title names Round 46 and several
+  sub-items, the Round 45 record read
+  back, the gate, the fold, and the
+  Install question carried open, and
+  that the changeset adds the IP-298
+  to IP-304 records in CONTRACT.md and
+  updates the README counts from 45 to
+  46 closed rounds and the contract
+  range to close at IP-303, and that
+  the title is partially related,
+  referring to real parts of the
+  change, and does not state the main
+  change clearly and is long at 122
+  characters, and that it is not vague
+  or unrelated, so it does not fail.
+  The body answered that reading in
+  the open on the counted grounds the
+  counted record carries at IP-247 for
+  the check's reservation form, the
+  final form standing the check at
+  Passed, so no further Title check
+  disposition stands owed on that
+  round, the title standing unchanged
+  as the fleet's standing shape at
+  exactly 122 characters, its shape
+  read live from pull request 78's
+  title by this lane with the round
+  numbers advanced for this round's
+  own title. Its finishing touches and
+  its Autofix box stand unticked, and
+  no action was taken on either. The
+  included review allowance stands
+  used with none remaining, and no
+  manual review was triggered. Its Run
+  ID
+  8dcc89be-b639-4e9d-a184-13102b6e4e2a
+  stands in the shell itself.
+
+The gate stood FULLY CLEAN. The spec
+  axis stands at 14,042 bytes with
+  verdict PASS and no findings at any
+  grade, one observation standing
+  below severity, the body's Step 0
+  paragraph giving the shell's last
+  edit in the form standing at the
+  body's writing with the shell
+  standing re-rendered once since in
+  its move to 11,026 characters, the
+  statement standing inside the
+  moment-bounded form the programme
+  grades clean and nothing standing
+  owed on it. The standards axis
+  stands at 10,120 bytes with verdict
+  APPROVE and no findings at any
+  grade, one observation standing
+  below severity, the body's
+  settlement paragraph naming private
+  vulnerability reporting twice inside
+  one construction where the
+  settlement item states the fact once
+  in each of its own two clauses
+  across separate sentences, a wording
+  weight note owing no action. The red
+  team stands APPROVE across its two
+  seatings. The first seating ended
+  with no final answer, its report
+  standing on disk at 11,052 bytes
+  with its verdict standing pending,
+  six limbs standing executed clean,
+  the assembly limb, the base gate
+  limb, the guard attack limb, the
+  closure gate limb, the settlement
+  limb, and the census and body limb,
+  and three limbs standing pending,
+  the fold limb, the verification
+  family limb, and the barred scan
+  limb. The completion seating's
+  corroboration stands at 8,456 bytes
+  with verdict APPROVE for the axis as
+  a whole, the three pending limbs
+  standing executed whole at its own
+  hand, the fold standing convicted on
+  both arms, the verification family
+  standing whole, and the appended
+  span and the body standing scanned
+  at zero on all nine, its spot checks
+  standing in agreement with the
+  standing partial report at every
+  point it re-read, and the first
+  seating's report stands untouched
+  and unoverwritten beside it. No
+  repair commit stood owed, no body
+  patch stood owed, and no delta
+  review stood owed on any axis.
+
+The landing stands verified. The pull
+  request stands closed and merged at
+  17 13 49 UTC on 2026-11-30, its
+  merge commit standing at
+  628a5aa154f87b7bf4ca239b29d19421ef300756
+  with the main ref standing at the
+  merge, and the merge standing as a
+  single-parent child of the Round 45
+  merge
+  db5f75e321aadaee84a3388904e8b82bc936eeac.
+  Its merge tree stands at
+  388552278bcb046482d5303d81ac18acd62618fa,
+  identical to the reviewed head's
+  tree at this lane's hand, the
+  contract standing at blob
+  8ae6a55106a6e04f1b60263247b226dc199f0cc9
+  at 643,920 bytes and the README at
+  blob
+  e258e6c085c7b3f6ea9da92d7353a55210851bc4
+  at 8,148 bytes in both trees. The
+  README on main stands at 46 of 100
+  with the range IP-1 to IP-303 and
+  the contract at 643,920 bytes with
+  IP-304 standing outside the range as
+  the post-closure record. The Trunk
+  note 7280850213 stands at 113
+  characters in its merged form, and
+  Trunk's queue pull request 79 stands
+  closed with merged false standing at
+  this lane's read. The owner's gate
+  record 7285338787 stands at 1,591
+  characters, created at 16 51 31 UTC
+  on 2026-11-30, and the owner's
+  enqueue comment 7285344280 stands at
+  12 characters, created at 16 51 44
+  UTC on the same day, and no separate
+  landing comment stands on this pull
+  request, the gate record on the body
+  and the Trunk note carrying the
+  landing between them. Checklist item
+  3 stands verified live at this
+  lane's hand, the repo description,
+  the README lede, and the Cargo.toml
+  description standing as one
+  byte-identical canonical line.
+  Nothing stands owed from Round 46.
+
+The fold standards observations stand
+  restated here as they stand, the
+  fold itself standing recorded whole
+  at IP-276. O-1 stands true and
+  stands open. The bench script
+  measures the codepoint scan under
+  the literal python3 name, read at
+  this lane's hand in scripts/bench.py
+  at its fold blob
+  7cf7049caa45cfab61ecf4b4dd3b602acecdbefd,
+  the file standing untouched in the
+  current tree. The hosted bench the
+  fold's figures rest on runs on
+  ubuntu-latest, where the python3
+  name stands on the path, so no
+  figure in the fold or in any round
+  rests on the gap, and the
+  observation stands as a harness
+  portability note on a file outside
+  the fold's fifteen, carried open by
+  name with no repair charged against
+  it in this round. O-2 stands true
+  and stands open. The repo's
+  codepoint scan tests only the first
+  relative path component against its
+  skipped set, its watch for the .git
+  component alone running over every
+  component, read at this lane's hand
+  in scripts/codepoint_scan.py at its
+  fold blob
+  c9784999d4f3b4581c9163b0878c043e3623e228,
+  the fold axis's comparison form
+  testing every component against the
+  set. No directory the skipped set
+  names stands anywhere in the current
+  tree, at its top level or nested
+  under a kept one, so the contracted
+  zero counts stand unaffected on this
+  tree, and this round's gate counts
+  the tree on its own instrument in
+  any case. The gap stands latent,
+  carried open by name. O-3 stands
+  true and stands open. The release
+  workflow's print rules carry no
+  wrapping rule for preformatted text,
+  read at this lane's hand in the
+  print block of
+  .github/workflows/release.yml at its
+  fold blob
+  052f0fcbc6eb64b0a20862770559dd04a4da1f07,
+  the print rules naming body, header,
+  main, section, and heading and no
+  rule for the pre element whose
+  screen rule scrolls instead. A print
+  surface nit on a workflow file
+  outside the fold's fifteen, carried
+  open by name. O-4 stands confirmed
+  and stands flagged to the owner for
+  Main and David, not discharged.
+  Private vulnerability reporting
+  stands disabled on the repository,
+  the settings probe at this lane's
+  own hand returning the enabled flag
+  set to false in this round as in the
+  last, as the fold axis found it, so
+  the advisories channel SECURITY.md
+  names has no working private
+  submission path. The cure is an
+  account settings act and no branch
+  content can carry it, and it stands
+  recorded here as flagged, standing
+  outside this round and every round
+  until the settings act lands. O-5
+  stands discharged by the fold's own
+  landing, the FAQ Pages address
+  standing cured when that merge
+  deployed Pages from main, in the
+  form the fold record itself named.
+
+This round's own brief stands verified
+  on its numbering against the
+  contract at the base, the contract
+  closing at IP-304 with the Status
+  range at IP-1 to IP-303, so this
+  round runs IP-305 to IP-311. The
+  brief's census of PR 78 stands exact
+  on every limb at this lane's hand,
+  the body at 24,827 characters, the
+  appendix at 473 characters from its
+  marker at offset 24,354, the census
+  closed at four issue comments with
+  no reviews and no review comments,
+  the shell's true final form settled
+  here at 11,026, the gate reports
+  standing at their measured sizes
+  with the gate FULLY CLEAN, and the
+  landing standing as charged. The
+  closure at IP-310 stands charged to
+  open in one of the guard's two
+  standing closure forms, read from
+  the test source at this lane's hand
+  before its composing, the forms
+  standing at lines 652 to 662 of
+  tests/test_documents.rs, and it
+  stands charged to the second form,
+  the round named with its number as
+  it closes, the closing word standing
+  carried onward with a space after
+  it, the form IP-282 and IP-289 and
+  IP-296 and IP-303 stand in. The
+  closure push stands charged to carry
+  the contract and the README move in
+  one push, the README bound standing
+  as the push instrument's fourth
+  argument, the Round 44 closure
+  episode standing as the lesson that
+  charges it. The Install question,
+  IP-63, stands open within that range
+  on David's word, carried open by
+  name and untouched. This read-back's
+  own tooling history stands disclosed
+  whole, the body and the shell
+  standing read whole through the API
+  at this lane's hand, the body
+  standing verified byte for byte by
+  its sha256 digest
+  1d3bb5b7c3dfecc3088b428739a4fa37134e50feb7d6bbc01a8b31ce5b410692
+  against the fetched bytes, and the
+  base, pin, and oracle extractions
+  each standing verified whole at this
+  lane's hand against their trees at
+  forty-three of forty-three, fifty of
+  fifty, and ten of ten.
+
+- IP-306. The base gate for Round 47
+  ran whole against the base commit
+  628a5aa154f87b7bf4ca239b29d19421ef300756
+  on the verified extraction of its
+  tree
+  388552278bcb046482d5303d81ac18acd62618fa,
+  forty-three blobs standing verified
+  blob for blob against the tree the
+  API returned, the run standing
+  executed in the per-repo Codespace
+  impatient-programming-build-9x4x99qjx77hvj7
+  under the standing heavy-build
+  order, its checkout standing at the
+  same head and the same tree at the
+  gate's own read, its compiler
+  standing at rustc 1.91.1, the same
+  build as this box's gate compiler,
+  installed there for the run, the
+  machine standing stopped the moment
+  the gate finished under the rotation
+  rule. The counting pass and the fold
+  derivation ran on this box under the
+  standing instruments, the counts
+  standing taken on two independent
+  channels that agree exactly, the
+  API-fetched bytes held in memory and
+  the verified extraction read from
+  disk.
+
+The gate's own history stands
+  disclosed whole. Its first launch in
+  the Codespace carried the gate
+  script inside the checkout itself,
+  and the documents suite refused that
+  run at twelve passed and one failed,
+  the product code test naming the
+  script file standing in the checkout
+  root as product code in the repo, a
+  harness placement fault of this
+  lane's and no fault in the tree. The
+  script and its log moved outside the
+  checkout and the gate ran whole
+  again as its second attempt, every
+  figure below standing from that
+  clean run.
+
+The scan exits 0, reporting zero
+  occurrences of the em dash and the
+  en dash across the repository
+  documents. Format check exits 0.
+  Clippy over all targets with
+  warnings denied exits 0. The full
+  test suite exits 0 at twenty tests,
+  thirteen in the documents suite and
+  seven in the practice suite, no test
+  failing and none ignored.
+
+The counting pass stands re-measured
+  at this lane's hand on the grown
+  base contract, the contract standing
+  at 643,920 bytes before this round's
+  first item landed. Over the whole
+  tree of forty-three files the counts
+  stand at 1,601 colons and 1,118
+  semicolons raw, the folded channel
+  standing identical at 1,601 and
+  1,118, the seven remaining barred
+  characters standing at zero raw and
+  folded alike. The three documents,
+  the README, the manifesto, and the
+  practice guide, stand at zero on all
+  nine barred characters raw and
+  folded. The planted control, one of
+  each barred character standing
+  beside its folding kin, counts 4, 4,
+  2, 1, 1, 0, 0, 0, 0 folded and one
+  of each raw, so the instrument
+  itself stands proven against the
+  claim before the claim rests on it.
+  The fold set derivation stands
+  beside the counts, the fold set
+  standing derived fresh from the
+  interpreter's own tables at exactly
+  the pinned sixteen codepoints, no
+  more and no fewer, the neighbor band
+  of thirty-four standing with none of
+  its members folding onto the barred
+  set.
+
+Every figure in this item was produced
+  at this lane's hand in this round.
+  Nothing was copied forward from
+  Round 46's gate record, and where a
+  figure agrees with the standing one
+  it agrees because the same tree
+  state was measured again and yielded
+  it.
+
+- IP-307. The fold stands proven whole
+  again in this round, on the fresh
+  derivation and on both arms. The
+  derivation stands in IP-306 beside
+  the base counts, the fold set
+  standing derived fresh from the
+  interpreter's own tables at exactly
+  the pinned sixteen codepoints, the
+  neighbor band of thirty-four
+  standing with none of its members
+  folding onto the barred set, so the
+  set the cells below exercise stands
+  proven to be the whole fold set and
+  nothing else, on this round's own
+  derivation and not on any earlier
+  round's word.
+
+The cells ran under the hardened
+  discipline on a fold copy built
+  fresh from the verified base
+  worktree with the oracle's two
+  Python test files overlaid from the
+  verified oracle extraction, the copy
+  standing outside the worktree the
+  gate measured, under this lane's own
+  lock on the IP-130 precedent for the
+  phase's whole lifetime on this box,
+  every cell's planted bytes standing
+  verified immediately before its run
+  and still standing immediately after
+  it, a run overtaken by the fault's
+  delayed flush standing void and
+  retried rather than counted. The
+  phase ran whole on its first launch,
+  no cell standing voided in either
+  arm.
+
+On the Rust arm the fold cells
+  convicted 48 of 48, sixteen folded
+  codepoints standing planted in turn
+  in each of the three documents, the
+  README, the manifesto, and the
+  practice guide, every planted cell
+  standing refused by the copy bar
+  test that guards it, the wrong list
+  standing empty. The neighbor cells
+  passed clean 68 of 68, thirty-four
+  codepoints standing adjacent to the
+  fold set in the codepoint space,
+  standing planted in turn in the
+  README and the practice guide, no
+  neighbor standing convicted, the
+  wrong list standing empty. The
+  emptied documents passed 3 of 3,
+  each document standing emptied in
+  turn and its guard standing
+  satisfied, the wrong list standing
+  empty. At the arm's end the three
+  documents stood pristine, byte for
+  byte the verified base bytes.
+
+On the Python arm, the oracle's own
+  suites standing overlaid on the same
+  fold copy, the fold cells convicted
+  48 of 48, the neighbor cells passed
+  clean 68 of 68, and the emptied
+  documents passed 3 of 3, the wrong
+  list standing empty at every count,
+  and at the arm's end the three
+  documents stood pristine again. The
+  two implementations of the copy bar,
+  the Rust port and the Python oracle
+  it was ported from, stand in exact
+  agreement on every cell of the fold,
+  on every neighbor, and on every
+  emptied document, in this round as
+  in the last.
+
+Nothing in the fold's exercise touched
+  the verified worktree, the fold copy
+  standing apart from it and the
+  documents standing pristine at both
+  arms' ends, and nothing in this item
+  rests on an earlier round's fold
+  record. The derivation, the cells,
+  and the pristine checks were all
+  executed at this lane's hand in this
+  round.
+
+- IP-308. The guard's bite stands
+  proven by mutation on this round's
+  own figures from both sides. On a
+  fresh copy of the verified base
+  worktree, the guard test passes
+  whole against the pristine README,
+  its blob standing at
+  e258e6c085c7b3f6ea9da92d7353a55210851bc4.
+  The digits mutation, the README's
+  rounds line advanced from 46 to 47
+  with the contract unmoved, stands
+  refused at exit 101, the guard's
+  state assertion failing at line 576
+  of the document tests with left 46
+  and right 47. The range mutation,
+  the README's contract line restated
+  from IP-1 to IP-303 down to IP-1 to
+  IP-302 with the contract unmoved,
+  stands refused at exit 101, the
+  guard's range assertion failing at
+  line 598 with left 302 and right
+  303. The README stands restored and
+  blob verified after each mutation,
+  and the restored suite passes whole
+  at exit 0, thirteen document tests
+  and seven practice tests standing
+  green on the restored copy. The
+  proof ran inside one lane lock hold
+  on this box, the mutation proof
+  completing whole on its first launch
+  with no retry standing anywhere in
+  its course.
+
+The closure-form attack stands proven
+  beside the two standing mutations,
+  on its own fresh copy of the
+  verified base worktree under the
+  same lock. The standing closure
+  record at IP-303 opens in the
+  guard's second standing form, its
+  round named as it closes, the
+  closing word standing carried onward
+  by a space. The attack restated that
+  opening with a full stop after the
+  closing word, the record's bytes
+  otherwise untouched, its planted
+  bytes standing verified by blob
+  before the run. The guard refused
+  the attacked tree at exit 101, its
+  range assertion failing at line 598
+  with left 303 and right 296, the
+  attacked record standing
+  unrecognized as a closure record, so
+  the latest closure the guard could
+  find stood at IP-296, Round 45's
+  closure, against the README's bound
+  of IP-303. The contract stands
+  restored and blob verified after the
+  attack, and the restored guard
+  passes at exit 0. The attack's own
+  first launch stands disclosed whole,
+  its opening phrase standing asserted
+  against the unwrapped text where the
+  record's wrap had split it, the
+  instrument standing corrected to the
+  record's raw wrapped form and the
+  attack running whole on its second
+  launch, every figure above standing
+  from that run. A closure record is
+  recognized only by its standing
+  forms with the closing word carried
+  onward by a space, and a full stop
+  after the closing word defeats
+  recognition, in this round's proof
+  as in the law the closure at IP-310
+  is charged to obey from its first
+  byte.
+
+- IP-309. The verification family
+  stands whole. The pin extraction
+  stands assembled fresh in this round
+  from the pinned flighttape tree
+  74a83298aeb31c82e62b9fb0c613f5bc8600799e,
+  fifty blobs standing verified blob
+  for blob against the tree the API
+  returned for that commit, its tree
+  standing at
+  afd4d7d13520411e003762548fc79082a1b9cf6e,
+  no reliance standing on any earlier
+  round's copy. The pin's own suite
+  runs clean on the fresh extraction,
+  cargo test standing at exit 0 with
+  241 tests passing summed over
+  nineteen zero-failed result lines
+  and no nonzero-failed line standing
+  anywhere in its output, and the
+  pin's test list standing counted
+  independently at 241, the two counts
+  agreeing. The phase ran under this
+  lane's own lock on this box and
+  every leg below stands from its
+  first try.
+
+The golden stands whole by its digest
+  alone. The golden fixture converts
+  at exit 0 to a tape of 1,663 bytes,
+  the fixture itself standing at 1,661
+  bytes in the fresh extraction, and
+  the tape's digest stands computed
+  and matched against the one value
+  this contract carries for it,
+  cc9c4e01fca418dcc33114caf75fae1f6bf0d401f297b5d61f6776903fa955a3,
+  the digest command standing at exit
+  0 on the match, and the pin's verify
+  command standing run against the
+  tape and the same digest at exit 0.
+  No stored converted tape was
+  consulted and no second digest value
+  was admitted anywhere in the leg.
+
+The oracle extraction stands assembled
+  fresh in this round from its tree
+  81cac2bb225f0a4edd847e794ca0740635604365,
+  ten blobs standing verified blob for
+  blob, and its suite stands run under
+  pytest at exit 0 with fifteen tests
+  passing and none failing, the Python
+  original of this repository's own
+  suites standing green beside its
+  Rust port in this round as in the
+  last.
+
+The clone refusal stands re-proven.
+  The clone command the manifesto
+  prints for this repository, run
+  under a fresh empty home with no
+  credential standing anywhere in it,
+  stands refused at exit 4 on its
+  first attempt, the refusal standing
+  in the tool's own words on the log,
+  the repository's privacy standing as
+  a behavior and not only as a claim
+  in its documents.
+
+- IP-310. Round 47 closes with its
+  family standing counted whole in the
+  items ahead of this one. The
+  settlement read PR 78 back whole and
+  settled the shell's true final form,
+  and the base gate, the fold on both
+  arms, the guard's bite on this
+  round's own figures with its
+  closure-form attack standing beside
+  the standing mutations, and the
+  verification family each stand
+  executed at this lane's hand on the
+  base the round opened on. The README
+  rounds line stands moved to 47 in
+  this commit alone, its range line
+  standing moved with it to close at
+  this item, and the closure gate
+  stands charged to run whole on this
+  closure tree itself, its figures
+  standing in the post-closure record
+  that follows this one outside the
+  range. The Install question, IP-63,
+  stands carried open into Round 48 on
+  David's word, untouched by this
+  round as by the last.
+
+- IP-311. Post-closure record,
+  standing outside the Status range by
+  the standing form. The closure gate
+  stands run whole on the closure tree
+  itself, the tree standing extracted
+  fresh from the pushed closure commit
+  170638d1 and verified blob for blob
+  at forty-three of forty-three before
+  the gate ran on it, the gate
+  standing executed in the per-repo
+  Codespace
+  impatient-programming-build under
+  the standing heavy-build order, the
+  machine standing restarted for the
+  closure gate and its checkout
+  standing fetched to the closure
+  commit itself, its head and its tree
+  standing at the closure commit and
+  the closure tree at the gate's own
+  read, the machine standing stopped
+  again the moment the gate finished
+  under the rotation rule. The scan
+  stands at exit 0, and fmt, clippy,
+  and the full test suite each stand
+  at exit 0, the documents suite
+  standing at 13 passed, the practice
+  suite at 7 passed, and the doc tests
+  at 0, the guard's state and range
+  assertions standing passed against
+  the moved README in the closure tree
+  itself, so the closure stands
+  recognized by the guard on its own
+  terms. The counting pass on the
+  closure tree stands at colon 1,601
+  and semicolon 1,118 raw, the folded
+  channel standing identical, with the
+  other seven barred characters at
+  zero on both channels, CONTRACT.md
+  itself standing at colon 38 and
+  semicolon 22 raw, its standing
+  figures unmoved, and the three
+  documents at zero on all nine. The
+  gate's own course stands disclosed
+  whole. It ran whole on its single
+  launch on the Codespace course,
+  every leg landing on its first try
+  once the gate stood launched on the
+  closure checkout, the gate standing
+  done at 19 57 38 UTC on 2026-11-30.
