@@ -19102,3 +19102,97 @@ This round's own brief stands verified
   lane's hand against their trees at
   forty-three of forty-three, fifty of
   fifty, and ten of ten.
+
+- IP-313. The base gate for Round 48
+  ran whole against the base commit
+  c6a84bbc2d16cf0c878f90506f7243af3896ac2f
+  on the verified extraction of its
+  tree
+  4500e674bce6c597e51ffb3dd63d5abcc63fb890,
+  forty-three blobs standing verified
+  blob for blob against the tree the
+  API returned. The gate's course
+  stands disclosed whole. The per-repo
+  Codespace course stood charged first
+  under the standing heavy-build order
+  and stands exhausted at its bound of
+  three attempts, each refused on
+  billing at HTTP 402 account-wide,
+  the standing machine
+  impatient-programming-build-9x4x99qjx77hvj7
+  refusing at its start endpoint on
+  the first and third attempts and a
+  fresh create under the standing
+  recipe refusing on the second, so no
+  machine stood available and the gate
+  ran on the local course under the
+  shared build slot on a gate copy of
+  the verified extraction, its
+  compiler standing at rustc 1.91.1 as
+  this box's gate compiler. The gate
+  queued behind another lane's long
+  run inside its bounded wait and took
+  the slot at 10 18 39 UTC on
+  2026-12-02, every leg below standing
+  from that single launch with no
+  retry standing anywhere in its
+  course. The counting pass and the
+  fold derivation ran on this box
+  under the standing instruments, the
+  counts standing taken on two
+  independent channels that agree
+  exactly, the API-fetched bytes held
+  in memory and the verified
+  extraction read from disk.
+
+The scan exits 0, reporting zero
+  occurrences of the em dash and the
+  en dash across the repository
+  documents. Format check exits 0.
+  Clippy over all targets with
+  warnings denied exits 0. The full
+  test suite exits 0 at twenty tests,
+  thirteen in the documents suite and
+  seven in the practice suite, no test
+  failing and none ignored.
+
+The counting pass stands re-measured
+  at this lane's hand on the grown
+  base contract, the contract standing
+  at 671,165 bytes before this round's
+  first item landed. Over the whole
+  tree of forty-three files the counts
+  stand at 1,601 colons and 1,118
+  semicolons raw, the folded channel
+  standing identical at 1,601 and
+  1,118, the seven remaining barred
+  characters standing at zero raw and
+  folded alike. The three documents,
+  the README, the manifesto, and the
+  practice guide, stand at zero on all
+  nine barred characters raw and
+  folded. The planted control, one of
+  each barred character standing
+  beside its folding kin, counts 4, 4,
+  2, 1, 1, 0, 0, 0, 0 folded and one
+  of each raw, so the instrument
+  itself stands proven against the
+  claim before the claim rests on it.
+  The fold set derivation stands
+  beside the counts, the fold set
+  standing derived fresh from the
+  interpreter's own tables at exactly
+  the pinned sixteen codepoints, no
+  more and no fewer, the neighbor band
+  of thirty-four standing with none of
+  its members folding onto the barred
+  set.
+
+Every figure in this item was produced
+  at this lane's hand in this round.
+  Nothing was copied forward from
+  Round 47's gate record, and where a
+  figure agrees with the standing one
+  it agrees because the same tree
+  state was measured again and yielded
+  it.
