@@ -19667,3 +19667,59 @@ No closure repair stood owed and none
   of this gate stands charged to no
   later item, the record standing
   complete here.
+
+- IP-319. A repair record for IP-315,
+  found at this round's gate on the
+  spec axis and named before the gate
+  by the bot's second Step 0 comment
+  on PR 83, that comment standing
+  valid and standing fixed by this
+  record. IP-315's range mutation
+  passage names the right hand value
+  of 310 as the contract's own latest
+  numbered item against the README's
+  lowered bound, and that phrase
+  stands corrected here. The value the
+  range assertion reads is the number
+  of the latest closure record in the
+  contract, and at the base of this
+  round that record stood at IP-310.
+
+The guard's own source decides the
+  reading. The comment block above the
+  range assert in
+  tests/test_documents.rs states that
+  the bound the README line carries
+  must equal the number of the latest
+  closure record in the contract, and
+  the assert at line 598 compares the
+  bound against the function named
+  latest_closure_record. The round's
+  own full-stop attack proves the same
+  reading at the guard's hand,
+  breaking IP-310's closure opening
+  while leaving its number standing
+  and the same assert failing with
+  left standing at 310 and right
+  standing at 303, a value no latest
+  numbered item reading could produce.
+
+IP-311 stands in the base contract as
+  the post-closure record outside the
+  Status range, and it is not the item
+  the assertion reads.
+
+IP-315 stands unrewritten, and every
+  figure in its passage stands exact,
+  left standing at 309 and right
+  standing at 310 on the range
+  mutation and left standing at 310
+  and right standing at 303 on the
+  full-stop attack, each refusal at
+  exit 101 at line 598. The defect
+  stands in the one descriptive phrase
+  alone and in nothing the guard
+  checked or the round ran. This
+  record stands outside the Status
+  range in the repair record posture,
+  and the range stands through IP-317.
