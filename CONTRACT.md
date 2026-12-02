@@ -19359,3 +19359,85 @@ The three refusals together stand as
   with its own figures, each one
   produced at this lane's hand in this
   round on the new base.
+
+- IP-316. The verification family
+  stands re-proved whole at this
+  lane's hand in this round, each
+  member standing executed fresh on
+  assemblies standing verified blob
+  for blob against their pinned trees
+  before any reliance stood placed on
+  them. The pinned flighttape tree
+  stands at
+  afd4d7d13520411e003762548fc79082a1b9cf6e
+  under its pin commit
+  74a83298aeb31c82e62b9fb0c613f5bc8600799e,
+  fifty blobs standing verified of
+  fifty against the tree the API
+  returned, and the oracle tree stands
+  at
+  81cac2bb225f0a4edd847e794ca0740635604365
+  under its commit
+  e0317417681f7e5a16d7c83517ac2f8020f20314,
+  ten blobs standing verified of ten.
+
+The pin suite stands first. The pinned
+  tree's own test suite standing run
+  whole under cargo at exit 0, its
+  passed tests standing summed at 241
+  over exactly nineteen result lines,
+  no result line standing with a
+  failure on it, and the pin's own
+  test list standing counted at 241
+  beside it, the two counts standing
+  in agreement as the family's
+  standing form requires.
+
+The golden stands second, and it
+  stands by digest alone as the
+  standing rule charges. The fixture
+  standing at 1,661 bytes standing
+  converted by the pinned tree's own
+  converter at exit 0 to a tape of
+  1,663 bytes, the tape's digest
+  standing computed and standing at
+  cc9c4e01fca418dcc33114caf75fae1f6bf0d401f297b5d61f6776903fa955a3,
+  the digest standing matched against
+  the pinned digest at exit 0, and the
+  tape standing verified by the pinned
+  tree's own verifier at exit 0, the
+  conversion standing landed on its
+  first attempt. No byte of the tape
+  stands quoted anywhere in this
+  record, the digest standing as the
+  whole of the evidence as charged.
+
+The oracle suite stands third. The
+  oracle tree's tests standing run
+  under pytest at exit 0, fifteen
+  passed standing counted in its own
+  summary line, the suite standing
+  green whole on the verified oracle
+  extraction.
+
+The clone refusal stands fourth. The
+  printed clone command for this
+  repository standing run under a
+  fresh empty HOME at this lane's
+  hand, the command standing refused
+  at exit 4 with its authentication
+  demand standing printed, no clone
+  standing made and no credential
+  standing offered it, the refusal
+  standing landed on its first
+  attempt.
+
+Every figure in this item was produced
+  at this lane's hand in this round on
+  the verified assemblies. Where a
+  figure agrees with the standing one
+  it agrees because the same proof was
+  run again and yielded it, the pin
+  standing unmoved and the oracle
+  standing unmoved, as the family's
+  form intends.
