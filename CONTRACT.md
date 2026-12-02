@@ -19196,3 +19196,76 @@ Every figure in this item was produced
   it agrees because the same tree
   state was measured again and yielded
   it.
+
+- IP-314. The fold stands re-proved
+  whole on the Round 48 base tree,
+  both arms standing executed at this
+  lane's hand in this round on copies
+  of the verified extraction, the
+  pristine sources standing read from
+  that extraction and not from any
+  earlier round's worktree. The fold
+  set stands derived fresh from the
+  interpreter's own tables at exactly
+  the sixteen codepoints the fold
+  record pins, 003A and 003B and 037E
+  and 2013 and 2014 and 2015 and 2A74
+  and FE13 and FE14 and FE31 and FE32
+  and FE54 and FE55 and FE58 and FF1A
+  and FF1B, and the neighbor band of
+  thirty-four codepoints standing with
+  none of its members folding onto the
+  barred set, the derivation standing
+  run inside the base gate itself and
+  again here at the item's own hand.
+
+The Rust arm stands executed whole on
+  its first launch. Each of the
+  sixteen fold codepoints stands
+  planted in turn in each of the three
+  documents, the README and the
+  manifesto and the practice guide,
+  and every one of the forty-eight
+  cells stands convicted, the guard's
+  scan refusing the tree on the
+  planted character's folded count, at
+  forty-eight of forty-eight with
+  wrong zero. Each of the thirty-four
+  neighbor codepoints stands planted
+  in turn in the README and the
+  practice guide, and every one of the
+  sixty-eight cells stands clean, the
+  guard's whole suite passing on the
+  planted character, at sixty-eight of
+  sixty-eight with wrong zero. The
+  emptied form of each document stands
+  passing whole at three of three,
+  wrong zero.
+
+The Python arm stands executed whole
+  on its first launch on the same fold
+  copy with the oracle's two test
+  files standing overlaid on it, its
+  pristine sources standing read from
+  the same verified extraction. Its
+  figures stand identical to the Rust
+  arm's at every count, forty-eight of
+  forty-eight fold cells convicted,
+  sixty-eight of sixty-eight neighbor
+  cells clean, three of three emptied
+  documents passing, wrong zero on
+  every arm and every phase.
+
+The fold therefore stands whole in
+  this round as it stood in the last,
+  the guard's fold-sensitive scan
+  standing proven sensitive to exactly
+  the pinned sixteen and to nothing
+  beside them, on both of the two
+  implementations the repo carries.
+  Every figure in this item was
+  produced at this lane's hand in this
+  round, and where a figure agrees
+  with the standing one it agrees
+  because the same proof was run again
+  on the new base and yielded it.
