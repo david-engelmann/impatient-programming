@@ -19441,3 +19441,140 @@ Every figure in this item was produced
   standing unmoved and the oracle
   standing unmoved, as the family's
   form intends.
+
+- IP-317. Round 48 closes with its
+  settlement read back whole, its base
+  gate whole, its fold whole on both
+  arms, its guard re-proved on both
+  mutations and on the closure-form
+  full-stop attack, and its
+  verification family whole, the
+  Install question carried open again
+  by name. The settlement at IP-312
+  stands read back whole on PR 80, its
+  census standing closed at four issue
+  comments with no formal review and
+  no review comment, its shell
+  standing read whole in its true
+  final form at 11,141 characters, its
+  landing standing verified with the
+  merge tree standing identical to the
+  reviewed head's tree, its gate
+  standing graded CLEAN, the spec axis
+  standing at 11,778 bytes with
+  verdict PASS and no findings, the
+  standards axis standing at 13,242
+  bytes with verdict REPAIR on one
+  body only Minor standing discharged
+  by the owner's patch, and the red
+  team standing at APPROVE across its
+  three seatings with no findings, its
+  merge standing at
+  c6a84bbc2d16cf0c878f90506f7243af3896ac2f
+  as a single-parent child of the
+  Round 46 merge, checklist item 3
+  standing verified live at three
+  byte-identical homes, the fold
+  observations O-1 and O-2 and O-3
+  standing open at their fold blobs,
+  O-4 standing re-probed at enabled
+  false and flagged to Main and David
+  as a repo-settings act, O-5 standing
+  discharged, and the Grokbot claim on
+  the README and docs surface standing
+  dispositioned live with its pull
+  request 81 standing open on Main's
+  route and nothing on this round's
+  surface standing claimed by it. The
+  base gate at IP-313 stands whole on
+  the base commit, its Codespace
+  course standing exhausted at its
+  bound of three with every attempt
+  refused on billing at HTTP 402 and
+  its local course under the shared
+  build slot standing disclosed as the
+  round's course of record, the scan
+  and the format check and clippy and
+  the test suite each standing at exit
+  0, the suite standing at twenty
+  tests as thirteen documents and
+  seven practice, the counting pass
+  standing at 1,601 colons and 1,118
+  semicolons raw and folded on two
+  channels standing in exact
+  agreement, the three documents
+  standing at zero on all nine barred
+  characters, the contract itself
+  standing at 38 colons and 22
+  semicolons in carried text, the
+  planted control standing exact, and
+  the fold set standing derived at
+  exactly the pinned sixteen with its
+  neighbor band of thirty-four
+  standing clean. The fold at IP-314
+  stands whole on both arms at
+  forty-eight of forty-eight convicted
+  and sixty-eight of sixty-eight clean
+  and three of three emptied, wrong
+  zero on every arm. The guard at
+  IP-315 stands re-proved, the digits
+  mutation standing refused at exit
+  101 at line 576 with left 47 and
+  right 48, the range mutation
+  standing refused at exit 101 at line
+  598 with left 309 and right 310, and
+  the closure-form full-stop attack
+  standing refused at exit 101 at line
+  598 with left 310 and right 303,
+  every restore standing blob-verified
+  and every restored suite standing
+  green. The verification family at
+  IP-316 stands whole, the pin suite
+  standing at 241 passed over exactly
+  nineteen result lines, the golden
+  standing by its digest
+  cc9c4e01fca418dcc33114caf75fae1f6bf0d401f297b5d61f6776903fa955a3
+  alone, the oracle standing at
+  fifteen passed under pytest, and the
+  clone refusal standing at exit 4
+  under a fresh empty HOME.
+
+This closure carries the README move
+  in its own push, the closed-rounds
+  lines standing moved from
+  forty-seven to forty-eight in both
+  their places and the contract range
+  standing moved to IP-1 to IP-317,
+  the triple standing bound into this
+  push by the instrument's fourth
+  argument as the standing form
+  charges. The round's charge stands
+  complete in its six items, the
+  settlement at IP-312, the base gate
+  at IP-313, the fold at IP-314, the
+  guard at IP-315, the verification
+  family at IP-316, and this closure
+  at IP-317, and one record stands
+  charged outside the Status range,
+  the post-closure record at IP-318
+  carrying the closure gate's figures,
+  the closure gate standing charged to
+  run on this closure's own tree under
+  the closure-form law and no gate
+  figure for the closure tree standing
+  claimed anywhere in this item. The
+  Install question, IP-63, stands open
+  by name on David's word, untouched
+  by this round as by the last. The
+  fold observations O-1 and O-2 and
+  O-3 stand open by name, and O-4
+  stands flagged and open as a
+  settings act outside every round's
+  branch. The shell this round draws
+  stands charged to Round 49's
+  settlement in its true final form,
+  as this round's settlement charged
+  and discharged the last one's. With
+  this record the count of closed
+  rounds stands at forty-eight of one
+  hundred.
