@@ -21,4 +21,3 @@
 | [Verification Performance](PERFORMANCE.md) | Gate Timings | Hosted execution profile of the Rust pin suite and Python codepoint scanner |
 | [Frequently Asked Questions](FAQ.md) | Reader Q&A | Why colons and dashes are banned in the three primary texts, why zero product code lives here, and how rounds count |
 | [Related Tools](related-tools.md) | Sibling Repos | Links to the nine sibling tools, each with the job it does |
-| [Storefront README Draft](STOREFRONT_README_DRAFT.md) | Draft for review | Draft of a fuller `README.md` held for review, not a drop-in replacement, since promotion first needs its image and link paths rooted at the repository root and the `IP-63` Install ruling |
