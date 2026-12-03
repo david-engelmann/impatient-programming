@@ -4,7 +4,7 @@
   <img src="media/architecture.svg" alt="impatient-programming guard architecture" width="920">
 </p>
 
-Manifestos usually rot the week after they are written: links break, sibling project statuses fall months behind, style rules are violated in edits, and stray scripts accumulate. `impatient-programming` treats prose claims as testable invariants governed by [`CONTRACT.md`](../CONTRACT.md), whose records run from `IP-1` through `IP-267` while the `README.md` Status range stands at `IP-1` to `IP-266`.
+Manifestos usually rot the week after they are written: links break, sibling project statuses fall months behind, style rules are violated in edits, and stray scripts accumulate. `impatient-programming` treats prose claims as testable invariants governed by [`CONTRACT.md`](../CONTRACT.md), whose active obligation range is stated under `## Status` in [`README.md`](../README.md).
 
 ## 1. The Four Enforcement Layers
 

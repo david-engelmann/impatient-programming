@@ -166,6 +166,9 @@ jobs:
               "docs/PERFORMANCE.md": "performance.html",
               "FAQ.md": "faq.html",
               "docs/FAQ.md": "faq.html",
+              "related-tools.md": "related-tools.html",
+              "docs/related-tools.md": "related-tools.html",
+              "docs/README.md": "index.html",
               "../CONTRACT.md": "https://github.com/david-engelmann/impatient-programming/blob/main/CONTRACT.md",
           }
 
@@ -314,6 +317,7 @@ jobs:
               ("docs/COMPARISON.md", "comparison.html", "Portfolio Map"),
               ("docs/PERFORMANCE.md", "performance.html", "Benchmarks"),
               ("docs/FAQ.md", "faq.html", "FAQ"),
+              ("docs/related-tools.md", "related-tools.html", "Related Tools"),
           ]
 
           (out / "style.css").write_text(CSS, encoding="utf-8")
@@ -384,10 +388,10 @@ jobs:
           assert not js_files, f"IP-13 violation: {js_files}"
           PY
       - name: Configure GitHub Pages
-        if: github.event_name != 'pull_request'
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         uses: actions/configure-pages@v5
       - name: Upload Pages artifact
-        if: github.event_name != 'pull_request'
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         uses: actions/upload-pages-artifact@v3
         with:
           path: _site
