@@ -9,6 +9,60 @@ python3 scripts/codepoint_scan.py
 codepoint scan U+2014=0 U+2013=0
 ```
 
+## Try it
+
+Clone the repo and run the guard. The first run fetches the dependencies and compiles the suite, and the run prints one count per test target.
+
+```
+gh repo clone david-engelmann/impatient-programming
+cd impatient-programming
+cargo test -q 2>&1 | grep -oE '[0-9]+ passed'
+```
+
+```
+0 passed
+13 passed
+7 passed
+0 passed
+```
+
+Then break a claim on purpose. One semicolon appended to MANIFESTO.md breaks the copy bar, and the documents suite names the test that caught it. The last command puts the file back.
+
+```
+python3 -c "open('MANIFESTO.md', 'a').write(chr(59))"
+cargo test -q --test test_documents 2>&1 | grep -oE 'test_the_copy_bar[a-z_]* --- FAILED|[0-9]+ failed'
+git checkout -- MANIFESTO.md
+```
+
+```
+test_the_copy_bar_holds_in_both_documents --- FAILED
+1 failed
+```
+
+## Scope
+
+| Covered here | Not covered here |
+| --- | --- |
+| The method, stated in this README, MANIFESTO.md, and PRACTICE.md | Any product binary or library a user would install |
+| A Rust test suite that pins the documents' claims, run by `cargo test` | A check that the sibling repos still match the states pinned here |
+| A codepoint scan over every prose, source, and workflow file | Spelling, grammar, or tone review of the documents |
+| The rounds each sibling repo reports, as of the last refresh | Live state of the sibling repos between refreshes |
+
+## Related tools
+
+Each of the nine tools listed under The tools below has its own repository. [docs/related-tools.md](docs/related-tools.md) links all nine with the job each one does.
+
+## Documentation
+
+- [MANIFESTO.md](MANIFESTO.md) argues the ten principles in the order they bite during a working day.
+- [PRACTICE.md](PRACTICE.md) states the same method as lane mechanisms.
+- [CONTRACT.md](CONTRACT.md) lists every obligation the documents and the guard must meet, each with the test that judges it.
+- [docs/README.md](docs/README.md) is the index of the companion docs.
+- [docs/GUIDE.md](docs/GUIDE.md) covers reading order, the local gate, and refreshing the sibling states.
+- [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) explains how the contract, the two test files, and the scan fit together.
+- [docs/FAQ.md](docs/FAQ.md) answers common reader questions.
+- [docs/related-tools.md](docs/related-tools.md) links the sibling repos.
+
 ## Install
 
 There is nothing to install. The repo is three documents and the test suite that guards them, and reading it needs only the files themselves. Taking a copy with the guard included takes the GitHub CLI, and running the guard takes a Rust toolchain and Python 3 for the scan.
