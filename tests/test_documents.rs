@@ -105,20 +105,43 @@ fn test_the_readme_tells_no_name_story() {
     // the software is, what it does, and how it is used.
     // It never narrates a name, a namesake, or an origin,
     // and it carries no practitioner framing. IP-46.
+    // The owner ruling of 2026-12-16 lifts the markers
+    // that barred crediting the original method, and the
+    // credit is pinned by its own test below. IP-327.
     // The markers match over the lowered text, so a
     // marker standing at a sentence head, in the capital
     // the sentence gives it, is seen too.
     let lowered = readme().to_lowercase();
-    assert!(!lowered.contains("impatientprogramming.org"));
     assert!(!lowered.contains("own take"));
     assert!(!lowered.contains("a note on the name"));
     assert!(!lowered.contains("practitioner"));
     assert!(!lowered.contains("the name stays"));
     assert!(!lowered.contains("not that method"));
     assert!(!lowered.contains("namesake"));
-    assert!(!lowered.contains("obie"));
-    assert!(!lowered.contains("fernandez"));
     assert!(!lowered.contains("named after"));
+}
+
+#[test]
+fn test_the_readme_credits_the_original_method() {
+    // The owner ruling of 2026-12-16. The lede names the
+    // original author and site, and a Credits section
+    // before License names the author, links the
+    // original, and states its license. IP-327.
+    let readme = readme();
+    let lede = readme
+        .lines()
+        .find(|line| !line.trim().is_empty() && !line.starts_with('#'))
+        .expect("the README carries a lede");
+    assert!(lede.contains("Obie Fernandez"));
+    assert!(lede.contains("impatientprogramming.org"));
+    let (_, after) = readme
+        .split_once("## Credits")
+        .expect("the README carries a credits heading");
+    let credits = before_first(after, "## ");
+    assert!(credits.contains("Obie Fernandez"));
+    assert!(credits.contains("www.impatientprogramming.org"));
+    assert!(credits.contains("CC BY 4.0"));
+    assert!(after.contains("## License"));
 }
 
 #[test]
