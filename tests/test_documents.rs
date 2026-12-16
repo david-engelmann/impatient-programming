@@ -139,7 +139,10 @@ fn test_the_readme_credits_the_original_method() {
         .expect("the README carries a credits heading");
     let credits = before_first(after, "## ");
     assert!(credits.contains("Obie Fernandez"));
-    assert!(credits.contains("www.impatientprogramming.org"));
+    // A Markdown link with a protocol-relative address,
+    // so GitHub, the Pages renderer, and the release
+    // renderer all resolve it, and no colon is printed.
+    assert!(credits.contains("(//www.impatientprogramming.org)"));
     assert!(credits.contains("CC BY 4.0"));
     assert!(after.contains("## License"));
 }
