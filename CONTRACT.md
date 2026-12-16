@@ -20209,3 +20209,39 @@ Cargo test stands at 20 tests passing,
   and semicolon 22. This record stands
   outside the Status range, and the
   range stands closed at IP-325.
+- IP-327. Amendment, from the owner
+  ruling of 2026-12-16. Impatient
+  Programming is a method created by
+  Obie Fernandez and published at
+  impatientprogramming.org, and this
+  repo is inspired by and based on it.
+  Its author asked that the work be
+  sourced properly, and the owner rules
+  that it is. The lede, and with it the
+  GitHub description, the Cargo.toml
+  description, and the CITATION.cff
+  abstract under IP-42 and IP-43, names
+  Obie Fernandez and
+  impatientprogramming.org. The README
+  carries a Credits section before
+  License that names the original
+  author, links the original at
+  www.impatientprogramming.org, a form
+  the copy bar lets the README print,
+  states the original's CC BY 4.0
+  license, and says what this repo
+  adapts. CITATION.cff lists the
+  original under its references. This
+  ruling lifts the three name-story
+  markers that barred the credit, the
+  site, obie, and fernandez, from the
+  2026-11-05 copy repair, and the rest
+  of that ruling stands, no name story
+  and no practitioner framing. The
+  documents suite pins the credit's
+  presence, and the README's stated
+  test counts move to twenty-one,
+  fourteen in the documents suite.
+  This record stands outside the
+  Status range, which stays closed at
+  IP-325.
