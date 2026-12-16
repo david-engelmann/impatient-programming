@@ -9,10 +9,18 @@ repository-code: "https://github.com/david-engelmann/impatient-programming"
 url: "https://github.com/david-engelmann/impatient-programming"
 license: MIT
 version: "0.1.0"
-abstract: "Impatient Programming for the agent era. The values and practices of Extreme Programming, reworked for one human directing a fleet of agents."
+abstract: "Impatient Programming for the agent era, based on the method Obie Fernandez created and publishes at impatientprogramming.org. The values and practices of Extreme Programming, reworked for one human directing a fleet of agents."
 keywords:
   - software-engineering
   - extreme-programming
   - coding-agents
   - verification
   - methodology
+references:
+  - type: generic
+    title: "Impatient Programming"
+    authors:
+      - family-names: "Fernandez"
+        given-names: "Obie"
+    url: "https://impatientprogramming.org"
+    license: CC-BY-4.0

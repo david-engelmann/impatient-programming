@@ -1,6 +1,6 @@
 # impatient-programming
 
-Impatient Programming for the agent era. The values and practices of Extreme Programming, reworked for one human directing a fleet of agents.
+Impatient Programming for the agent era, based on the method Obie Fernandez created and publishes at impatientprogramming.org. The values and practices of Extreme Programming, reworked for one human directing a fleet of agents.
 
 This repo is a method statement, not a tool. It holds three documents that state a working method for one human directing a fleet of agents, and a Rust test suite that guards the documents so their claims cannot drift from what the contract requires. The method is read here and worked across a portfolio of small tools, each built around a single job and listed below with the state its own README reports.
 
@@ -21,7 +21,7 @@ cargo test -q 2>&1 | grep -oE '[0-9]+ passed'
 
 ```
 0 passed
-13 passed
+14 passed
 7 passed
 0 passed
 ```
@@ -80,7 +80,7 @@ The smallest complete run is the guard suite itself, run from the repo root.
 cargo test
 ```
 
-Twenty tests pass on the current tree, thirteen over the documents and seven over the practice. The suite reads the documents as the interpreter reads them and fails on any pinned claim the documents no longer match. The pins live in this repo and nothing compares them with the sibling repos, so a sibling can change while the suite still passes, and that change surfaces only when a refresh reads the siblings back and re-pins their states. The scan below runs over every prose, source, and workflow file in the repo and prints one line.
+Twenty-one tests pass on the current tree, fourteen over the documents and seven over the practice. The suite reads the documents as the interpreter reads them and fails on any pinned claim the documents no longer match. The pins live in this repo and nothing compares them with the sibling repos, so a sibling can change while the suite still passes, and that change surfaces only when a refresh reads the siblings back and re-pins their states. The scan below runs over every prose, source, and workflow file in the repo and prints one line.
 
 ```
 python3 scripts/codepoint_scan.py
@@ -132,6 +132,10 @@ The method is stated in full in this README and in MANIFESTO.md and PRACTICE.md.
 - Closed perfection rounds, 49 of 100. A round counts only when a full cycle of work, audit, review, red team, and approval has closed.
 - Contract, IP-1 to IP-325. The obligations the documents and the guard must meet, each with the test that judges it.
 - Local gate, python3 scripts/codepoint_scan.py, cargo fmt --check, cargo clippy --all-targets -- -D warnings, and cargo test. CI runs the same commands.
+
+## Credits
+
+Impatient Programming is a method created by Obie Fernandez and published at [www.impatientprogramming.org](//www.impatientprogramming.org), where its rules and primer are licensed CC BY 4.0. That method keeps the values of Extreme Programming and rewrites its rules for teams that build with coding agents. This repo is inspired by and based on it. The principles, MANIFESTO.md, and PRACTICE.md adapt the method for one human directing a fleet of agents. The adaptation is David Engelmann's, and anything it gets wrong is his and not the original author's.
 
 ## License
 
