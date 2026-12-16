@@ -20226,8 +20226,13 @@ Cargo test stands at 20 tests passing,
   carries a Credits section before
   License that names the original
   author, links the original at
-  www.impatientprogramming.org, a form
-  the copy bar lets the README print,
+  www.impatientprogramming.org as a
+  Markdown link with a protocol-relative
+  address, a form the copy bar lets the
+  README print and that GitHub, the
+  Pages renderer, and the release
+  renderer all resolve, per the Minor
+  CodeRabbit finding on the pull request,
   states the original's CC BY 4.0
   license, and says what this repo
   adapts. CITATION.cff lists the
