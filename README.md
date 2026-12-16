@@ -135,7 +135,7 @@ The method is stated in full in this README and in MANIFESTO.md and PRACTICE.md.
 
 ## Credits
 
-Impatient Programming is a method created by Obie Fernandez and published at www.impatientprogramming.org, where its rules and primer are licensed CC BY 4.0. That method keeps the values of Extreme Programming and rewrites its rules for teams that build with coding agents. This repo is inspired by and based on it. The principles, MANIFESTO.md, and PRACTICE.md adapt the method for one human directing a fleet of agents. The adaptation is David Engelmann's, and anything it gets wrong is his and not the original author's.
+Impatient Programming is a method created by Obie Fernandez and published at [www.impatientprogramming.org](//www.impatientprogramming.org), where its rules and primer are licensed CC BY 4.0. That method keeps the values of Extreme Programming and rewrites its rules for teams that build with coding agents. This repo is inspired by and based on it. The principles, MANIFESTO.md, and PRACTICE.md adapt the method for one human directing a fleet of agents. The adaptation is David Engelmann's, and anything it gets wrong is his and not the original author's.
 
 ## License
 
