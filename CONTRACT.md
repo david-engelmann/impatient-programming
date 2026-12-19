@@ -20550,3 +20550,67 @@ Cargo test stands at 20 tests passing,
   post-closure closure gate record
   stand as this round's items in that
   order.
+
+- IP-329. The base gate whole on the
+  rebased base, run at this lane's
+  hand on a fresh extraction of main's
+  tree ce1311c1 verified blob for blob
+  at 43 blobs before reliance. The
+  Codespace course for the segment
+  stands exhausted at its bound of
+  three in this lane's attempts
+  ledger, every attempt refused on
+  billing at HTTP 402 account-wide,
+  attempts one and three in the
+  billing issue form at the standing
+  machine's start endpoint and attempt
+  two in the monthly free usage and
+  budget form on a create, and the
+  local course stands as the disclosed
+  course. The segment launched first
+  on the shared build slot with a
+  bounded ten minute wait, the slot
+  stood not taken at the bound's
+  expiry, and the segment relaunched
+  under this lane's own lock on the
+  standing lane lock precedent, the
+  course disclosed in the ledger as it
+  stood. The base scan stands clean,
+  no em dash and no en dash standing
+  anywhere in the base tree. Format
+  stands clean under cargo fmt in
+  check form and clippy stands clean
+  under cargo clippy with warnings
+  denied. The full suite stands at
+  twenty-one tests and every one
+  passes, fourteen over the documents
+  and seven over the practice, the
+  amended suite's own figures standing
+  confirmed by execution and not by
+  the readme's statement alone. The
+  counting pass stands recounted whole
+  on the rebased base with its planted
+  control counted first and standing
+  at raw all ones and folded at 4, 4,
+  2, 1, 1, 0, 0, 0, 0. Across the 43
+  files of the base the raw counts
+  stand at 1819 colon hits and 1491
+  semicolon hits, the folded counts at
+  1819 and 1492, the one folded
+  semicolon above the raw count
+  standing as the fold's own
+  signature. The three documents stand
+  at zero on all nine barred
+  characters raw and folded, as the
+  guard requires. The contract's own
+  counts stand at 38 colon hits and 22
+  semicolon hits raw and folded alike,
+  unmoved from the first build's base,
+  the amendment item's prose carrying
+  none of either. The fold set stands
+  re-derived over the whole codepoint
+  space at sixteen members and matches
+  the pinned sixteen exactly, and the
+  neighbor band stands at 34 members
+  with no member folding onto the
+  barred set.
