@@ -20668,3 +20668,60 @@ Cargo test stands at 20 tests passing,
   wrong outcome on either arm, and no
   pristine byte stands altered at the
   phase's end.
+
+- IP-331. The guard whole on the
+  rebased base, its source read at
+  this lane's hand and its teeth
+  proven by execution. The state
+  assert stands in
+  tests/test_documents.rs at line 602
+  in the form
+  assert_eq!(state_value(word),
+  status) and the range assert stands
+  at line 624 in the form
+  assert_eq!(bound,
+  latest_closure_record(&contract)),
+  and the recognition the range assert
+  leans on stands read from the same
+  source, an item opening with the
+  words The round closes or with the
+  word Round, a run of digits, and the
+  word closes, the closing word
+  carried onward by a space, which is
+  the form this round's closure item
+  stands charged to take. The credit
+  test the ruling added stands in the
+  same source at lines 135 through
+  147, pinning the readme's lede and
+  its Credits section to the credited
+  naming. The guard copy for the
+  proofs stands assembled fresh from
+  the verified base extraction by this
+  lane's own phase script before
+  either proof ran. The digits
+  mutation moved the readme's stated
+  rounds count from 49 to 50 and the
+  suite refused it at exit 101 with
+  the panic standing at line 602, its
+  left value 49 and its right value
+  50. The range mutation moved the
+  readme's stated contract range from
+  IP-325 to IP-324 and the suite
+  refused it at exit 101 with the
+  panic standing at line 624, its left
+  value 324 and its right value 325.
+  The full-stop attack then moved the
+  closure-form opening of IP-325 from
+  its closing form to its full-stop
+  form and the suite refused it at
+  exit 101 with the panic standing at
+  line 624, its left value 325 and its
+  right value 317, the bound falling
+  back to the Round 48 closure at
+  IP-317 exactly as the recognition
+  predicts. Every mutated byte stands
+  restored and verified by blob at the
+  phase's end, the readme at blob
+  614b405452 and the contract at blob
+  d05f0f29b1, both standing as current
+  main's own blobs.
