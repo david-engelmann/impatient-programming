@@ -20826,3 +20826,67 @@ Cargo test stands at 20 tests passing,
   follows the pull request, and the
   contract at this closure head stands
   at 747095 bytes.
+
+- IP-334. The closure gate whole on
+  the rebased closure tree itself, run
+  at this lane's hand on a fresh
+  extraction of the closure tree
+  16f989cf verified blob for blob at
+  43 blobs before reliance. The
+  closure scan stands clean, no em
+  dash and no en dash standing
+  anywhere in the closure tree. Format
+  stands clean and clippy stands
+  clean. The full suite stands at
+  twenty-one tests and every one
+  passes, fourteen over the documents
+  and seven over the practice, the
+  guard's bound standing at IP-333 on
+  this tree and holding, the readme's
+  three statements standing in their
+  moved form and the closure item's
+  opening standing in the guard's
+  recognized form. The counting pass
+  stands recounted whole on the
+  closure tree with its planted
+  control counted first and standing
+  at raw all ones and folded at 4, 4,
+  2, 1, 1, 0, 0, 0, 0. Across the 43
+  files of the closure tree the raw
+  counts stand at 1819 colon hits and
+  1491 semicolon hits and the folded
+  counts at 1819 and 1492, the three
+  documents at zero on all nine barred
+  characters raw and folded, and the
+  contract's own counts at 38 and 22
+  raw and folded alike, the closing
+  pair standing equal to the base
+  gate's figures in every cell, the
+  round's appended items carrying no
+  colon and no semicolon in their
+  prose and the readme's move changing
+  no count. One figure in the closure
+  item stands corrected here with the
+  item unrewritten. IP-333 states the
+  contract at this closure head at
+  747095 bytes, and the closure tree's
+  contract stands at 747096 bytes, one
+  byte above the stated figure. The
+  cause stands found at this lane's
+  hand. The closure solver built its
+  fixed point from the wrapped item's
+  own length alone and did not carry
+  the one blank-line separator byte
+  the push sets between the standing
+  contract's last item and the
+  appended one, so the solved figure
+  fell one byte short of the tree it
+  named. The true figure stands stated
+  here at 747096 bytes, and the miss
+  stands as this round's one blemish,
+  of the same family as the first
+  build's two-byte miss and smaller by
+  one. Hosted integration on the
+  closure head stands charged to the
+  owner's gate read on the fresh pull
+  request.
