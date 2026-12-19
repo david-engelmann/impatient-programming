@@ -20711,3 +20711,29 @@ One repair stands recorded here. The
   and this record carries the
   corrected figure in the standing
   repair form.
+
+- IP-334. One repair stands recorded
+  here, on the red team
+  corroboration's finding at the gate.
+  IP-329 states that the neighbor
+  sweep planted all 68 near neighbors
+  of the fold set across the three
+  documents. The executed construction
+  on both arms plants the neighbor
+  cells on two documents only,
+  README.md and PRACTICE.md, at 34
+  codepoints each, and MANIFESTO.md
+  carries fold cells and the emptied
+  control and no neighbor cells. The
+  figure 68 stands true, every cell
+  stands executed and clean, and wrong
+  stands at zero on both arms, the
+  defect confined to the distribution
+  phrase in that one sentence. IP-329
+  stands unrewritten, and this record
+  carries the corrected distribution
+  in the standing repair form.
+
+  This record stands outside the
+  Status range, and the range stands
+  closed at IP-332.
