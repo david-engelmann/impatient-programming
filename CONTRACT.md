@@ -21174,3 +21174,55 @@ The fold's standing observations stand
   barred set. The gate's own course
   stands disclosed whole here and in
   this lane's attempts ledger.
+
+- IP-337. The fold stands reproduced
+  whole on the merged base on both
+  arms, the mechanism of IP-79
+  standing confirmed again by
+  execution. The Rust arm ran whole on
+  the phase's first launch under the
+  lane lock, its fold cells standing
+  at 48 of 48 convicted with none
+  wrong, its neighbor cells at 68 of
+  68 clean with none wrong, and its
+  emptied documents at 3 of 3 passed.
+  The Python arm launched on that same
+  first launch and stood at 25 of 48
+  convicted when a runtime restart
+  killed the phase's process tree, its
+  partial cells standing unclaimed,
+  and the arm relaunched alone in a
+  reduced phase carrying the copy
+  build and the Python arm only and
+  ran whole on its launch 1, its fold
+  cells standing at 48 of 48 convicted
+  with none wrong, its neighbor cells
+  at 68 of 68 clean with none wrong,
+  and its emptied documents at 3 of 3
+  passed, the fold's figures in this
+  item standing drawn from both
+  launches' logs together with the
+  whole course standing disclosed in
+  this lane's attempts ledger. On both
+  arms the neighbor cells stand
+  distributed at 34 on README.md and
+  34 on PRACTICE.md with MANIFESTO.md
+  carrying none, and the mechanism
+  stands as the contract states it,
+  five of the nine barred characters
+  folding to themselves and four
+  folding to a different barred
+  character, the fullwidth colon
+  folding to the colon, the fullwidth
+  semicolon folding to the semicolon,
+  the small em dash folding to the em
+  dash, and the small semicolon
+  folding to the semicolon, with
+  U+2A74 folding to the three
+  character sequence of two colons and
+  an equals sign. The standing
+  observations O-1, O-2, and O-3 stand
+  untouched on their blobs as IP-335
+  restated them, and the fold's
+  landing changed no standing text
+  anywhere.
