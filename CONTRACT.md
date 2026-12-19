@@ -21624,3 +21624,61 @@ The fold's standing observations stand
   round's own claim, and no claim
   standing on this round's surface
   beyond the owner's own.
+
+- IP-343. The base gate stands run
+  whole on the merged base on the
+  disclosed local course, the per-repo
+  Codespace course standing exhausted
+  at its bound of three attempts with
+  every attempt refused on billing at
+  HTTP 402 account-wide, the first and
+  second attempts refused in the
+  monthly free usage and budget form
+  on a create and the third refused in
+  the billing issue form at the
+  standing machine's start endpoint.
+  The gate ran on the fresh extraction
+  of main's tree at this lane's own
+  target path, the base tree standing
+  verified blob for blob against the
+  API at forty-three of forty-three,
+  the pin extraction standing verified
+  at fifty of fifty against its tree,
+  and the oracle extraction at ten of
+  ten against its tree. The segment
+  launched on the shared build slot
+  and the slot stood taken inside its
+  bounded ten minute wait, and the
+  gate ran whole under that hold,
+  every stage at exit 0 on its first
+  try. The scan stands clean with no
+  em dash and no en dash standing
+  anywhere in the base tree, and
+  format stands clean and clippy
+  stands clean. The test leg stands at
+  21 tests in all, paired per its
+  result lines at 14 documents and 7
+  practice with no doc tests, the
+  amended suite's own figures standing
+  confirmed by execution on the merged
+  base. The counting pass stands at
+  colon 1,819 and semicolon 1,491 raw
+  and at colon 1,819 and semicolon
+  1,492 folded over the whole base
+  tree, the planted control standing
+  counted first at one of each barred
+  character raw and at 4, 4, 2, 1, 1,
+  0, 0, 0, 0 folded in the barred
+  order, the three documents standing
+  at zero on all nine barred
+  characters raw and folded, and
+  CONTRACT.md itself standing at colon
+  38 and semicolon 22 raw and folded
+  alike. The fold set stands
+  re-derived over the whole codepoint
+  space at exactly the pinned sixteen
+  with the neighbor band at 34, every
+  band member folding clean of the
+  barred set. The gate's own course
+  stands disclosed whole here and in
+  this lane's attempts ledger.
