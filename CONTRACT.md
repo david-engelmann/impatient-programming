@@ -21226,3 +21226,48 @@ The fold's standing observations stand
   restated them, and the fold's
   landing changed no standing text
   anywhere.
+
+- IP-338. The guard stands re-proved
+  whole on the merged base in its
+  standing three convictions, the
+  phase's first launch standing
+  refused on a driver name with no
+  cell claimed and the whole course
+  standing disclosed in this lane's
+  attempts ledger. The digits
+  mutation, advancing the README's
+  stated rounds figure from 50 to 51
+  with nothing else moving, stands
+  convicted at exit 101 with the
+  failure standing at line 602 of
+  tests/test_documents.rs and the
+  assertion standing at left 50 and
+  right 51, the state assertion
+  answering the standing text over the
+  mutated one. The range mutation,
+  moving the README's stated contract
+  range from IP-333 down to IP-332
+  with nothing else moving, stands
+  convicted at exit 101 with the
+  failure standing at line 624 and the
+  assertion standing at left 332 and
+  right 333. The full-stop attack,
+  replacing the closure record's
+  opening at IP-333 so its closing
+  word stands followed by a full stop
+  in place of a space, stands
+  convicted at exit 101 with the
+  failure standing at line 624 and the
+  assertion standing at left 333 and
+  right 325, the range assertion
+  falling back to the Round 49 closure
+  record at IP-325 exactly as the form
+  predicts, and the attack opening
+  standing exactly once in the
+  contract at this hand's count before
+  the attack ran. Both mutated files
+  stand restored to their pristine
+  blobs at the phase's end, the README
+  at blob 6efcfa5a and the contract at
+  blob ea33e881, and no standing text
+  anywhere moved.
