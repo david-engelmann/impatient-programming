@@ -20614,3 +20614,57 @@ Cargo test stands at 20 tests passing,
   neighbor band stands at 34 members
   with no member folding onto the
   barred set.
+
+- IP-330. The fold whole on the
+  rebased base, both arms executed at
+  this lane's hand on fresh copies of
+  the verified base extraction, the
+  pristine bytes of every planted cell
+  taken from that extraction and
+  restored after every cell. The fold
+  set stands as derived in the base
+  gate item at the pinned sixteen
+  exactly, 0x003A, 0x003B, 0x037E,
+  0x2013, 0x2014, 0x2015, 0x2A74,
+  0xFE13, 0xFE14, 0xFE31, 0xFE32,
+  0xFE54, 0xFE55, 0xFE58, 0xFF1A, and
+  0xFF1B, every member folding under
+  NFKC onto one of the nine barred
+  characters. On the Rust arm the fold
+  cells stand convicted 48 of 48,
+  sixteen members planted on each of
+  the three documents in turn and
+  every one refused by the documents
+  suite, the neighbor cells stand
+  clean 68 of 68, and the emptied
+  cells stand passed 3 of 3, with
+  wrong outcomes at zero in every
+  family. On the Python arm under
+  pytest the same figures stand, the
+  fold cells convicted 48 of 48, the
+  neighbor cells clean 68 of 68, and
+  the emptied cells passed 3 of 3,
+  wrong outcomes at zero in every
+  family. The neighbor distribution
+  stands stated correctly here from
+  this round's start, the correction
+  the first build's repair item
+  carried standing as this item's
+  standing fact. The 68 neighbor cells
+  stand planted on two documents and
+  not three, 34 on README.md and 34 on
+  PRACTICE.md, and MANIFESTO.md
+  carries no neighbor cells at all,
+  its part in this phase standing at
+  the sixteen fold cells and the one
+  emptied control cell and nothing
+  more. The emptied cells stand as the
+  control family, one cell on each
+  document with its text removed
+  whole, the suite standing green on
+  the removal because the guard reads
+  presence and range and not volume.
+  No cell in any family produced a
+  wrong outcome on either arm, and no
+  pristine byte stands altered at the
+  phase's end.
