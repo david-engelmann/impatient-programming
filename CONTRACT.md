@@ -20250,3 +20250,303 @@ Cargo test stands at 20 tests passing,
   This record stands outside the
   Status range, which stays closed at
   IP-325.
+
+- IP-328. Settlement and
+  reconciliation, the round rebased
+  onto current main. This round's
+  first build stood on pull request 87
+  over base 9a40ce9d, the Round 49
+  merge, and its gate graded that tree
+  whole. Main has since moved to
+  f5ecfd0d4da301ba7a90aaaaf0f0201df6ac635b
+  on landings outside this line, and
+  the last of them carries a ruling of
+  the owner dated 2026-12-16, landed
+  as pull request 91 and read whole at
+  this lane's hand. The ruling credits
+  the method to its author at every
+  home the project speaks in. The lede
+  of the readme names Obie Fernandez
+  and impatientprogramming.org as the
+  source of the method, the GitHub
+  description names them in the same
+  words, the description in Cargo.toml
+  names them, and the abstract in
+  CITATION.cff names them, the readme
+  carrying a Credits section of its
+  own and the documents suite pinning
+  the credit's presence in a test of
+  its own. The stated test counts move
+  with the ruling to twenty-one in
+  all, fourteen over the documents and
+  seven over the practice, and the
+  readme states them so. The ruling's
+  landing appended one amendment item
+  to the contract on main's own line,
+  numbered IP-327 there and standing
+  outside the Status range with the
+  range closed at IP-325, and the
+  contract on main stands at 726851
+  bytes under blob d05f0f29b1 with the
+  Round 49 base contract of 725390
+  bytes as its exact byte prefix. The
+  first build collided with the ruling
+  in three places. Its eight items
+  took the numbers IP-327 through
+  IP-334, and the first of those
+  numbers already stood taken on main
+  by the amendment. Its closure moved
+  the readme's stated rounds count and
+  contract range in a tree whose
+  readme the ruling had already
+  rewritten in the credited form. And
+  its counting figures stated the
+  suite at twenty tests, thirteen over
+  the documents and seven over the
+  practice, against the amended
+  suite's twenty-one. This round
+  therefore stands rebased. Its branch
+  stands cut fresh from f5ecfd0d under
+  the name refine/ip-round50-rebased,
+  its items stand renumbered to open
+  here at IP-328 and to run through
+  IP-334 with the closure at IP-333,
+  the amendment standing unrewritten
+  at IP-327 on main's line, and the
+  Status range extending over the
+  rebased items alone. Round 51 opens
+  at IP-335. Every figure the first
+  build stated stands re-verified on
+  the rebased trees in the items that
+  follow, and nothing from the first
+  build's record stands carried
+  forward unexamined. The four
+  credited homes stand verified byte
+  for byte at this lane's hand on the
+  rebased base. The GitHub description
+  stands at 227 characters in the
+  credited form, read back at this
+  hand after the owner's restoration.
+  The readme stands at 11092 bytes in
+  the credited form, its lede carrying
+  the credit and its Credits section
+  standing in the text. The Cargo.toml
+  description and the CITATION.cff
+  abstract carry the credited line
+  word for word. The documents suite's
+  credit test stands in the guard
+  source at its lines 135 through 147.
+  The description's own history stands
+  recorded whole. An early seating in
+  the first build's gate read the
+  description against the superseded
+  line and restored it to that line at
+  141 characters, and the owner on
+  finding the ruling restored the
+  description to the credited form at
+  227 characters, the read-back
+  verified byte-identical, and it
+  stands in the credited form at this
+  settlement. Item 3 of the fleet
+  readme standard stands restated on
+  this ground, its three homes of the
+  first build's reading grown to the
+  four credited homes, all standing in
+  the credited form. The settlement of
+  Round 49 stands as graded, its
+  account read back whole from pull
+  request 85 at this lane's hand. Pull
+  request 85 carried Round 49 on the
+  standing title at exactly 122
+  characters and merged at 19 51 07
+  UTC on 2026-12-02 as merge commit
+  9a40ce9d493493c38278a7dc0d7e11c2d247f741,
+  a single-parent child of
+  761f7a9a2ae97f9af3584bbffe065776a984d8db,
+  its merge tree
+  b119cc588cdf53ff8f247f0d5d88a75602d1595c
+  identical to the reviewed tree, the
+  contract at that merge standing at
+  725390 bytes under blob
+  6160950da93429f92c3f26c2d6eec45283fe12c4
+  and the readme at 8148 bytes under
+  blob
+  8dcda499cb32d7fdd15e94f840af3660ed18aa73.
+  Its body stands at 25108 characters
+  in its final form with no bot
+  appendix standing on it, the
+  pairless form stated expressly in
+  the body itself and the shell's true
+  final form charged to the first
+  build's settlement and settled
+  there. Its comment census stands at
+  six issue comments with no formal
+  reviews and no review comments, the
+  trigger at 20 characters, the Trunk
+  note at 113 in merged form, the
+  shell 7353974453 in its true final
+  form at 10983 characters with Run ID
+  981cf711-3368-4b91-b741-8e73ef3e5aa7
+  standing in it, the bot's fourth
+  note at 573, the owner's gate record
+  at 2097, and the enqueue at 12.
+  Trunk's queue pull request 86 stands
+  closed with its merged flag false.
+  Round 49's gate stands graded CLEAN,
+  the spec axis at PASS at 13420
+  characters with no findings, the
+  standards axis at APPROVE at 8899
+  bytes on one Minor owing no repair,
+  and the red team at APPROVE at 9264
+  bytes with no findings and one
+  observation. Hosted integration on
+  the final head stood at eleven check
+  runs, every one at success, and on
+  the merge commit at nine, six at
+  success with the deploy run skipped,
+  one failure standing in the pages
+  workflow's Configure GitHub Pages
+  step alone, and one run queued, no
+  cause asserted for that step's
+  failure. Pull request 87 stands read
+  back whole at this lane's hand in
+  its unmerged form. It opened over
+  base 9a40ce9d on the standing title
+  at exactly 122 characters, the same
+  title the fresh pull request
+  carries. Its chain stands at eight
+  commits, b7b9d106, a9bd06e2,
+  20c14ce7, fe4c1080, 9cf5993c,
+  7a717656, fbbcc4b0, and the repair
+  head
+  bc28fc1b830848946ab8615a7ae3dbc9b4582d90
+  at tree d069613c with the contract
+  at 743440 bytes. Its body stands at
+  26391 characters at this read, its
+  authored text at 25822 standing as
+  the body's exact byte prefix and the
+  bot's release-notes appendix
+  standing after it at 569 characters,
+  the pair 25822 and 569 summing to
+  the body's end, the appendix having
+  moved by two characters since the
+  owner's read at 26389, and the
+  body's true final form standing
+  charged to Round 51's settlement
+  with the fresh shell's. Its comment
+  census stands at seven issue
+  comments with no formal reviews and
+  no review comments. The Trunk note
+  7361607498 stands at 242 characters.
+  The shell 7361611973 stands at 11255
+  characters at this read, last edited
+  09 27 52 UTC on 2026-12-19, carrying
+  a completed review on the span from
+  fbbcc4b0 to bc28fc1b with no
+  actionable comments, Merge Risk at
+  Minimal, a score of 5 of 5, four
+  pre-merge checks passed, Run ID
+  120fc1f9-db2d-40dc-985e-c563b1261cde
+  standing in it, and its allowance
+  line recording the included
+  allowance spent, its true final form
+  standing charged to Round 51's
+  settlement likewise. The owner's
+  gate record 7864430492 stands at 730
+  characters, the enqueue 7864430878
+  at 12, the owner's amendment
+  7864467989 at 586, the owner's
+  closing note 7864800024 at 493, and
+  the re-enqueue 7865115293 at 12. Its
+  gate stands graded whole on the
+  pre-ruling tree. The spec axis
+  returned PASS, the standards axis
+  APPROVE, and the red team APPROVE at
+  11060 characters, a parallel
+  corroboration dissenting on one
+  Minor against the neighbor
+  distribution phrase in the first
+  build's fold item, the discharge
+  standing as the appended repair item
+  at the repair head with both delta
+  axes clean on it, the spec delta at
+  PASS at 4588 characters and the
+  standards delta at APPROVE at 6203
+  characters. The fold correction
+  itself stands carried into this
+  round's fold item as standing fact,
+  the 68 neighbor cells standing on
+  the readme and PRACTICE.md at 34
+  each and MANIFESTO.md carrying none.
+  Hosted integration on the reviewed
+  head fbbcc4b0 stands at sixteen
+  check runs, fifteen at success and
+  one skipped, and on the repair head
+  at ten, every one completed at
+  success at this read. The owner
+  enqueued the pull request twice and
+  four merge polls exhausted without
+  discharge, and it stands mergeable
+  false in the dirty state because
+  main moved under it. It closes
+  unmerged with a pointer comment
+  naming the fresh pull request,
+  posted in the same action as the
+  fresh opening, and its gate stands
+  as the graded record of the
+  pre-ruling tree and nothing more.
+  Grokbot pull request 81 stands
+  closed and merged since the first
+  build's settlement was written, its
+  merge standing on main at 648d03cc,
+  its head
+  1a3959fb5c6af1faa42ebb1a150e73026bacd965
+  on base 628a5aa1, three files
+  carrying 76 added lines and 4
+  removed lines, the contract
+  untouched by it. The notices naming
+  this repo stand enumerated through
+  the pulled fleet-records clone at
+  4299 notices in the directory and 40
+  naming this repo, seven of them
+  Grokbot's, and the docs-route
+  notices of 2026-12-03 stand read
+  whole, every one leaving this
+  round's surface untouched in its own
+  words. No claim stands on this
+  round's surface beyond this lane's
+  own. The fold's standing
+  observations stand re-read on
+  current main at this lane's hand.
+  O-1 stands open with
+  scripts/bench.py at blob 7cf7049c
+  standing untouched in main's tree.
+  O-2 stands open with
+  scripts/codepoint_scan.py at blob
+  c9784999 standing untouched. O-3
+  stands open with
+  .github/workflows/release.yml at
+  blob 052f0fcb standing untouched.
+  O-4 stands re-probed at this lane's
+  own hand, private vulnerability
+  reporting returning enabled false, a
+  settings act flagged in the standing
+  form for Main and David and not
+  discharged here. O-5 stands
+  discharged by the fold's own
+  landing. IP-63 stands carried open
+  by name into this round. This round
+  runs IP-328 through IP-334. The
+  Status range closes at IP-333, the
+  closure record standing charged to
+  the standing form whose opening
+  names the round and carries its
+  closing word onward by a space, as
+  the guard's recognition stands read
+  from its source at this lane's hand.
+  The settlement, the base gate, the
+  fold, the guard, the verification
+  family, the closure, and the
+  post-closure closure gate record
+  stand as this round's items in that
+  order.
