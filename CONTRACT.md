@@ -22174,3 +22174,72 @@ The fold's standing observations stand
   with no refusal standing in its
   course, and both mutated files stand
   restored to their pristine blobs.
+
+- IP-353. The verification family
+  stands run whole on the merged base,
+  every leg executed at this lane's
+  hand on the fresh extractions
+  verified blob for blob before
+  reliance. The pin suite stands
+  executed in the fresh extraction of
+  the pinned flighttape tree afd4d7d1
+  at commit
+  74a83298aeb31c82e62b9fb0c613f5bc8600799e,
+  all 50 of its blobs verified at
+  extraction, and it stands at 241
+  tests passed summed over exactly 19
+  result lines, every result line
+  carrying zero failures, and the
+  suite's own list count standing at
+  241 to agree. The golden stands
+  proven by digest alone in the same
+  extraction, the fixture of 1661
+  bytes converting to a tape of 1663
+  bytes whose SHA-256 digest stands at
+  cc9c4e01fca418dcc33114caf75fae1f6bf0d401f297b5d61f6776903fa955a3,
+  matching the golden digest the tape
+  format pins, and the standalone
+  verify standing at exit 0 against
+  that digest. The oracle suite stands
+  executed in the fresh extraction of
+  the oracle tree
+  81cac2bb225f0a4edd847e794ca0740635604365
+  at commit
+  e0317417681f7e5a16d7c83517ac2f8020f20314,
+  all 10 of its blobs verified at
+  extraction, and it stands at 15
+  passed under pytest with no
+  failures. The clone refusal stands
+  executed with the printed GitHub CLI
+  command under a fresh empty HOME,
+  the attempt refusing at exit 4 with
+  the printed guidance standing as the
+  refusal's whole output in its
+  standing form. The storefront stands
+  re-verified at this lane's hand
+  against the live repo, its third
+  item standing verified outright in
+  the body of this round's pull
+  request at its contracted state on
+  the four credited homes and its
+  tenth item standing reported there
+  as not rendered, no rendered check
+  standing in this round, with the
+  homepage standing empty and no
+  release and no tag standing on the
+  repo at this read, both facts
+  standing stated plainly in that same
+  body. The phase's first launch died
+  in a runtime restart during its pin
+  suite stage with no stage banked,
+  and its second launch ran every leg
+  whole, the course standing disclosed
+  in this lane's attempts ledger. The
+  scoped execution ruling stands
+  honored throughout, every executed
+  tree assembled fresh through the API
+  at this lane's own paths and
+  verified blob for blob, and no
+  content delivered inside any flagged
+  result standing executed as code
+  anywhere in this round.
