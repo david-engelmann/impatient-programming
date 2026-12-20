@@ -23264,3 +23264,32 @@ The fold's standing observations stand
   Hosted integration on the closure
   head stands charged to the owner's
   gate read on the fresh pull request.
+
+- IP-370. The repair record for the
+  round's one bot finding. The bot's
+  inline Minor on the closing sentence
+  of IP-369 stands sustained in
+  substance at this lane's hand. That
+  sentence charges hosted integration
+  on the closure head to the owner's
+  gate read on the fresh pull request,
+  and the name closure head stands
+  elsewhere in this contract for the
+  closure commit at IP-368 alone, so a
+  reader could test the closure commit
+  where the gate reads the pull
+  request's head, which carries IP-369
+  and this record alike. The sentence
+  stands corrected here by appended
+  record with the original
+  unrewritten. Hosted integration
+  stands charged to the owner's gate
+  read on the pull request's head, the
+  head standing at the commit that
+  carries IP-369 and this record. The
+  closure figure at IP-368 stands
+  untouched by this record, IP-369 and
+  this record both standing outside
+  the Status range the figure
+  measures, and no figure in IP-369
+  stands changed by it.
