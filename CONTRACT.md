@@ -22285,3 +22285,66 @@ The fold's standing observations stand
   follows the pull request, and the
   contract at this closure head stands
   at 797,767 bytes.
+
+- IP-355. The closure gate whole on
+  the closure tree itself, run at this
+  lane's hand on a fresh extraction of
+  the closure tree 73dee234 verified
+  blob for blob at 43 blobs before
+  reliance. The closure scan stands
+  clean, no em dash and no en dash
+  standing anywhere in the closure
+  tree. Format stands clean and clippy
+  stands clean. The full suite stands
+  at twenty-one tests and every one
+  passes, fourteen over the documents
+  and seven over the practice, the
+  guard's bound standing at IP-354 on
+  this tree and holding, the readme's
+  three statements standing in their
+  moved form and the closure item's
+  opening standing in the guard's
+  recognized form. The counting pass
+  stands recounted whole on the
+  closure tree with its planted
+  control counted first and standing
+  at raw all ones and folded at 4, 4,
+  2, 1, 1, 0, 0, 0, 0. Across the 43
+  files of the closure tree the raw
+  counts stand at 1819 colon hits and
+  1491 semicolon hits and the folded
+  counts at 1819 and 1492, the three
+  documents at zero on all nine barred
+  characters raw and folded, and the
+  contract's own counts at 38 and 22
+  raw and folded alike, the closing
+  pair standing equal to the base
+  gate's figures in every cell, the
+  round's appended items carrying no
+  colon and no semicolon in their
+  prose and the readme's move changing
+  no count. The closure item's one
+  figure stands verified here with no
+  correction owed. IP-354 states the
+  contract at this closure head at
+  797,767 bytes, and the closure
+  tree's contract stands at 797,767
+  bytes, the stated figure equal to
+  the tree it names. The solver worked
+  from the record standing complete at
+  IP-341 and carried both bytes that
+  record names, the one separator byte
+  the push sets between the standing
+  contract and the appended item and
+  the one trailing newline byte the
+  push appends after the wrapped item,
+  and it verified its fixed point
+  before the push by constructing the
+  appended bytes in the push's own
+  form and asserting the sum, the
+  standing contract at 796,333 bytes
+  and the appended bytes at 1,434
+  making the stated figure whole.
+  Hosted integration on the closure
+  head stands charged to the owner's
+  gate read on the fresh pull request.
