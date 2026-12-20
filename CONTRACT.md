@@ -22156,3 +22156,21 @@ The fold's standing observations stand
   distance one and two company of that
   set, every member folding clean of
   the barred set.
+
+- IP-352. The guard stands re-proved
+  whole in its three convictions, the
+  digits mutation convicted at exit
+  101 at line 602 with left 52 and
+  right 53, the range mutation
+  convicted at exit 101 at line 624
+  with left 346 and right 347, and the
+  full-stop attack on the closure
+  record's opening at IP-347 convicted
+  at exit 101 at line 624 with left
+  347 and right 340, the range
+  assertion falling back to the Round
+  52 closure record at IP-340. The
+  phase ran whole on its first launch
+  with no refusal standing in its
+  course, and both mutated files stand
+  restored to their pristine blobs.
