@@ -24233,3 +24233,36 @@ The fold's standing observations stand
   integration stands charged to the
   owner's gate read on the pull
   request's head.
+
+- IP-385. This repair record stands
+  appended after the post-closure
+  record and outside the Status range,
+  and it corrects one label and
+  nothing else. The bot's formal
+  review 6478231805 on this round's
+  pull request carried one inline
+  Minor in its own body with no
+  separate review comment, naming the
+  sentence in IP-381 that calls IP-368
+  the Round 56 closure record. The
+  Minor stands sustained in substance
+  at this lane's hand. IP-368 opens
+  with the words Round 55 closes, and
+  it stands as the closure record of
+  Round 55, so the fallback in
+  IP-381's full-stop attack landed on
+  the Round 55 closure record at
+  IP-368 and not on any Round 56
+  record. The numbers in IP-381 stand
+  correct and unmoved, the digits and
+  range figures at their lines, the
+  attack's left 376 and right 368, and
+  the guard's course stands exactly as
+  IP-381 records it. This record
+  corrects the round label alone.
+  IP-381 stands unrewritten, and the
+  same label in this round's pull
+  request body stands corrected by the
+  body's own patch in the standing
+  course with this record as its
+  ground.
