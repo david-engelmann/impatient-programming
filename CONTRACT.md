@@ -24541,3 +24541,32 @@ The fold's standing observations stand
   barred set. The gate's own course
   stands disclosed whole here and in
   this lane's attempts ledger.
+
+- IP-388. The fold stands reproduced
+  whole on the merged base on both
+  arms at 48 of 48 convicted and 68 of
+  68 neighbors clean with the
+  distribution at 34 on README.md and
+  34 on PRACTICE.md and MANIFESTO.md
+  carrying none, the mechanism of
+  IP-79 standing confirmed again by
+  execution. The Rust arm ran whole on
+  the phase's first launch. The Python
+  arm's first launch ended without
+  completion at 32 of its 48 fold
+  cells with no verdict against any
+  cell standing in its course and no
+  refusal standing in either arm's
+  course, and the Python arm ran whole
+  on its second launch behind it, both
+  arms closing with their wrong count
+  at zero and the three documents
+  standing restored to their pristine
+  blobs at each arm's end. The fold
+  set behind the cells stands
+  re-derived at exactly the pinned
+  sixteen in IP-387, and the neighbor
+  band at 34 stands as the distance
+  one and two company of that set,
+  every member folding clean of the
+  barred set.
