@@ -24266,3 +24266,222 @@ The fold's standing observations stand
   body's own patch in the standing
   course with this record as its
   ground.
+
+- IP-386. The settlement of Round 57
+  stands read back whole at this
+  lane's hand before any item of this
+  round stood pushed. Pull request 106
+  stands closed and merged, its body
+  standing at 13,819 characters with
+  its authored text at 13,221 standing
+  as the body's exact byte prefix and
+  the bot's release-notes appendix
+  standing after it at 598 characters,
+  the pair 13221 and 598 summing to
+  the body's whole length, the
+  appendix carrying three colons and
+  one en dash as the bot's own
+  characters and named as such in that
+  body. Its census stands in merged
+  form at four issue comments with one
+  formal review and no review
+  comments. The Trunk note 7990468123
+  stands at 228 characters in merged
+  form, submitted at 08 13 22 UTC and
+  merged at 08 55 17 UTC on
+  2026-12-26. The owner's gate record
+  8088404301 stands at 1,144
+  characters grading the gate CLEAN as
+  discharged with its one Minor
+  standing on hosted integration alone
+  and discharged by the owner's re-run
+  cure, and the enqueue 8088407341
+  stands at 12 characters. The merge
+  stands verified at
+  fe4e5bcb51bb05260c4a6f56ef820240d571223e
+  with single parent
+  5d30a6ffec18a50fd953207b0c258b3bccf2cab2
+  and merge tree
+  e6ba8d35333c24db7d1f98ab56aa53ba378fdbce
+  identical to the reviewed tree at
+  the final head
+  b794b647d5d0b388393c1c893f157d37e98ea116.
+  The queue pull request 107 stands
+  closed and unmerged.
+
+The bot shell 7990472021 on pull
+  request 106 stands read whole in its
+  true final form at 9,264 characters,
+  created at 11 17 05 UTC on
+  2026-12-23 and last edited at 08 55
+  21 UTC on 2026-12-26, the round's
+  own body having recorded it at
+  10,108 characters in its completed
+  form, the shell having then
+  re-rendered to 12,408 characters in
+  the bot's rate limited form after
+  the repair push and to 9,712 on its
+  own course, and standing re-rendered
+  downward by 448 characters in the
+  merge's own minute to this final
+  form with its one point unmoved. Its
+  Merge Risk stands at Low with its
+  coverage source and its covered
+  commit both standing at
+  d43ef7135748afd1611127104305c30bf7acfb23,
+  the head before the repair commit,
+  under a reviewed kind, its text
+  recording that one historical
+  closure stands mislabeled as Round
+  56 rather than Round 55, that this
+  can confuse readers without
+  affecting the guard or runtime
+  behavior, and that the change stands
+  mergeable with a small documentation
+  correction, that point standing as
+  the round's one inline Minor and
+  standing sustained in substance at
+  that lane's hand and FIXED in that
+  round by the appended repair record
+  at IP-385 with the original
+  unrewritten. Its change assessment
+  stands at Other with effort 2,
+  Simple, at about 10 minutes, and its
+  assessment commit stands at
+  d43ef7135748afd1611127104305c30bf7acfb23.
+  Its architecture risk stands at Low
+  over the two changed files,
+  CONTRACT.md and README.md. Its
+  walkthrough stands accurate at its
+  summary and its three rows, the
+  Round 56 settlement row, the Round
+  57 gate and verification results
+  row, and the Round 57 closure and
+  post-closure results row. Its
+  possibly related pull requests stand
+  accurate, naming pull request 104
+  alone as the record this round
+  continues. Its pre-merge checks
+  stand at 4 passed and none at
+  warning in the final form, the Title
+  check standing at Passed there and
+  having stood at Passed at that
+  round's own body read, standing
+  dispositioned in that body with no
+  action on the settled mirror shape
+  ground. Its finishing touches and
+  its Autofix stand unticked, and no
+  CodeRabbit Verify invitation stands
+  in this final form. Its Run ID
+  b10f08a3-2250-4533-85dc-64fa888eac9f
+  stands in its merge risk link, its
+  files selected standing at
+  CONTRACT.md and README.md, and its
+  allowance line recording that the
+  review used the included allowance
+  with 0 remaining after it. The
+  formal review 6478231805 stands at
+  COMMENTED and 4,083 characters
+  carrying the one inline Minor inside
+  its own body with no separate review
+  comment standing, the Minor naming
+  the sentence in IP-381 that calls
+  IP-368 the Round 56 closure record
+  where IP-368 opens with the words
+  Round 55 closes, and its disposition
+  stands as this settlement records it
+  above.
+
+Round 57's gate stands graded from the
+  review set banked at the owner's
+  hand. The spec fidelity axis stands
+  at PASS at 9,268 characters with no
+  findings at any grade. The standards
+  axis stands at APPROVE at 5,940
+  characters with no findings at any
+  grade. The red team stands at REPAIR
+  at 10,558 characters on one Minor
+  standing on hosted integration
+  alone, the exact head having stood
+  not green solely on
+  platform-cancelled macos-latest legs
+  with no completed test-bearing job
+  failing on any test, and the Minor
+  stands discharged by the owner's
+  re-run cure on the exact head with
+  no code or contract change owed and
+  none made. The gate stands CLEAN as
+  discharged on that grading, and
+  hosted integration on the exact head
+  stands in the owner's gate record at
+  16 check runs with 14 at success and
+  1 skipped and 1 neutral and none
+  failed, and at this lane's read the
+  head stands at 17 check runs with 15
+  at success and 1 skipped and 1
+  neutral and none failed, one success
+  standing appended after the owner's
+  read, and the merge commit's own
+  check runs stand at 10, all at
+  success. The closure figure at
+  IP-383 stands verified equal in that
+  round at 863,008 bytes with no
+  correction owed, the figure standing
+  solved clean a sixth consecutive
+  round.
+
+The credited copy stands as the law of
+  this repo under the owner's ruling
+  of 2026-12-16, verified on the
+  merged base at this lane's hand. The
+  credited line stands at 227
+  characters at the GitHub description
+  and stands byte-identical inside the
+  README lede, the Cargo.toml
+  description, and the CITATION.cff
+  abstract on the extracted base tree,
+  the README standing at 11,092 bytes
+  with its three standing statements
+  each occurring exactly once at the
+  57 values. The documents suite's
+  credit test stands in the guard
+  source as
+  test_the_readme_credits_the_original_method
+  at line 125 of
+  tests/test_documents.rs, and the
+  guard's asserts stand at line 602
+  for state and line 624 for range.
+  Checklist item 3 stands restated
+  passing outright on the four
+  credited homes.
+
+The fold's standing observations stand
+  restated against current main. O-1
+  stands open on scripts/bench.py at
+  blob 7cf7049c standing untouched,
+  O-2 stands open on
+  scripts/codepoint_scan.py at blob
+  c9784999 standing untouched, and O-3
+  stands open on the release workflow
+  at blob 052f0fcb standing untouched.
+  O-4 stands re-probed at this lane's
+  own hand with private vulnerability
+  reporting standing returned
+  disabled, flagged to the owner for
+  Main and David and not discharged.
+  O-5 stands discharged by the fold's
+  own landing. IP-63 stands carried
+  open by name on David's word, its
+  amendment standing routed to the
+  main chat, the README's Install
+  sentence standing unchanged, and no
+  action standing taken on it in this
+  round. The notices naming this repo
+  stand enumerated through the git
+  trees route at 5,071 notices in the
+  directory and 57 naming this repo,
+  the latest two standing as the
+  owner's Round 57 landing and this
+  round's own claim, and no claim
+  standing on this round's surface
+  beyond the owner's own.
