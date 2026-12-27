@@ -27228,3 +27228,25 @@ The fold's standing observations stand
   their first launches. Both mutated
   files stand restored to their
   pristine blobs.
+
+- IP-426. The verification family
+  stands reproduced whole on the
+  merged base, the pinned flighttape
+  suite summing 241 passed over
+  exactly 19 result lines with every
+  line at zero failed and the list
+  count standing at 241, the golden
+  standing identified by its digest
+  alone at
+  cc9c4e01fca418dcc33114caf75fae1f6bf0d401f297b5d61f6776903fa955a3
+  with the 1,661-byte fixture
+  converting to a 1,663-byte tape, the
+  oracle suite standing at 15 passed
+  under pytest, and the clone refusal
+  standing at exit 4 under a fresh
+  empty HOME. The phase's course
+  stands disclosed whole in this
+  lane's attempts ledger, its launch
+  having taken the shared build slot
+  at once and run the phase whole on
+  its first tries.
