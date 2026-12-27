@@ -26791,3 +26791,45 @@ The fold's standing observations stand
   record at IP-341 names carried in
   the solver, the solve standing clean
   an eleventh consecutive round.
+
+- IP-421. The closure gate stands run
+  whole on the closure tree itself at
+  21 tests in all, paired per its
+  result lines at 14 documents and 7
+  practice with no doc tests, the
+  counting pair standing equal to the
+  base gate's pair at colon 1,819 and
+  semicolon 1,491 raw and at colon
+  1,819 and semicolon 1,492 folded,
+  the contract's own standing at 38
+  and 22, and the amended documents
+  suite standing green on the closure
+  tree with the README at its 62
+  values. The closure gate's launch
+  course stands disclosed whole in
+  this lane's attempts ledger, its
+  first launch having waited about
+  eleven minutes for the shared build
+  slot behind the line's other lanes
+  and taken it, every stage at exit 0
+  on its first try. The closure push's
+  own course stands disclosed whole
+  here and in the attempts ledger,
+  this lane's first closure push
+  having carried CONTRACT.md alone
+  through its own invocation error,
+  the README bound passed to the push
+  helper as an environment prefix
+  rather than as its positional
+  argument, the lane catching the
+  defect at its own read of the landed
+  commit's path list, rewinding its
+  own unmerged round branch to the
+  IP-419 head, and re-pushing the
+  closure in the settled form carrying
+  CONTRACT.md and README.md together
+  at the same solved figure, the
+  figure standing exact at both pushes
+  and the first closure commit
+  standing orphaned off the branch.
+  Round 63 opens at IP-422.
