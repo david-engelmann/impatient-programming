@@ -25779,3 +25779,39 @@ The fold's standing observations stand
   integration stands charged to the
   owner's gate read on the pull
   request's head.
+
+- IP-407. Repair record, standing
+  outside the Status range. One
+  statement in this round's guard
+  record at IP-403 stands corrected
+  here. IP-403 states the range
+  assertion falling back to the Round
+  59 closure record at IP-391, and
+  IP-391 stands as the Round 58
+  closure record, its opening standing
+  in the contract at Round 58 closes,
+  while the Round 59 closure record
+  stands at IP-398, the record the
+  full-stop attack struck. The
+  conviction itself stands as
+  recorded, the attack on the opening
+  at IP-398 convicted at exit 101 at
+  line 624 with left 398 and right
+  391, the range assertion falling
+  back past the struck record to the
+  prior recognized closure record at
+  IP-391, and only the round named for
+  that fallback record stands
+  corrected by this record, no figure
+  in IP-403 moving. The same mislabel
+  stands corrected in the body of this
+  round's pull request, its guard
+  bullet and its Step 0 section
+  carrying the correction in the open.
+  The finding stands raised by the
+  bot's pass on this pull request and
+  upheld at this lane's hand against
+  the contract's own text before this
+  record was written, and it stands
+  repaired in-round by this record in
+  the standing form.
