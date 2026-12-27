@@ -26156,3 +26156,31 @@ The fold's standing observations stand
   distance one and two company of that
   set, every member folding clean of
   the barred set.
+
+- IP-411. The guard stands re-proved
+  whole in its three convictions, the
+  digits mutation convicted at exit
+  101 at line 602 with left 60 and
+  right 61, the range mutation
+  convicted at exit 101 at line 624
+  with left 404 and right 405, and the
+  full-stop attack on the closure
+  record's opening at IP-405 convicted
+  at exit 101 at line 624 with left
+  405 and right 398, the range
+  assertion falling back to the Round
+  59 closure record at IP-398. The
+  phase's course stands disclosed
+  whole in this lane's attempts
+  ledger, its first launch having
+  stood queued on the shared build
+  slot for fourteen minutes and died
+  standing in that queue when a
+  service restart took its process, no
+  stage having run in that launch, and
+  its second launch having taken the
+  slot and run the phase whole on its
+  first tries, its guard copy
+  assembled on its first try. Both
+  mutated files stand restored to
+  their pristine blobs.
