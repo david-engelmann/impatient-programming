@@ -27298,3 +27298,52 @@ The fold's standing observations stand
   record at IP-341 names carried in
   the solver, the solve standing clean
   a twelfth consecutive round.
+
+- IP-428. The closure gate stands run
+  whole on the closure tree itself at
+  21 tests in all, paired per its
+  result lines at 14 documents and 7
+  practice with no doc tests, the
+  counting pair standing equal to the
+  base gate's pair at colon 1,819 and
+  semicolon 1,491 raw and at colon
+  1,819 and semicolon 1,492 folded,
+  the contract's own standing at 38
+  and 22, and the amended documents
+  suite standing green on the closure
+  tree with the README at its 63
+  values. The closure gate's launch
+  course stands disclosed whole here
+  and in this lane's attempts ledger.
+  Its first launch waited about
+  thirty-four minutes for the shared
+  build slot and took it, its scan and
+  format standing at exit 0, and a
+  runtime restart then killed the
+  phase in its clippy leg with no
+  process of it standing after the
+  restart. Its second launch waited
+  its full bounded sixty minutes
+  without taking the slot and exited
+  for relaunch. Its third course ran
+  under this lane's own lock on the
+  standing precedent form, took that
+  lock at once, and ran the gate whole
+  with every stage at exit 0 on its
+  first try. The closure push's own
+  course stands stated plainly here.
+  The closure stood pushed clean on
+  its first push in the settled form,
+  carrying CONTRACT.md and README.md
+  together at the solved figure with
+  the README bound passed as the push
+  helper's positional argument, and no
+  rewind or re-push stands in this
+  round's course. The record verifies
+  the closure item's one figure
+  against the closure blob with no
+  correction owed, the stated 971,325
+  bytes standing equal to the closure
+  tree it names, the figure standing
+  solved clean a twelfth consecutive
+  round. Round 64 opens at IP-429.
