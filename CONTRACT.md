@@ -28227,3 +28227,63 @@ The fold's standing observations stand
   and no claim standing on this
   round's surface beyond the owner's
   own.
+
+- IP-438. The base gate stands run
+  whole on the merged base tree
+  a68f1f8d05a0f407bb2170f0dfa3b067d6d41de6
+  under the local course on a gate
+  copy of this lane's fresh extraction
+  of that tree at 43 blobs, every blob
+  standing verified byte-identical and
+  mode-identical against the tree
+  before the copy stood made. The
+  lane's gate waited on the shared
+  build slot inside its bounded sixty
+  minute wait, the slot standing held
+  by a sibling lane's battery, and
+  took it whole on that course with
+  every leg then passing on its first
+  try. The repo's own codepoint scan
+  stands at exit 0, cargo fmt stands
+  clean, and cargo clippy stands clean
+  under warnings denied. The suite
+  stands at 21 tests passing with none
+  failed, 14 documents tests and 7
+  practice tests standing proven from
+  the run's own result lines, the two
+  suites' sizes standing proven apart
+  rather than read off the total. The
+  counting stands executed at this
+  lane's hand in the same pass over
+  the pinned fold set of sixteen
+  codepoints derived fresh in this
+  round from the interpreter's own
+  NFKC folds, the derivation standing
+  at 16 and matching the pinned
+  sixteen exactly, its neighbor band
+  standing at 34 with no member of
+  that band folding onto the barred
+  set. The planted control stands
+  counted first at raw 1, 1, 1, 1, 1,
+  1, 1, 1, 1 and folded 4, 4, 2, 1, 1,
+  0, 0, 0, 0 across the nine barred
+  characters in the standing order.
+  The whole tree stands at colon 1,819
+  and semicolon 1,491 raw and at colon
+  1,819 and semicolon 1,492 folded,
+  the three standing documents
+  standing at zero on all nine
+  characters raw and folded, and the
+  head contract's own standing counts
+  standing at colon 38 and semicolon
+  22. The credited line stands at 227
+  characters byte-identical at its
+  four homes on this tree, the GitHub
+  description, the README lede, the
+  Cargo.toml description, and the
+  CITATION.cff abstract, and the
+  README's three standing statements
+  each stand exactly once at the 64
+  values, as IP-437 records. The gate
+  stands clean on the base with no
+  finding of any grade.
