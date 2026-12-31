@@ -27875,3 +27875,41 @@ The fold's standing observations stand
   it names, the figure standing solved
   clean a thirteenth consecutive
   round. Round 65 opens at IP-436.
+
+- IP-436. This record stands appended
+  as the round's repair record on the
+  one bot finding of substance in the
+  Step 0 pass on pull request 122, a
+  Minor at functional correctness in
+  the bot's formal review, anchored on
+  IP-429, and it leaves IP-429
+  unrewritten. The finding holds that
+  the closure measurement in IP-429
+  stands attributed to the landed
+  commit without naming its source,
+  and this lane upholds the finding in
+  substance at its own read. The
+  measurement of the Round 63 closure
+  blob at 971,325 bytes stood taken at
+  this lane's own hand on the Round 63
+  closure commit
+  79588ffaee4ca7db14f2b5025e411d73a5554cb5,
+  at its tree
+  0867d467f53739a2184e930b4b26314b9c04dee7,
+  whose contract blob stands at that
+  figure, and not on the merge commit
+  7b86451b8a38cde9708edc825044eaaae6edd4b4,
+  whose contract blob stands at
+  973,068 bytes with IP-428 standing
+  in it. IP-429's words on the landed
+  commit name neither commit and read
+  onto the merge commit the same item
+  names, and this record identifies
+  the closure commit as the
+  measurement's source expressly in
+  repair. The figure itself stands
+  exact, no figure in IP-429 stands
+  changed by this record, and the
+  twelfth consecutive clean solve
+  stands as IP-429 states it. Round 65
+  opens at IP-437.
