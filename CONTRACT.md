@@ -28287,3 +28287,67 @@ The fold's standing observations stand
   values, as IP-437 records. The gate
   stands clean on the base with no
   finding of any grade.
+
+- IP-439. The fold stands reproduced
+  whole on the merged base on both
+  arms at 48 of 48 convicted and 68 of
+  68 neighbors clean with the
+  distribution at 34 on README.md and
+  34 on PRACTICE.md and MANIFESTO.md
+  carrying none, the mechanism of
+  IP-79 standing confirmed again by
+  execution. This round's fold ran on
+  corrected drivers, and the
+  correction stands stated here in
+  full. The inherited fold drivers
+  carried a neighbor list with U+FE57
+  standing twice in it and U+FE56
+  standing nowhere in it, so the
+  neighbor cells at U+FE56 stood
+  unexecuted by the build lane's own
+  drivers in the rounds behind this
+  one. This lane's drivers carry the
+  list corrected, U+FE56 standing in
+  its place in the band and the
+  duplicate U+FE57 standing removed,
+  the correction standing as the one
+  intended difference between this
+  round's drivers and the inherited
+  ones, verified by this lane's own
+  diff of the two driver pairs before
+  any cell ran. The prior course
+  stands recorded here as the
+  settlement charged. The Round 64
+  spec axis executed the contracted
+  band exactly as named in IP-74 with
+  U+FE56 in its place on both arms at
+  its own hand and found the omitted
+  cells clean everywhere, so no figure
+  in any round stands false on this
+  account, and this round's corrected
+  drivers now execute the whole band
+  themselves at 68 of 68 clean on each
+  arm with U+FE56 among the cells run.
+  The Rust arm ran whole on the
+  phase's first launch, and the Python
+  arm ran whole on its first launch
+  behind it, each arm closing with its
+  wrong count at zero and the three
+  documents standing restored to their
+  pristine blobs at each arm's end,
+  each arm's emptied cells standing
+  passed at 3 of 3 besides, and the
+  restoration stands verified again at
+  this lane's own hand against the
+  base extraction. The phase's launch
+  course stands disclosed whole in
+  this lane's attempts ledger, its
+  launches having taken the shared
+  build slot whole on the bounded wait
+  form and run under it. The fold set
+  behind the cells stands re-derived
+  at exactly the pinned sixteen in
+  IP-438, and the neighbor band at 34
+  stands as the distance one and two
+  company of that set, every member
+  folding clean of the barred set.
