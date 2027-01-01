@@ -30750,3 +30750,31 @@ The fold's standing observations stand
   figure standing solved clean an
   eighteenth consecutive round. Round
   70 opens at IP-472.
+
+- IP-472. Repair record. The bot's
+  pass on pull request 132 carried one
+  finding of substance, graded Minor
+  in its formal review, that IP-468
+  names the fallback closure record at
+  IP-456 as the Round 68 closure
+  record where IP-456 stands as the
+  Round 67 closure record. The finding
+  stands upheld in substance at this
+  lane's own read, IP-456's own
+  opening standing as Round 67 closes
+  with its settlement read back whole
+  at its heading, and the fallback
+  from the full-stop attack on IP-463
+  landing on that record exactly as
+  the guard's assertion reported it at
+  left 463 and right 456. IP-468's
+  sentence stands corrected by this
+  appended record, the fallback
+  standing to the Round 67 closure
+  record at IP-456, and IP-468 itself
+  stands unrewritten. This record
+  consumes the number the post-closure
+  record pointed the next round at,
+  and restates the pointer in the
+  standing form. Round 70 opens at
+  IP-473.
