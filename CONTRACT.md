@@ -29644,3 +29644,304 @@ The fold's standing observations stand
   figure standing solved clean a
   sixteenth consecutive round. Round
   68 opens at IP-458.
+
+- IP-458. The settlement of Round 67
+  stands read back whole at this
+  lane's hand before any item of this
+  round stood pushed. Pull request 128
+  stands closed and merged, its body
+  standing at 21,510 characters and
+  standing byte-identical at this
+  lane's hand to the build lane's
+  banked final, no owner patch
+  standing in that round's course and
+  the body's stated length figure
+  standing true as delivered. Its
+  authored text at 21,093 stands as
+  the body's exact byte prefix and the
+  bot's release-notes appendix stands
+  after it, the appendix segment
+  standing verified at this lane's
+  hand at offset 21,093 and span 417
+  with the appendix itself at 414
+  characters carrying three colons raw
+  and folded as the bot's own
+  characters, named expressly in that
+  body's own appendix account, and the
+  authored text standing at zero on
+  all nine barred characters raw and
+  folded. Its census stands in merged
+  form at four issue comments, no
+  formal review, and no review
+  comments. The Trunk note 8274714532
+  stands at 228 characters in merged
+  form, submitted at 08 16 48 UTC on
+  2027-01-01 and merged at 08 24 14
+  UTC on 2027-01-01. The owner's gate
+  record 8276797708 stands at 811
+  characters, never edited, grading
+  the gate fully CLEAN with no finding
+  standing on any axis, and the
+  enqueue 8276798089 stands at 12
+  characters. The merge stands
+  verified at
+  f7a47a7b1f5b80bfc35e27886d764d96ede3225b
+  with single parent
+  836e9dbb5835c3deef0755bdac963653a4bcb5c9
+  and merge tree
+  2d35ccef9aac4614dcd87242585cba1f5cc37cbf
+  identical to the reviewed tree at
+  the final head
+  0fac1536aa9fb8b8c3709f36771d265ba9e31841.
+  The queue pull request 129 stands
+  closed and unmerged.
+
+The landing course of that round
+  stands stated whole here. The single
+  enqueue formed one queue entry
+  tested by queue pull request 129,
+  and that entry merged the pull
+  request at 08 24 14 UTC on
+  2027-01-01, no entry lapsing and no
+  second enqueue standing in that
+  course.
+
+The bot shell 8274717269 on pull
+  request 128 stands read whole in its
+  true final form at 9,113 characters,
+  created at 06 18 04 UTC on
+  2027-01-01 and last edited at 06 23
+  47 UTC on 2027-01-01, and its whole
+  re-render course stands recorded
+  here as the round's own body
+  charged. The shell first stood in
+  its in-progress form at 3,816
+  characters as the build lane's bank
+  records. It then stood completed at
+  9,149 characters against the final
+  head
+  0fac1536aa9fb8b8c3709f36771d265ba9e31841.
+  In that form its pre-merge checks
+  stood at 4 passed with the Title
+  check standing passed, its row text
+  observing that the title packs
+  several items from the changeset
+  into a long comma-separated list of
+  noun phrases, and the Linked Issues
+  and Out of Scope rows standing at
+  the skipped text for no linked
+  issues standing found. On a further
+  re-render the shell stood at this
+  true final form at 9,113 characters,
+  two blank lines standing added, the
+  pre-merge check rows standing
+  reordered, and the Linked Issues and
+  Out of Scope rows standing
+  re-rendered as passed rows reading
+  that details from the previous
+  assessment are unavailable, the
+  Title check row standing unchanged
+  in substance and still passed, its
+  closing text holding that the title
+  is partially related so the check
+  passes with a note on concision. No
+  re-render stands after that edit,
+  the shell's last edit standing ahead
+  of the merge itself, and this lane's
+  live read of the shell stands
+  byte-identical to the spec and
+  standards axes' own saves. The
+  substance stands unmoved through the
+  whole course. Its Merge Risk stands
+  at Minimal at level 1 of 5 with its
+  coverage source and its covered
+  commit both standing at
+  0fac1536aa9fb8b8c3709f36771d265ba9e31841,
+  the final head, under a reviewed
+  kind. Its walkthrough stands
+  accurate at its summary and its
+  three rows, the Round 66 settlement
+  read-back row, the Round 67 gate and
+  verification row, and the closure
+  and post-closure gate row. Its
+  change assessment stands at Other
+  with effort 2, Simple, at about 10
+  minutes, and its assessment commit
+  stands at that same final head. Its
+  pre-merge checks stand at 4 passed
+  in this final form. Its possibly
+  related pull requests stand at pull
+  request 126 alone. Its files
+  selected stand at CONTRACT.md and
+  README.md, and its allowance line
+  records the included allowance used
+  with 0 remaining after its review.
+  Its Autofix stands unticked, and no
+  CodeRabbit Verify invitation and no
+  Share block stand in its completed
+  or final form, the tips line
+  standing as the one-line note that
+  CodeRabbit reviews open-source
+  projects for free. The completed
+  review's Run ID
+  9761806c-b385-47b0-9bcd-8d986ab986d5
+  stands unchanged through the course.
+  The bot's pass on this pull request
+  carries no finding of substance, no
+  formal review and no review comment
+  standing on it at all, and the Title
+  check stands dispositioned in that
+  round's body with no action on the
+  settled mirror shape ground.
+
+Round 67's gate stands graded fully
+  CLEAN from the review set banked at
+  the owner's hand. The spec fidelity
+  axis stands at PASS clean at 15,193
+  characters. The standards axis
+  stands at APPROVE clean at 10,251
+  characters. The red team stands at
+  APPROVE clean at 11,226 characters
+  executed whole. No finding of any
+  grade stands on any axis, and no
+  repair record and no delta review
+  stand owed. The body length course
+  of that round stands stated truly
+  here. The body's stated figure of
+  21,510 stands measured from the
+  final body itself and standing true
+  as delivered, the Round 65 and Round
+  66 defect standing not recurring,
+  and no owner patch standing in that
+  round's course. Its cause stands
+  named in that round's own record,
+  the inherited body patch solver
+  computing its figure from a
+  zeroed-token proxy and
+  under-measuring the final body by
+  the width the substituted figures
+  add, its proxy figure standing at
+  21,503 against a true 21,510, the
+  defect standing caught by the build
+  lane's own added assertion before
+  any patch stood sent, and the solver
+  standing rewritten to iterate the
+  full substitution to a joint fixed
+  point, its output standing as the
+  delivered body itself. Hosted
+  integration on the exact head stands
+  in the owner's gate record at 16
+  check runs with 15 at success and 1
+  skipped and none failed, read fresh
+  at that gate, and at this lane's
+  read the head stands at 17 check
+  runs with 16 at success and 1
+  skipped and none failed, one success
+  standing appended after the owner's
+  read and the figure standing open to
+  further appends on the same pattern.
+  The merge commit's own check runs
+  stand at 10 at this lane's read, all
+  at success, and that figure standing
+  open to further appends likewise.
+  The closure figure at IP-456 stands
+  verified equal in that round at
+  1,051,169 bytes with no correction
+  owed, the figure standing solved
+  clean a sixteenth consecutive round,
+  and this lane has measured the
+  closure blob at that same figure at
+  its own hand on the landed closure
+  commit
+  eb4de221c9f8bbe5067433b7ab04911cef9dff58.
+
+The build course of that round stands
+  stated whole here. The round stood
+  built in one seating, seven
+  server-side commits standing one per
+  finished family on the branch, the
+  settlement, the base gate, the fold,
+  the guard, the verification family,
+  the closure, and the post-closure
+  record in that order, its chain and
+  both gates standing run whole by
+  that seating. Its courses of note
+  stand as two. The body patch solver
+  defect stood caught by that lane's
+  own added assertion and corrected in
+  the solver before any patch stood
+  sent, so the delivered body stood
+  true as delivered with no owner
+  patch standing in the course, the
+  defect class behind the Round 65 and
+  Round 66 short figures standing
+  named and cured in that round's
+  attempts ledger. And the bot shell
+  stood re-rendered once after that
+  lane's body patch read, its movement
+  standing charged to this settlement
+  and discharged in the paragraphs
+  above. No work stood lost in that
+  course and no figure in that round
+  rests on a claim the banked record
+  does not carry.
+
+The credited copy stands as the law of
+  this repo under the owner's ruling
+  of 2026-12-16, verified on the
+  merged base at this lane's hand. The
+  credited line stands at 227
+  characters at the GitHub description
+  and stands byte-identical inside the
+  README lede at its third line as
+  that line's whole text, the
+  Cargo.toml description, and the
+  CITATION.cff abstract, read live on
+  the merged base tree at this lane's
+  hand, the README standing at 11,092
+  bytes with its three standing
+  statements each occurring exactly
+  once at the 67 values. The documents
+  suite's credit test stands in the
+  guard source as
+  test_the_readme_credits_the_original_method
+  at line 125 of
+  tests/test_documents.rs, and the
+  guard's asserts stand at line 602
+  for state and line 624 for range.
+  Checklist item 3 stands restated
+  passing outright on the four
+  credited homes.
+
+The fold's standing observations stand
+  restated against current main. O-1
+  stands open on scripts/bench.py at
+  blob 7cf7049c standing untouched,
+  O-2 stands open on
+  scripts/codepoint_scan.py at blob
+  c9784999 standing untouched, and O-3
+  stands open on the release workflow
+  at blob 052f0fcb standing untouched.
+  O-4 stands re-probed at this lane's
+  own hand with private vulnerability
+  reporting standing returned
+  disabled, flagged to the owner for
+  Main and David and not discharged.
+  O-5 stands discharged by the fold's
+  own landing. IP-63 stands carried
+  open by name on David's word, its
+  amendment standing routed to the
+  main chat, the README's Install
+  sentence standing unchanged, and no
+  action standing taken on it in this
+  round. The notices naming this repo
+  stand enumerated at this lane's hand
+  through the remote tree read at
+  5,651 notices in the directory and
+  77 naming this repo, the latest two
+  standing as the owner's Round 67
+  landing and this round's own claim,
+  and no claim standing on this
+  round's surface beyond the owner's
+  own, and no notice standing flagging
+  this lane's assembled inputs.
