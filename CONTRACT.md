@@ -30611,3 +30611,29 @@ The fold's standing observations stand
   one and two company of that set,
   every member folding clean of the
   barred set.
+
+- IP-468. The guard stands re-proved
+  whole in its three convictions, the
+  digits mutation convicted at exit
+  101 at line 602 with left 68 and
+  right 69, the range mutation
+  convicted at exit 101 at line 624
+  with left 462 and right 463, and the
+  full-stop attack on the closure
+  record's opening at IP-463 convicted
+  at exit 101 at line 624 with left
+  463 and right 456, the range
+  assertion falling back to the Round
+  68 closure record at IP-456. The
+  phase's course stands disclosed
+  whole in this lane's attempts
+  ledger, its one launch having taken
+  the shared build slot at once, its
+  guard copy assembled on its first
+  try, and both proofs standing run
+  whole on their first launches. Both
+  mutated files stand restored to
+  their pristine blobs, and the
+  restoration stands verified again at
+  this lane's own hand against the
+  base extraction.
