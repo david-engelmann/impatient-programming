@@ -31993,3 +31993,63 @@ The fold's standing observations stand
   stand verified restored pristine at
   this lane's own hand against the
   base extraction.
+
+- IP-484. The guard family for Round
+  71 stands run whole on a fresh copy
+  of the verified base extraction, the
+  guard copy standing assembled by the
+  phase at its start. Its launch
+  course stands disclosed here as it
+  came. The phase stood launched at 18
+  39 47 UTC on 2027-01-02 by the
+  round's second completion seating
+  and stood in its bounded sixty
+  minute wait on the shared build slot
+  until the slot stood held at 19 13
+  51 UTC, inside the bound so no
+  relaunch stood owed, the second
+  completion seating having died on a
+  database pool timeout while the
+  phase stood detached, and the
+  phase's completed log stands adopted
+  whole at this third completion
+  seating's hand. The guard copy stood
+  assembled on its first try, and each
+  proof stood done on its first
+  launch, the phase standing done at
+  19 14 15 UTC. The digits mutation,
+  the README's closed-round count
+  standing moved from 70 to 71 in the
+  copy alone, stands convicted at exit
+  101 at the state assertion at line
+  602 of tests/test_documents.rs with
+  left standing at 70 and right
+  standing at 71. The range mutation,
+  the README's contract range standing
+  moved from IP-1 to IP-478 to IP-1 to
+  IP-477 in the copy alone, stands
+  convicted at exit 101 at the range
+  assertion at line 624 with left
+  standing at 477 and right standing
+  at 478. The full-stop attack stands
+  run against IP-478's opening in the
+  copy alone, the closing word of
+  Round 70 closes standing followed by
+  a full stop in place of the space
+  that carries it onward, and the
+  attack stands convicted at exit 101
+  at the range assertion at line 624
+  with left standing at 478 and right
+  standing at 470, the range assertion
+  falling back to the Round 69 closure
+  record at IP-470 when the Round 70
+  closure record stands unrecognized
+  in that form. The README and the
+  contract in the guard copy stand
+  restored at the base blobs, the
+  README at blob
+  8cba8dd42706154421f60fc0c1c125a54002a207
+  and the contract at blob
+  a17852c0575c3ea786f09acf9f2da012f97c1638,
+  verified at this lane's own hand
+  against the base extraction.
