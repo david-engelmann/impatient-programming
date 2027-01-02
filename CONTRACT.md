@@ -31392,3 +31392,49 @@ The fold's standing observations stand
   guard in this round's own gate on
   the closure tree itself. Round 71
   opens at IP-479.
+
+- IP-479. The closure of Round 70
+  stands landed at
+  0590e406eeb1501960a089cd629ff1f789df34b3
+  with tree
+  104798db42aa6f41dc1d49cbef79a00db92ac00a
+  and the contract standing at
+  1,113,264 bytes at that head, the
+  closure figure standing solved clean
+  at its fixed point against the final
+  closure bytes a nineteenth
+  consecutive round, the solver
+  carrying both bytes IP-341 names.
+  The closure gate stands run whole on
+  the closure tree itself, extracted
+  fresh through the API at 43 blobs
+  verified byte-identical and
+  mode-identical against that tree.
+  Its launch course stands disclosed
+  here as it came. The gate stood
+  launched at 07 56 44 UTC on
+  2027-01-02 with the shared build
+  slot standing held at that same
+  instant, and its four steps each
+  stood at exit 0 on their first
+  tries, the gate standing done at 07
+  59 15 UTC. The codepoint scan stands
+  clean, the formatting check stands
+  clean, and clippy stands clean. The
+  test suite stands at 21 passed with
+  0 failed, proven apart at 14
+  documents tests and 7 practice
+  tests. The counting pair stands
+  equal to the base gate's pair in
+  every cell, the tree totals standing
+  at colon 1,819 and semicolon 1,491
+  raw and colon 1,819 and semicolon
+  1,492 folded, the three documents
+  standing at zero on all nine raw and
+  folded, and the contract's own
+  standing figures standing at colon
+  38 and semicolon 22. The guard in
+  that same run proves the README's
+  three statements at their 70 values
+  on the closure tree itself. Round 71
+  opens at IP-480.
