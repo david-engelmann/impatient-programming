@@ -31270,3 +31270,53 @@ The fold's standing observations stand
   stand verified restored pristine at
   this lane's own hand against the
   base extraction.
+
+- IP-476. The guard family for Round
+  70 stands run whole on a fresh copy
+  of the verified base extraction, the
+  guard copy standing assembled by the
+  phase at its start. Its launch
+  course stands disclosed here as it
+  came. The phase stood launched at 07
+  13 21 UTC on 2027-01-02, the shared
+  build slot standing held at 07 15 51
+  UTC after a short wait, the guard
+  copy standing assembled on its first
+  try, and each proof standing done on
+  its first launch, the phase standing
+  done at 07 16 23 UTC. The digits
+  mutation, the README's closed-round
+  count standing moved from 69 to 70
+  in the copy alone, stands convicted
+  at exit 101 at the state assertion
+  at line 602 of
+  tests/test_documents.rs with left
+  standing at 69 and right standing at
+  70. The range mutation, the README's
+  contract range standing moved from
+  IP-1 to IP-470 to IP-1 to IP-469 in
+  the copy alone, stands convicted at
+  exit 101 at the range assertion at
+  line 624 with left standing at 469
+  and right standing at 470. The
+  full-stop attack stands run against
+  IP-470's opening in the copy alone,
+  the closing word of Round 69 closes
+  standing followed by a full stop in
+  place of the space that carries it
+  onward, and the attack stands
+  convicted at exit 101 at the range
+  assertion at line 624 with left
+  standing at 470 and right standing
+  at 463, the range assertion falling
+  back to the Round 68 closure record
+  at IP-463 when the Round 69 closure
+  record stands unrecognized in that
+  form. The README and the contract in
+  the guard copy stand restored at the
+  base blobs, the README at blob
+  508e7160f683cd3b1043216293452eb901588a85
+  and the contract at blob
+  a8026a61cd715faf2994f660af379f0962de37e4,
+  verified at this lane's own hand
+  against the base extraction.
