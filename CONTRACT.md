@@ -31860,3 +31860,74 @@ The fold's standing observations stand
   round's surface beyond the owner's
   own, and no notice standing flagging
   this lane's assembled inputs.
+
+- IP-482. The base gate for Round 71
+  stands run whole on the merged base
+  tree
+  8ef1d3edf1468839fd1e32387660ae5cca2dfcd5
+  at the base head
+  6292a124e152248429ffbe305b1d7d22400b84c2,
+  its worktree standing assembled
+  fresh through the API at 43 blobs
+  verified byte-identical and
+  mode-identical against that tree
+  before any step ran. Its launch
+  course stands disclosed here as it
+  came. The runner stood launched at
+  15 24 54 UTC on 2027-01-02 by the
+  round's first seating and stood in
+  its bounded sixty minute wait on the
+  shared build slot until the slot
+  stood held at 15 57 12 UTC, inside
+  the bound so no relaunch stood owed,
+  and the first seating having died on
+  a database write admission timeout
+  while the runner stood detached, the
+  runner's completed log stands
+  adopted whole at this completion
+  seating's hand, the runner's four
+  steps each standing at exit 0 on
+  their first tries and the gate
+  standing done at 16 02 37 UTC. The
+  codepoint scan stands clean on both
+  dashes with U+2014 at 0 and U+2013
+  at 0. The formatting check stands
+  clean, and clippy stands clean with
+  warnings denied. The test suite
+  stands at 21 passed with 0 failed,
+  proven apart at 14 documents tests
+  and 7 practice tests, the split
+  standing as the suite states it and
+  not as a total alone. The counting
+  pass stands recomputed over all 43
+  files with the planted control
+  standing counted first at raw [1, 1,
+  1, 1, 1, 1, 1, 1, 1] and folded [4,
+  4, 2, 1, 1, 0, 0, 0, 0] in the
+  standing order of the nine barred
+  characters. The tree totals stand at
+  colon 1,819 and semicolon 1,491 raw
+  and colon 1,819 and semicolon 1,492
+  folded, the folded semicolon
+  standing one above the raw on the
+  mechanism IP-79 records. The three
+  documents stand at zero on all nine
+  raw and folded. The contract's own
+  standing figures stand at colon 38
+  and semicolon 22, raw and folded
+  alike. The fold set stands
+  re-derived at exactly the pinned
+  sixteen with its neighbor band at 34
+  and no band member standing folded
+  onto the barred set. The fold
+  drivers stand verified at the first
+  seating's own diff as
+  normalized-identical to Round 65's
+  corrected pair apart from the
+  scratch path constants and the round
+  label, the neighbor list standing
+  with U+FE56 in its place and U+FE57
+  standing exactly once in each
+  driver, the verification standing
+  done before any cell of this round
+  ran.
