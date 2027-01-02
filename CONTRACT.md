@@ -31166,3 +31166,65 @@ The fold's standing observations stand
   round's surface beyond the owner's
   own, and no notice standing flagging
   this lane's assembled inputs.
+
+- IP-474. The base gate for Round 70
+  stands run whole on the merged base
+  tree
+  a7bfd220c8a0c3ef397d2c37167a0ab6d4a883c8
+  at the base head
+  943a8e3c66081e1159cff63b51824bfcdc13c408,
+  its worktree standing assembled
+  fresh through the API at 43 blobs
+  verified byte-identical and
+  mode-identical against that tree
+  before any step ran. Its launch
+  course stands disclosed here as it
+  came. The runner stood launched at
+  05 42 11 UTC on 2027-01-02, the lane
+  lock standing held at 05 42 24 UTC
+  after a short wait on this lane's
+  own lock, and the runner's four
+  steps each stood at exit 0 on their
+  first tries, the gate standing done
+  at 05 42 34 UTC. The codepoint scan
+  stands clean on both dashes with
+  U+2014 at 0 and U+2013 at 0. The
+  formatting check stands clean, and
+  clippy stands clean with warnings
+  denied. The test suite stands at 21
+  passed with 0 failed, proven apart
+  at 14 documents tests and 7 practice
+  tests, the split standing as the
+  suite states it and not as a total
+  alone. The counting pass stands
+  recomputed over all 43 files with
+  the planted control standing counted
+  first at raw [1, 1, 1, 1, 1, 1, 1,
+  1, 1] and folded [4, 4, 2, 1, 1, 0,
+  0, 0, 0] in the standing order of
+  the nine barred characters. The tree
+  totals stand at colon 1,819 and
+  semicolon 1,491 raw and colon 1,819
+  and semicolon 1,492 folded, the
+  folded semicolon standing one above
+  the raw on the mechanism IP-79
+  records. The three documents stand
+  at zero on all nine raw and folded.
+  The contract's own standing figures
+  stand at colon 38 and semicolon 22,
+  raw and folded alike. The fold set
+  stands re-derived at exactly the
+  pinned sixteen with its neighbor
+  band at 34 and no band member
+  standing folded onto the barred set.
+  The fold drivers stand verified at
+  this lane's own diff as
+  normalized-identical to Round 65's
+  corrected pair apart from the
+  scratch path constants and the round
+  label, the neighbor list standing
+  with U+FE56 in its place and U+FE57
+  standing exactly once in each
+  driver, the verification standing
+  done before any cell of this round
+  ran.
