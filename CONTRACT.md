@@ -32053,3 +32053,55 @@ The fold's standing observations stand
   a17852c0575c3ea786f09acf9f2da012f97c1638,
   verified at this lane's own hand
   against the base extraction.
+
+- IP-485. The verification family for
+  Round 71 stands run whole. Its
+  launch course stands disclosed here
+  as it came. The phase stood launched
+  at 19 16 46 UTC on 2027-01-02 at
+  this third completion seating's hand
+  with the shared build slot standing
+  held at 19 16 47 UTC at its launch's
+  first check, and the phase stood
+  done at 19 22 10 UTC, every leg
+  standing at its mark on its first
+  try. The pin suite stands at 241
+  passed summed over exactly 19 result
+  lines with 0 failed standing on
+  every line, and its list count
+  stands at 241 on its first try, the
+  suite standing run on the pin tree
+  standing assembled fresh through the
+  API at 50 blobs verified
+  byte-identical and mode-identical
+  and standing reached under its
+  commit
+  74a83298aeb31c82e62b9fb0c613f5bc8600799e.
+  The golden stands matched by digest
+  alone at
+  cc9c4e01fca418dcc33114caf75fae1f6bf0d401f297b5d61f6776903fa955a3,
+  the fixture at 1,661 bytes standing
+  converted to a tape of 1,663 bytes
+  and the converted tape standing
+  verified at exit 0, on the golden's
+  first attempt. The oracle suite
+  stands at 15 passed under pytest on
+  its first try, the oracle standing
+  assembled fresh through the API at
+  10 blobs verified byte-identical and
+  mode-identical under its tree
+  81cac2bb and standing identical to
+  the prior round's oracle extraction.
+  The clone refusal stands at exit 4
+  under a fresh empty HOME on its
+  first attempt. The storefront stands
+  re-verified live in this round at
+  this seating's own read, its
+  description standing at the credited
+  line at 227 characters, its homepage
+  standing empty, its topics standing
+  at ai-agents and multi-agent and
+  rust, and its releases and tags
+  standing at 0 and 0, checklist item
+  3 standing passing outright and item
+  9 standing NOT PASSING as it stood.
