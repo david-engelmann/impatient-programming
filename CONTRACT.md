@@ -31438,3 +31438,70 @@ The fold's standing observations stand
   three statements at their 70 values
   on the closure tree itself. Round 71
   opens at IP-480.
+
+- IP-480. This record repairs one
+  overstatement standing in IP-478 and
+  IP-479, the originals standing
+  unrewritten. The bot's formal review
+  on pull request 134 carried two
+  findings graded Minor, and the
+  second stands upheld in substance at
+  this lane's own read. IP-478 states
+  that the README's three statements
+  stand proven by the guard in this
+  round's own gate on the closure tree
+  itself, and IP-479 states that the
+  guard in that run proves the three
+  statements at their 70 values. The
+  guard's state assertion at line 602
+  of tests/test_documents.rs compares
+  the README's two round counts for
+  agreement and compares no literal,
+  as its own IP-25 comment states in
+  the words that the check compares
+  the numbers and not a literal so it
+  holds at whatever value a closure
+  sets in both places, and both counts
+  could stand at 69 in agreement and
+  that assertion would still pass, as
+  this round's own mutation proof
+  shows in reverse, the digits
+  mutation standing convicted on the
+  disagreement alone. The guard's
+  range assertion at line 624 does tie
+  the README's range bound to the
+  contract's latest closure record at
+  IP-478, and that limb stands proven
+  by the guard exactly as the two
+  records state. The 70 values
+  themselves stand established by this
+  lane's own reads and not by the
+  guard, the closure push standing
+  asserted positionally on the three
+  exact statements before its ref move
+  and this lane standing read on the
+  closure extraction's README carrying
+  each of the three statements exactly
+  once at its 70 and 478 forms. The
+  two sentences stand corrected here
+  in the standing form, the guard
+  proving the two counts in agreement
+  and the range bound against the
+  contract, and the values standing on
+  this lane's reads. The review's
+  first finding, naming the pointer
+  form between IP-478 and IP-479,
+  stands not upheld at this lane's
+  read and stands recorded in the pull
+  request body with its ground, the
+  closure item pointing at the
+  post-closure record and the
+  post-closure record restating the
+  pointer past itself standing as the
+  settled two-step form on this line,
+  and no correction standing owed on
+  it. This record consumes IP-480, the
+  number IP-479 pointed the next round
+  at, and the pointer IP-479 stated
+  stands restated here so Round 71
+  opens at IP-481.
