@@ -31228,3 +31228,45 @@ The fold's standing observations stand
   driver, the verification standing
   done before any cell of this round
   ran.
+
+- IP-475. The fold family for Round 70
+  stands run whole on both arms. The
+  fold copy stood assembled fresh from
+  the verified base extraction at 43
+  blobs with the oracle's two Python
+  test files standing taken from the
+  verified oracle extraction, and the
+  documents under test in the copy
+  stood byte-identical to the base
+  tree's documents before any cell
+  ran. Its launch course stands
+  disclosed here as it came. The phase
+  stood launched at 05 47 24 UTC on
+  2027-01-02 and stood queued on the
+  shared build slot behind the muda
+  lane's realistic battery until the
+  slot stood held at 06 34 50 UTC,
+  inside the bounded sixty minute wait
+  so no relaunch stood owed, and the
+  copy build stood at exit 0 on its
+  first try. On the Rust arm the fold
+  cells stand convicted at 48 of 48
+  with wrong standing at 0, the
+  neighbor band stands clean at 68 of
+  68 with 34 standing in the README
+  and 34 standing in PRACTICE and none
+  standing in MANIFESTO, and the
+  emptied cells stand passed at 3 of 3
+  with wrong standing at 0. On the
+  Python arm the same three results
+  stand in the same figures, fold
+  convicted at 48 of 48, neighbors
+  clean at 68 of 68, and emptied
+  passed at 3 of 3, wrong standing at
+  0 on each. Each arm stood done on
+  its first launch, and the phase
+  stood done at 07 11 51 UTC. The
+  three documents in the fold copy
+  stand verified restored pristine at
+  this lane's own hand against the
+  base extraction.
