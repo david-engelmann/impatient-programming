@@ -31931,3 +31931,65 @@ The fold's standing observations stand
   driver, the verification standing
   done before any cell of this round
   ran.
+
+- IP-483. The fold family for Round 71
+  stands run whole on both arms. The
+  fold copy stood assembled fresh from
+  the verified base extraction at 43
+  blobs with the oracle's two Python
+  test files standing taken from the
+  verified oracle extraction, and the
+  documents under test in the copy
+  stood byte-identical to the base
+  tree's documents before any cell
+  ran. Its launch course stands
+  disclosed here as it came. The phase
+  stood launched at 16 04 35 UTC on
+  2027-01-02 with the shared build
+  slot standing held at that same
+  instant, the fold copy standing
+  built on its first try, and the copy
+  build standing at exit 0 on its
+  first try at 16 09 25 UTC. On the
+  Rust arm the fold cells stand
+  convicted at 48 of 48 with wrong
+  standing at 0, the neighbor band
+  stands clean at 68 of 68 with 34
+  standing in the README and 34
+  standing in PRACTICE and none
+  standing in MANIFESTO, and the
+  emptied cells stand passed at 3 of 3
+  with wrong standing at 0, the arm
+  standing done whole on its first
+  launch. On the Python arm the first
+  launch stood begun at 16 39 28 UTC,
+  its fold cells standing convicted at
+  48 of 48 with wrong standing at 0,
+  and its neighbor band standing clean
+  at 63 of 68 when the phase process
+  died in a service restart wave,
+  PRACTICE standing planted in the
+  fold copy and no result standing
+  taken from that launch. The
+  completion seating relaunched the
+  Python arm whole detached at 17 32
+  42 UTC under its own relaunch
+  runner, the three documents standing
+  restored from the verified base
+  extraction first with README and
+  MANIFESTO standing already pristine
+  and PRACTICE standing restored, the
+  lane lock standing held at 17 47 12
+  UTC inside the bounded wait, and on
+  that relaunch the fold cells stand
+  convicted at 48 of 48 with wrong
+  standing at 0, the neighbor band
+  stands clean at 68 of 68 in the same
+  split, and the emptied cells stand
+  passed at 3 of 3 with wrong standing
+  at 0, the arm standing done whole on
+  its first relaunch at 18 37 49 UTC.
+  The three documents in the fold copy
+  stand verified restored pristine at
+  this lane's own hand against the
+  base extraction.
